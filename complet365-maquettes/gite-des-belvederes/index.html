@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gîte des Belvédères — Proposition Complet365</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#f3f1ea;--sea:#4f6b3a;--deep:#22301c;--coral:#b8743a;--ink:#1c2326;--muted:#5d6b70;--r:18px;--head:'Cormorant Garamond',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{width:min(1120px,92vw);margin:auto}
+.ribbon{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding:8px 12px}.ribbon b{color:#fff3e8;font-weight:600}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--sand) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:var(--head);font-size:20px;font-weight:600;color:var(--deep);text-decoration:none}
+.logo small{font-family:Inter;font-size:12px;color:var(--muted);font-weight:500;margin-left:6px;letter-spacing:.08em}
+nav{display:flex;gap:22px;font-size:15px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}.btn.ghost{background:transparent;border:1.5px solid #fff;color:#fff}
+.hero{position:relative;min-height:84vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,color-mix(in srgb,var(--deep) 88%,transparent))}
+.hero .wrap{position:relative;z-index:1;padding-bottom:9vh}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:13px;opacity:.9}
+h1{font-family:var(--head);font-weight:600;font-size:clamp(38px,6vw,72px);line-height:1.05;margin:.3em 0 .35em;max-width:13em}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:34em;opacity:.95;margin:0 0 28px}.cta{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:96px 0}
+h2{font-family:var(--head);font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 18px;color:var(--deep)}
+.lead{font-size:19px;color:var(--muted);max-width:38em}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.fact{background:#fff;border-radius:var(--r);padding:24px}.fact b{display:block;font-family:var(--head);font-size:28px;color:var(--sea)}.fact span{color:var(--muted);font-size:15px}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}.split img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}.list li{display:flex;gap:12px;align-items:flex-start}
+.list li:before{content:"";flex:0 0 10px;height:10px;margin-top:8px;border-radius:50%;background:var(--coral)}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:14px;margin-top:40px}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gallery figure{margin:0;overflow:hidden;border-radius:16px}
+.gallery figure:hover img{transform:scale(1.05)}.gallery .big{grid-row:span 2}
+.dark{background:var(--deep);color:#fff}.dark h2{color:#fff}.dark .lead{color:rgba(255,255,255,.78)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);overflow:hidden}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}.card div{padding:20px 22px 24px}.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:rgba(255,255,255,.78);font-size:15px}
+.stay{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}.stay article{background:#fff;border-radius:24px;padding:34px}
+.stay h3{font-family:var(--head);font-size:26px;margin:0 0 8px;color:var(--deep)}.stay p{color:var(--muted);margin:0 0 22px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+blockquote{margin:0;background:#fff;border-radius:var(--r);padding:28px}blockquote p{font-family:var(--head);font-size:19px;margin:0 0 14px;color:var(--deep)}blockquote cite{font-style:normal;color:var(--muted);font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.contact dl{margin:0;display:grid;gap:18px}
+.contact dt{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.65)}.contact dd{margin:2px 0 0;font-size:18px}
+.mapbox{border-radius:24px;overflow:hidden;min-height:320px;background:#ddd}.mapbox iframe{width:100%;height:340px;border:0;display:block}
+footer{padding:34px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(0,0,0,.08)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}.reveal{opacity:1;transform:none}}
+@media (max-width:860px){nav{display:none}.facts{grid-template-columns:1fr 1fr}.split,.stay,.contact{grid-template-columns:1fr}.cards,.quotes{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.gallery .big{grid-column:span 2}section{padding:72px 0}}
+</style>
+</head>
+<body>
+<div class="ribbon">Proposition de nouveau site pour <b>Gîte des Belvédères</b>, préparée par Complet365 · aperçu non publié</div>
+<header><div class="wrap">
+  <a class="logo" href="#">Gîte des Belvédères</a>
+  <nav><a href="#lieu">Le lieu</a><a href="#sejours">Les séjours</a><a href="#chambre">Votre chambre</a></nav>
+  <a class="btn" href="#contact">Réserver</a>
+</div></header>
+<div class="hero">
+  <img src="https://static.wixstatic.com/media/1b0500_4f4adb6d8fba4d299623192368045759~mv2_d_2048_1536_s_2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="La vallée de la Jacques-Cartier vue du gîte">
+  <div class="wrap">
+    <div class="kicker">Stoneham-et-Tewkesbury · Vallée de la Jacques-Cartier</div>
+    <h1>Une pause pour le cœur et l&#x27;esprit, à 30 minutes de Québec.</h1>
+    <p>Un lieu d&#x27;hébergement et de ressourcement à flanc de montagne, avec une vue magnifique sur la vallée de la Jacques-Cartier. Ouvert à l&#x27;année.</p>
+    <div class="cta"><a class="btn" href="#contact">Voir les forfaits</a><a class="btn ghost" href="tel:+14188481048">418 848-1048</a></div>
+  </div>
+</div>
+<section id="lieu"><div class="wrap">
+  <div class="reveal"><h2>En retrait dans les montagnes</h2><p class="lead">Calme, faune et flore variées, microclimat unique à 357 mètres d&#x27;altitude : le gîte est accessible par un chemin privé, au cœur de la nature.</p></div>
+  <div class="facts reveal"><div class="fact"><b>30 min</b><span>du centre-ville de Québec</span></div><div class="fact"><b>25 min</b><span>du parc national de la Jacques-Cartier</span></div><div class="fact"><b>357 m</b><span>d&#x27;altitude, à flanc de montagne</span></div><div class="fact"><b>2018</b><span>année de fondation du gîte</span></div></div>
+  <div class="gallery reveal"><figure class="big"><img src="https://static.wixstatic.com/media/1b0500_49558adf948b4364ab3fa8784cc194bf~mv2.jpeg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Le Gîte des Belvédères" loading="lazy"></figure><figure><img src="https://static.wixstatic.com/media/1b0500_cf58ddfd20b84e68b8ab8b01684f1214~mv2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="La cabane à hamac" loading="lazy"></figure><figure><img src="https://static.wixstatic.com/media/1b0500_f254354d7cae45dc83976a801169a23b~mv2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="L&#x27;espace foyer extérieur" loading="lazy"></figure><figure><img src="https://static.wixstatic.com/media/1b0500_2675d403615147ac8739e30134df2368~mv2.png/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Un ruisseau en forêt" loading="lazy"></figure><figure><img src="https://static.wixstatic.com/media/1b0500_5d0fe32030c7456890f2c5fc8386c7f2~mv2.jpeg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Le jardin et la terrasse" loading="lazy"></figure></div>
+</div></section>
+<section id="sejours" class="dark"><div class="wrap">
+  <div class="reveal"><h2>Nos séjours de ressourcement</h2><p class="lead">Hébergement, soins énergétiques, méditation et randonnées en pleine conscience : un accompagnement personnalisé, respectueux de la liberté de croyance de chacun.</p></div>
+  <div class="cards reveal"><div class="card"><img src="https://static.wixstatic.com/media/1b0500_de39922d3f08403aad4e41a1c4af03e5~mv2_d_2048_1536_s_2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Séjour Ressourcement" loading="lazy"><div><h3>Séjour Ressourcement</h3><p>2 ou 3 nuitées, un soin énergétique avec coaching personnalisé par personne. À partir de 112 $ par personne par nuitée, en occupation double.</p></div></div><div class="card"><img src="https://static.wixstatic.com/media/1b0500_334316d585e244479b0b6db7bc6613fb~mv2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Séjour Renaître à vous-même" loading="lazy"><div><h3>Séjour Renaître à vous-même</h3><p>Pour un séjour plus long. À partir de 142 $ par personne par nuitée.</p></div></div><div class="card"><img src="https://static.wixstatic.com/media/1b0500_2675d403615147ac8739e30134df2368~mv2.png/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Parcours en nature" loading="lazy"><div><h3>Parcours en nature</h3><p>Un parcours initiatique en nature à la découverte des lieux du gîte.</p></div></div><div class="card"><div><h3>Soins énergétiques</h3><p>Reiki chamanique et accompagnement spirituel, aussi offerts à la carte, sans hébergement.</p></div></div><div class="card"><img src="https://static.wixstatic.com/media/1b0500_f254354d7cae45dc83976a801169a23b~mv2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="Espace foyer et hamac" loading="lazy"><div><h3>Espace foyer et hamac</h3><p>Accès à la terrasse, à l&#x27;espace foyer extérieur et à la cabane à hamac.</p></div></div><div class="card"><div><h3>Certificat cadeau</h3><p>Offrez un séjour de ressourcement à quelqu&#x27;un qui vous est cher.</p></div></div></div>
+</div></section>
+<section id="chambre"><div class="wrap">
+  <div class="split reveal"><img src="https://static.wixstatic.com/media/1b0500_de39922d3f08403aad4e41a1c4af03e5~mv2_d_2048_1536_s_2.jpg/v1/fit/w_1800,h_1800,q_85/photo.jpg" alt="La chambre avec vue sur les montagnes" loading="lazy"><div><h2>Votre chambre</h2><p class="lead">Une chambre moderne avec vue sur les montagnes, salle de bain privée et entrée indépendante. Petit-déjeuner inclus.</p><ul class="list"><li>Lit Queen, foyer, literie et serviettes</li><li>Mini-réfrigérateur, machine Nespresso (café inclus), micro-ondes, grille-pain</li><li>Wi-Fi et téléviseur avec Netflix</li><li>Arrivée après 15 h, départ avant 11 h · nuitée additionnelle à 110 $ selon disponibilité</li></ul></div></div>
+  <div class="stay reveal"><article><h3>Votre hôte, Josianne Simoneau</h3><p>Autrice, enseignante spirituelle et praticienne en soins holistiques, elle offre un accompagnement par le Reiki chamanique depuis plus de 16 ans.</p><a class="btn" href="#contact">Prendre contact</a></article><article><h3>Retraite personnelle</h3><p>Un temps de pause sur mesure, avec ou sans soins, au rythme de la nature.</p><a class="btn" href="#contact">Réserver mon séjour</a></article></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><h2 class="reveal">Ce que nos clients disent de nous</h2><div class="quotes reveal"><blockquote><p>« La chambre, en plus d&#x27;offrir une vue imprenable sur les montagnes, est immense, d&#x27;une propreté impeccable et très bien équipée. Accueil hors pair! »</p><cite>Cécil, Montréal</cite></blockquote><blockquote><p>« Le lieu est magnifique et pas si loin de la ville. La nature y est ressourçante. »</p><cite>Olivier, Québec</cite></blockquote><blockquote><p>« Très jolie gîte situé dans un havre de paix avec un beau spot à feu. »</p><cite>Antoine, Québec</cite></blockquote></div></div></section>
+<section id="contact" class="dark"><div class="wrap contact">
+  <div class="reveal"><h2>Préparons votre séjour</h2><p class="lead">Ouvert sur rendez-vous, du lundi au samedi. Écrivez-nous ou appelez-nous.</p>
+    <dl><div><dt>Téléphone</dt><dd><a href="tel:+14188481048">418 848-1048</a></dd></div><div><dt>Courriel</dt><dd><a href="mailto:info@gitedesbelvederes.ca">info@gitedesbelvederes.ca</a></dd></div><div><dt>Adresse</dt><dd>8, chemin des Belvédères, Stoneham-et-Tewkesbury (Québec) G3C 2G4</dd></div></dl></div>
+  <div class="mapbox reveal"><iframe title="Plan d'accès" loading="lazy" src="https://www.google.com/maps?q=8%2C+chemin+des+Belv%C3%A9d%C3%A8res%2C+Stoneham-et-Tewkesbury+%28Qu%C3%A9bec%29+G3C+2G4&output=embed"></iframe></div>
+</div></section>
+<footer><div class="wrap">© Gîte des Belvédères · Maquette de démonstration préparée par Complet365, non publiée.</div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
