@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Boisé Rivière — Proposition Complet365</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --butter:#f2c94c;--butter-soft:#fbeaa8;--forest:#1e3a2f;--river:#355954;--moss:#5f7d4e;
+  --paper:#fbfaf6;--linen:#f3f0e6;--line:#e2ddcf;--ink:#1c2420;--muted:#59625d;
+  --serif:"Young Serif",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;
+  --wrap:min(1160px,calc(100% - 2.5rem));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{font:400 1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+::selection{background:var(--butter);color:var(--forest)}
+:focus-visible{outline:2px solid var(--forest);outline-offset:3px;border-radius:2px}
+img{display:block;max-width:100%}
+a{color:inherit}
+a[href^="tel"]{white-space:nowrap}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+h3{font-size:1.4rem}
+p{text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.lead{font-size:1.14rem;max-width:58ch;color:var(--muted)}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.55rem;border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:.98rem;padding:.95rem 1.4rem;border-radius:999px;transition:background .25s,transform .25s}
+.btn-forest{background:var(--forest);color:#fff}
+.btn-forest:hover{background:#2a4d3f}
+.btn-butter{background:var(--butter);color:var(--forest)}
+.btn-butter:hover{background:#f6d468}
+.btn-line{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+.link{font-weight:700;text-decoration:none;border-bottom:2px solid var(--butter);padding-bottom:1px}
+.link:hover{color:var(--river)}
+
+.prop{background:#000;color:#cfd8d4;font-size:.86rem;text-align:center;padding:.55rem 1rem}
+.prop strong{color:#fff;font-weight:600}
+.prop button{background:none;border:0;color:var(--butter);font-weight:700;cursor:pointer;margin-left:.6rem;border-bottom:1px solid var(--butter)}
+
+header{position:sticky;top:0;z-index:50;background:rgba(251,250,246,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.4rem;padding:.8rem 0}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1;white-space:nowrap;flex-shrink:0}
+.brand b{font:400 1.5rem var(--serif);color:var(--forest)}
+.brand small{font-size:.74rem;color:var(--muted);margin-top:.3rem}
+nav.menu{display:flex;gap:1.2rem;margin-left:auto}
+nav.menu a{text-decoration:none;font-size:.93rem;font-weight:500;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.menu a:hover{border-color:var(--butter)}
+.tools{display:flex;align-items:center;gap:.7rem}
+.tools .tel{text-decoration:none;font-weight:700;font-size:.9rem;color:var(--forest)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;padding:.45rem .8rem;font-size:.85rem;font-weight:600;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--forest);color:#fff}
+header .btn{padding:.65rem 1.1rem}
+@media (max-width:1180px){.bar{flex-wrap:wrap;row-gap:.4rem}nav.menu{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-bottom:.3rem}nav.menu::-webkit-scrollbar{display:none}.tools{margin-left:auto}}
+@media (max-width:620px){.brand small,.tools .tel{display:none}.brand b{font-size:1.25rem}header .btn{padding:.55rem .85rem;font-size:.88rem}}
+
+/* Héros */
+.hero{display:grid;grid-template-columns:1fr 1.1fr;min-height:min(calc(100svh - 150px),760px);padding:0}
+.hero-txt{background:var(--butter);color:var(--forest);padding:clamp(2.5rem,6vw,5rem) clamp(1.25rem,5vw,4.5rem);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4.4rem)}
+.hero p{margin-top:1.2rem;font-size:1.15rem;max-width:40ch}
+.hero .acts{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.hero .direct{margin-top:1.4rem;font-size:.95rem;display:flex;gap:.6rem;align-items:flex-start;max-width:44ch}
+.hero .direct svg{flex:none;width:20px;height:20px;margin-top:.15rem}
+.hero-img{position:relative;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero-img figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(30,58,47,.85);color:#fff;font-size:.85rem;padding:.45rem .8rem;border-radius:999px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.hero-img{aspect-ratio:4/3;order:-1}}
+.strip{background:var(--forest);color:#e8efe9;padding:1.1rem 0;font-size:.98rem}
+.strip .wrap{display:flex;gap:.6rem 2.2rem;flex-wrap:wrap;justify-content:center}
+.strip span{display:inline-flex;gap:.5rem;align-items:center}
+.strip span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--butter)}
+
+/* Le gîte */
+.house{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.house+.house{margin-top:clamp(3.5rem,7vw,6rem)}
+.house img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.house .duo{display:grid;grid-template-columns:1.3fr 1fr;gap:.8rem}
+.house .duo img{aspect-ratio:3/4}
+.house h2{margin-bottom:1rem}
+.house p+p{margin-top:.9rem}
+.house .flip{order:-1}
+@media (max-width:860px){.house{grid-template-columns:1fr}.house .flip{order:0}}
+
+/* Portes */
+.doors-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+.door{position:relative;border:0;background:none;cursor:pointer;text-align:left;border-radius:18px;overflow:hidden;aspect-ratio:3/4;padding:0;outline-offset:4px}
+.door img{width:100%;height:100%;object-fit:cover;object-position:62% 32%;transition:transform .6s ease}
+.door:hover img{transform:scale(1.04)}
+.door span{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1.1rem 1rem;background:linear-gradient(transparent,rgba(20,35,28,.85));color:#fff;font:400 1.35rem var(--serif)}
+.door span small{display:block;font:500 .88rem var(--sans);color:#f6e3a4;margin-top:.2rem}
+.door[aria-pressed="true"]{box-shadow:0 0 0 4px var(--butter)}
+.room{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);margin-top:2rem;background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.2rem,3vw,2.2rem);align-items:center}
+.room img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px}
+.room h3{font-size:2rem;color:var(--forest)}
+.room .tag{margin:.4rem 0 1rem;font-weight:600;color:var(--river)}
+.room ul{list-style:none;margin:1.1rem 0;display:grid;gap:.35rem}
+.room li::before{content:"— ";color:var(--moss)}
+.room .price{display:flex;gap:1.5rem;flex-wrap:wrap;margin:1.2rem 0;padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.room .price b{display:block;font:400 1.8rem var(--serif);color:var(--forest)}
+.room .price span{font-size:.88rem;color:var(--muted)}
+.room.swap{animation:swap .45s ease}
+@keyframes swap{from{opacity:0;transform:translateY(10px)}}
+@media (max-width:860px){.doors{grid-template-columns:repeat(3,1fr);gap:.5rem}.door span{font-size:1rem;padding:2rem .6rem .7rem}.door span small{font-size:.75rem}.room{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:3rem}
+.rules h3{font-size:1.25rem;margin-bottom:.8rem;color:var(--forest)}
+.rules ul{list-style:none;display:grid;gap:.5rem;font-size:.97rem}
+.rules li{padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+@media (max-width:760px){.rules{grid-template-columns:1fr}}
+
+/* Déjeuners */
+.breakfast{background:var(--forest);color:#e9efe9}
+.breakfast .lead{color:#b9cbc2}
+.bf{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.courses{list-style:none;margin-top:2rem;display:grid;gap:1.4rem;counter-reset:c}
+.courses li{display:grid;grid-template-columns:3rem 1fr;gap:.2rem 1rem;counter-increment:c}
+.courses li::before{content:counter(c);grid-row:span 2;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--butter);color:var(--forest);display:grid;place-items:center;font:400 1.2rem var(--serif)}
+.courses b{font:400 1.25rem var(--serif);color:#fff}
+.courses span{color:#c7d6ce;font-size:.97rem}
+.bf-photos{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.bf-photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.bf-photos img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.bf-note{margin-top:1.6rem;font-size:.95rem;color:#c7d6ce}
+@media (max-width:860px){.bf{grid-template-columns:1fr}}
+
+/* Forfaits */
+.packs{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(1.5rem,4vw,3rem);margin-top:2.5rem;align-items:stretch}
+.packs>img{width:100%;height:100%;object-fit:cover;border-radius:20px;min-height:320px}
+.pack-list{display:grid;gap:1rem}
+.pack{border:1.5px solid var(--line);border-radius:18px;padding:1.4rem;background:#fff}
+.pack h3{font-size:1.3rem;color:var(--forest)}
+.pack ul{list-style:none;margin:.7rem 0;font-size:.95rem;color:var(--muted);display:grid;gap:.25rem}
+.pack .from{font-weight:700}
+.pack .from b{font:400 1.6rem var(--serif);color:var(--forest)}
+.soon{font-size:.95rem;color:var(--muted);border-left:3px solid var(--butter);padding-left:.9rem}
+@media (max-width:860px){.packs{grid-template-columns:1fr}}
+
+/* Saisons */
+.seasons{background:var(--butter-soft)}
+.season-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.season{background:var(--paper);border-radius:18px;padding:1.5rem}
+.season h3{color:var(--forest)}
+.season .when{font-weight:700;color:var(--river);margin:.2rem 0 .7rem;font-size:.92rem}
+.season p{font-size:.95rem;color:var(--muted)}
+@media (max-width:900px){.season-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.season-grid{grid-template-columns:1fr}}
+
+/* Activités */
+.acts-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2rem;margin-top:2.5rem}
+.act{padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.act a{text-decoration:none;font:400 1.15rem var(--serif);color:var(--forest)}
+.act a:hover{color:var(--river)}
+.act small{display:block;font-size:.85rem;font-weight:700;color:var(--moss);margin-top:.15rem}
+.act p{font-size:.93rem;color:var(--muted);margin-top:.3rem}
+@media (max-width:900px){.acts-list{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.acts-list{grid-template-columns:1fr}}
+
+/* Contact */
+.contact{background:var(--linen)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+.contact dl{margin-top:1.5rem;display:grid;gap:1rem}
+.contact dt{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--river)}
+.contact dd a{font-weight:700}
+form.ask{background:#fff;border-radius:22px;padding:1.8rem;display:grid;gap:.9rem;border:1px solid var(--line)}
+form.ask h3{color:var(--forest)}
+form.ask label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;font-weight:600;color:var(--muted)}
+form.ask input,form.ask textarea{border:1.5px solid var(--line);padding:.75rem;border-radius:12px;background:var(--paper);font-size:1rem}
+form.ask small{font-size:.82rem;color:var(--muted)}
+.map{grid-column:1/-1;height:300px;border:0;width:100%;border-radius:20px}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:var(--forest);color:#c7d6ce;padding:2.5rem 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
+footer b{font:400 1.25rem var(--serif);color:#fff}
+.social{display:flex;gap:.6rem}
+.social a{width:42px;height:42px;border:1px solid rgba(255,255,255,.3);border-radius:50%;display:grid;place-items:center}
+.social svg{width:18px;height:18px;fill:#fff}
+
+/* Bandeau mobile */
+.dock{display:none}
+@media (max-width:760px){.dock{position:fixed;inset:auto 0 0;z-index:65;display:grid;grid-template-columns:1fr 1fr;background:var(--forest)}.dock a{padding:.95rem .5rem;text-align:center;color:#fff;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap}.dock a:first-child{background:var(--butter);color:var(--forest)}footer{padding-bottom:6rem}}
+
+/* Conseiller */
+.helper{position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:.7rem}
+.helper-btn{display:flex;align-items:center;gap:.7rem;background:var(--forest);color:#fff;border:0;border-radius:40px;padding:.5rem 1.1rem .5rem .5rem;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.helper-btn i{width:38px;height:38px;border-radius:50%;background:var(--butter);display:grid;place-items:center;font:400 1.1rem var(--serif);color:var(--forest);font-style:normal}
+.helper-btn span{display:flex;flex-direction:column;text-align:left;line-height:1.2}
+.helper-btn b{font-size:.95rem}
+.helper-btn small{font-size:.78rem;color:#b9cbc2}
+.invite{background:#fff;padding:1rem 2.4rem 1rem 1.1rem;border-radius:16px;max-width:280px;font-size:.92rem;box-shadow:0 12px 30px rgba(0,0,0,.18);position:relative;display:none}
+.invite.on{display:block;animation:rise .4s ease-out}
+.invite button{position:absolute;top:.4rem;right:.5rem;border:0;background:none;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.chat{position:fixed;right:1.2rem;bottom:5.6rem;z-index:71;width:min(380px,calc(100% - 2rem));height:min(540px,calc(100svh - 8rem));background:var(--paper);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+.chat.on{display:flex}
+.chat-h{background:var(--forest);color:#fff;padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center}
+.chat-h b{font:400 1.15rem var(--serif)}
+.chat-h small{display:block;font-size:.78rem;color:#b9cbc2}
+.chat-h button{background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
+.chat-log{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.msg{max-width:88%;padding:.7rem .9rem;border-radius:14px;font-size:.93rem;line-height:1.5}
+.msg.bot{background:#fff;border:1px solid var(--line)}
+.msg.me{background:var(--forest);color:#fff;align-self:flex-end}
+.msg a{color:var(--river);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .7rem}
+.chips button{border:1.5px solid var(--forest);background:#fff;color:var(--forest);border-radius:30px;padding:.4rem .75rem;font-size:.84rem;cursor:pointer}
+.chips button:hover{background:var(--forest);color:#fff}
+.chat form{display:flex;border-top:1px solid var(--line)}
+.chat form input{flex:1;border:0;padding:.9rem 1rem;background:#fff}
+.chat form button{border:0;background:var(--butter);color:var(--forest);font-weight:700;padding:0 1.1rem;cursor:pointer}
+@media (max-width:760px){body .helper{bottom:4.6rem}body .chat{bottom:8.6rem;height:min(500px,calc(100svh - 11rem))}}
+
+/* Panneau des nouveautés */
+.nvp{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(420px,100%);background:var(--paper);box-shadow:-20px 0 60px rgba(0,0,0,.3);transform:translateX(105%);transition:transform .35s ease;display:flex;flex-direction:column;visibility:hidden}
+.nvp.on{transform:none;visibility:visible}
+.nvp-h{background:var(--forest);color:#fff;padding:1.3rem 1.4rem;display:flex;justify-content:space-between;align-items:start;gap:1rem}
+.nvp-h b{font:400 1.35rem/1.2 var(--serif)}
+.nvp-h small{display:block;color:#b9cbc2;font-size:.85rem;margin-top:.3rem}
+.nvp-h button{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
+.nvp ol{list-style:none;overflow:auto;padding:.6rem 1.4rem 1.4rem;counter-reset:n}
+.nvp li{padding:1rem 0;border-bottom:1px solid var(--line);counter-increment:n;display:grid;grid-template-columns:2rem 1fr;gap:.2rem .6rem}
+.nvp li::before{content:counter(n);font:400 1.3rem var(--serif);color:var(--river);grid-row:span 3}
+.nvp li b{font-weight:700}
+.nvp li span{font-size:.92rem;color:var(--muted)}
+.nvp li a{font-size:.88rem;font-weight:700;color:var(--river);justify-self:start}
+.nvp-bg{position:fixed;inset:0;z-index:89;background:rgba(20,35,28,.45);display:none}
+.nvp-bg.on{display:block}
+
+.js .rise{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rise{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="prop">Proposition de nouveau site pour <strong>Boisé Rivière</strong>, préparée par Complet365 · contenu repris de votre site actuel <button type="button" id="nvToggle">Voir ce qui change</button></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><b>Boisé Rivière</b><small data-t="brandSub">Gîte de campagne · Bolton-Est, Cantons-de-l’Est</small></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#gite" data-t="mHouse">Le gîte</a>
+      <a href="#chambres" data-t="mRooms">Chambres et tarifs</a>
+      <a href="#dejeuners" data-t="mBreakfast">Déjeuners</a>
+      <a href="#forfaits" data-t="mPacks">Forfaits</a>
+      <a href="#activites" data-t="mActs">Activités</a>
+      <a href="#contact" data-t="mContact">Nous joindre</a>
+      <a href="#" class="openHelper" data-t="mHelper">Boisé Conseil</a>
+    </nav>
+    <div class="tools">
+      <a class="tel" href="tel:+18199195554">819 919-5554</a>
+      <div class="lang" role="group" aria-label="Langue"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-forest book" href="#" data-t="hdrBook">Réserver</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-txt">
+    <h1 data-t="h1">La maison jaune, au bord de la rivière Missisquoi.</h1>
+    <p data-t="heroP">Un gîte de trois chambres dans une maison ancestrale de la fin des années 1800, avec forêt, jardin fleuri et rivière pour la baignade. Le Spa Bolton est à deux minutes à pied.</p>
+    <div class="acts">
+      <a class="btn btn-forest book" href="#" data-t="heroBook">Voir les disponibilités</a>
+      <a class="btn btn-line" href="tel:+18199195554" data-t="heroTel">Appeler · 819 919-5554</a>
+    </div>
+    <p class="direct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-t="direct">Le meilleur prix, c’est en réservant directement chez nous : les plateformes ajoutent leurs frais.</span></p>
+  </div>
+  <figure class="hero-img"><img src="https://boiseriviere.com/wp-content/uploads/2021/12/DSC08590-1536x1027.jpg" alt="La grande maison jaune de Boisé Rivière" data-ta="altHero" fetchpriority="high"><figcaption data-t="heroCap">895 route Missisquoi, Bolton-Est</figcaption></figure>
+</section>
+<div class="strip"><div class="wrap"><span data-t="s1">3 chambres, salle de bain privée</span><span data-t="s2">Déjeuner 3 services inclus</span><span data-t="s3">Spa Bolton à 2 minutes à pied</span><span data-t="s4">Borne électrique sur place</span></div></div>
+
+<section id="gite">
+  <div class="wrap">
+    <div class="house rise">
+      <div>
+        <h2 data-t="inT">Une maison d’époque, pleine de lumière</h2>
+        <p class="lead" data-t="inP">Boiseries, décor champêtre et escalier centenaire. Au rez-de-chaussée : un grand salon avec foyer au bois, une verrière toute en lumière et un coin café et thé.</p>
+        <p data-t="inP2">Un petit réfrigérateur, des verres et des assiettes pour l’apéro, des livres, des magazines et des jeux sont à votre disposition.</p>
+        <p style="margin-top:1.4rem"><a class="link" href="#chambres" data-t="inL">Voir les chambres</a></p>
+      </div>
+      <div class="duo"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/A7304216-1536x1024.jpg" alt="La verrière" data-ta="altSun"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/Rotin-1536x1024.jpg" alt="Coin lecture" data-ta="altRead"></div>
+    </div>
+    <div class="house rise">
+      <div class="duo flip"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/DSC082961-1536x1027.jpg" alt="La rivière Missisquoi" data-ta="altRiver"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/05/Fleurs-5-1-scaled-e1580939517505-1024x1024.jpg" alt="Le jardin fleuri" data-ta="altGarden"></div>
+      <div>
+        <h2 data-t="outT">Derrière la maison, la rivière</h2>
+        <p class="lead" data-t="outP">Un jardin de plus de 50 variétés de vivaces, où passent colibris et papillons. Puis deux minutes de forêt, et la rivière Missisquoi.</p>
+        <p data-t="outP2">Baignade, chaises Adirondack, yoga ou inukshuk au bord de l’eau ; un petit sentier de marche, ou de raquette, longe la rivière et la forêt. Été comme hiver, elle vous attend.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chambres" style="background:var(--linen)">
+  <div class="wrap">
+    <div class="doors-head rise">
+      <div><h2 data-t="rT">Poussez une porte</h2><p class="lead" style="margin-top:.8rem" data-t="rP">Trois chambres à l’étage, chacune avec sa plaque peinte à la main, sa salle de bain privée et son bain sur pattes. Wifi et air climatisé partout.</p></div>
+    </div>
+    <div class="doors" role="group" aria-label="Chambres">
+      <button class="door" type="button" data-room="0" aria-pressed="true"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/A7304263-1024x683.jpg" alt=""><span>La Mésange<small data-t="d0">dès 125 $</small></span></button>
+      <button class="door" type="button" data-room="1" aria-pressed="false"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/A7304259-1024x683.jpg" alt=""><span>La Monarde<small data-t="d1">dès 135 $</small></span></button>
+      <button class="door" type="button" data-room="2" aria-pressed="false"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/A7304284-1024x683.jpg" alt=""><span>La Missisquoi<small data-t="d2">dès 145 $</small></span></button>
+    </div>
+    <article class="room" id="room" aria-live="polite"></article>
+    <div class="rules rise">
+      <div><h3 data-t="ruT">Bon à savoir</h3><ul>
+        <li data-t="ru1">Arrivée de 15 h à 20 h, départ à 11 h</li>
+        <li data-t="ru2">Séjours de 2 nuits de préférence (sauf exception)</li>
+        <li data-t="ru3">Annulation gratuite jusqu’à 7 jours avant l’arrivée ; ensuite, le montant total n’est pas remboursable</li>
+        <li data-t="ru4">Personne supplémentaire : 15 $ (0 à 2 ans), 25 $ (3 à 11 ans), 40 $ (12 à 17 ans)</li>
+      </ul></div>
+      <div><h3 data-t="ru2T">Dans la maison</h3><ul>
+        <li data-t="ru5">Maison 100 % non-fumeur ; animaux non admis</li>
+        <li data-t="ru6">On enlève ses chaussures à l’entrée : des pantoufles vous attendent</li>
+        <li data-t="ru7">Paiement comptant, Interac, Visa ou Mastercard</li>
+        <li data-t="ru8">Tous les tarifs incluent le déjeuner gourmet santé</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="dejeuners" class="breakfast">
+  <div class="wrap bf">
+    <div class="rise">
+      <h2 data-t="bfT">Le déjeuner, servi dans la verrière</h2>
+      <p class="lead" style="margin-top:1rem" data-t="bfP">Le jardin fleuri en été, les oiseaux aux mangeoires en hiver. Le pain, le sirop d’érable, le miel et la confiture sont faits ici ; les œufs, le café, les fruits et les légumes viennent de moins de 15 km.</p>
+      <ol class="courses">
+        <li><b data-t="c1T">Pour commencer</b><span data-t="c1">Un jus de fruit, puis café préparé par notre barista maison, thé, tisane en feuilles ou chocolat chaud.</span></li>
+        <li><b data-t="c2T">Puis la fraîcheur</b><span data-t="c2">Fruits frais, yogourt et granola maison, ou pouding matinal.</span></li>
+        <li><b data-t="c3T">Enfin, le plat du chef</b><span data-t="c3">Salé ou sucré : frittata aux légumes grillés, omelette au fromage de l’Abbaye de Saint-Benoît-du-Lac, crêpes à la compote de fraises, pain doré à l’orange…</span></li>
+      </ol>
+      <p class="bf-note" data-t="bfNote">Une allergie ou une intolérance ? Dites-le-nous à l’avance, nous adaptons le déjeuner.</p>
+    </div>
+    <div class="bf-photos rise">
+      <img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/Table-1536x1024.jpg" alt="La table du déjeuner dans la verrière" data-ta="altTable">
+      <img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/Chemex-1536x1024.jpg" alt="Le café préparé à la main" data-ta="altCoffee">
+      <img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2021/12/Omelette-1536x1024.jpg" alt="Omelette du chef" data-ta="altOmelet">
+    </div>
+  </div>
+</section>
+
+<section id="forfaits">
+  <div class="wrap">
+    <div class="rise" style="max-width:760px"><h2 data-t="pT">Le Spa Bolton, c’est notre voisin</h2><p class="lead" style="margin-top:.8rem" data-t="pP">Deux minutes à pied, et vous y êtes. Été comme hiver : expérience thermale en nature et massages au bord de la rivière. Réservez le séjour et le spa ensemble, et épargnez.</p></div>
+    <div class="packs rise">
+      <img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/06/bois-1.jpg" alt="La forêt et la rivière" data-ta="altForest">
+      <div class="pack-list">
+        <div class="pack"><h3 data-t="f1T">Forfait Détente</h3><ul><li data-t="f1a">2 nuits en occupation double, 2 déjeuners gourmet santé</li><li data-t="f1b">Accès au spa pour 2 (Détente prolongée, de midi à 21 h)</li><li data-t="f1c">Location de 2 peignoirs et 2 serviettes</li></ul><p class="from"><span data-t="from">À partir de</span> <b>200 $</b> <span data-t="per">par personne, taxes en sus</span></p></div>
+        <div class="pack"><h3 data-t="f2T">Forfait Massage</h3><ul><li data-t="f2a">2 nuits en occupation double, 2 déjeuners gourmet santé</li><li data-t="f2b">1 massage de 60 minutes et accès au spa toute la journée pour 2</li><li data-t="f1c2">Location de 2 peignoirs et 2 serviettes</li></ul><p class="from"><span data-t="from2">À partir de</span> <b>280 $</b> <span data-t="per2">par personne, taxes en sus</span></p></div>
+        <p class="soon" data-t="soon">Forfait Ski Owl’s Head et forfait Théâtre La Marjolaine : informations à venir pour la saison 2026-2027.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="saisons" class="seasons">
+  <div class="wrap">
+    <div class="rise" style="max-width:760px"><h2 data-t="seaT">Quand venir à Boisé Rivière</h2><p class="lead" style="margin-top:.8rem" data-t="seaP">Chaque saison a ses raisons, toutes tirées de votre région.</p></div>
+    <div class="season-grid rise">
+      <article class="season"><h3 data-t="se1T">L’été</h3><p class="when" data-t="se1w">Juin à août</p><p data-t="se1P">Baignade dans la Missisquoi, jardin en fleurs, Théâtre La Marjolaine et Tour des Arts en juillet.</p></article>
+      <article class="season"><h3 data-t="se2T">L’automne</h3><p class="when" data-t="se2w">Septembre et octobre</p><p data-t="se2P">Route des vins Brome-Missisquoi, Fête des Vendanges et Correspondances d’Eastman en septembre.</p></article>
+      <article class="season"><h3 data-t="se3T">L’hiver</h3><p class="when" data-t="se3w">Décembre à mars</p><p data-t="se3P">Ski à Owl’s Head, raquette le long de la rivière, spa en nature sous la neige.</p></article>
+      <article class="season"><h3 data-t="se4T">Le printemps</h3><p class="when" data-t="se4w">Avril et mai</p><p data-t="se4P">Randonnée au parc national du Mont-Orford et premières fleurs au jardin.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="activites">
+  <div class="wrap">
+    <div class="rise" style="max-width:760px"><h2 data-t="aT">Nos bonnes adresses</h2><p class="lead" style="margin-top:.8rem" data-t="aP">À la croisée d’Orford, de Magog et d’Owl’s Head. Besoin d’aide pour planifier votre séjour ? Appelez-nous au 819 919-5554.</p></div>
+    <div class="acts-list rise">
+      <div class="act"><a href="https://www.abbaye.ca/" target="_blank" rel="noopener">Abbaye Saint-Benoît-du-Lac</a><p data-t="a1">Fromages, compotes, cidres et confitures des moines bénédictins.</p></div>
+      <div class="act"><a href="https://www.lesjardinsbolton.com/" target="_blank" rel="noopener">Les Jardins Bolton</a><p data-t="a2">Produits locaux, pizzas au four à bois chaque week-end d’été.</p></div>
+      <div class="act"><a href="https://www.lamarjolaine.info/" target="_blank" rel="noopener">Théâtre La Marjolaine</a><p data-t="a3">Le plus vieux théâtre d’été toujours en activité au Québec.</p></div>
+      <div class="act"><a href="https://bleulavande.com/" target="_blank" rel="noopener">Bleu Lavande</a><p data-t="a4">Visites libres et guidées, boutique ouverte à l’année.</p></div>
+      <div class="act"><a href="https://savondescantons.com/" target="_blank" rel="noopener">Savon des Cantons</a><p data-t="a5">Savons et produits végétaliens, dont le savon de Castille.</p></div>
+      <div class="act"><a href="https://www.sepaq.com/pq/mor/" target="_blank" rel="noopener">Parc national du Mont-Orford</a><p data-t="a6">Randonnée, ski de fond et raquette.</p></div>
+      <div class="act"><a href="https://www.lescorrespondances.ca/" target="_blank" rel="noopener">Les Correspondances d’Eastman</a><small data-t="a7s">En septembre</small><p data-t="a7">Le grand festival littéraire.</p></div>
+      <div class="act"><a href="https://tourdesarts.com/" target="_blank" rel="noopener">Tour des Arts</a><small data-t="a8s">En juillet</small><p data-t="a8">Artistes et artisans dans leurs ateliers.</p></div>
+      <div class="act"><a href="https://www.laroutedesvins.ca/" target="_blank" rel="noopener">Route des vins Brome-Missisquoi</a><p data-t="a9">Vingt vignobles, en voiture ou à vélo.</p></div>
+      <div class="act"><a href="https://www.orford.mu/" target="_blank" rel="noopener">Orford Musique</a><p data-t="a10">Des concerts toute l’année.</p></div>
+      <div class="act"><a href="https://www.laroutedesvins.ca/" target="_blank" rel="noopener">Fête des Vendanges</a><small data-t="a11s">En septembre</small><p data-t="a11">Rencontrez les viticulteurs de la région.</p></div>
+      <div class="act"><a href="#forfaits">Spa Bolton</a><small data-t="a12s">À 2 minutes à pied</small><p data-t="a12">Été comme hiver, le spa en nature.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div>
+      <h2 data-t="coT">Nous joindre</h2>
+      <p class="lead" style="margin-top:.8rem" data-t="coP">Disponibilités, renseignements, idées pour votre séjour : il nous fera plaisir de vous aider.</p>
+      <dl>
+        <dt data-t="dTel">Téléphone</dt><dd><a href="tel:+18199195554">819 919-5554</a> · <span data-t="dHours">de 8 h à 20 h, 7 jours sur 7</span></dd>
+        <dt data-t="dMail">Courriel</dt><dd><a href="mailto:info@boiseriviere.com">info@boiseriviere.com</a></dd>
+        <dt data-t="dAddr">Adresse</dt><dd>895 route Missisquoi, Bolton-Est (Québec) J0E 1G0</dd>
+        <dt data-t="dCitq">Établissement CITQ</dt><dd>n° 120691</dd>
+      </dl>
+    </div>
+    <form class="ask" id="ask">
+      <h3 data-t="fT">Une question ?</h3>
+      <label><span data-t="fName">Votre nom</span><input required name="n"></label>
+      <label><span data-t="fMail">Votre courriel</span><input required type="email" name="e"></label>
+      <label><span data-t="fMsg">Votre message</span><textarea rows="4" name="m"></textarea></label>
+      <button class="btn btn-forest" type="submit" data-t="fSend">Envoyer</button>
+      <small data-t="fNote">Ce formulaire ne constitue pas une réservation : pour réserver, utilisez le bouton « Réserver ».</small>
+    </form>
+    <iframe class="map" loading="lazy" title="Plan d'accès" src="https://www.google.com/maps?q=895+route+Missisquoi,+Bolton-Est,+QC+J0E+1G0&output=embed"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Boisé Rivière</b><br><span data-t="ftSub">Gîte de campagne · Cantons-de-l’Est</span></div>
+    <div class="social">
+      <a href="https://facebook.com/aubergeboiseriviere" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8h3.2z"/></svg></a>
+      <a href="https://www.instagram.com/boiseriviere/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-4 .2-5.7 2-5.8 5.8-.1 1-.1 1.3-.1 3.9s0 3 .1 4c.2 3.9 1.9 5.6 5.8 5.8 1 .1 1.3.1 4 .1s3 0 4-.1c3.9-.2 5.7-1.9 5.8-5.8.1-1 .1-1.3.1-4s0-3-.1-3.9c-.2-3.9-1.9-5.7-5.8-5.8-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 3.9.1 2.7.1 3.9 1.4 4 4 .1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.6-1.3 3.9-4 4-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.7-.1-3.9-1.4-4-4C4 14.9 4 14.6 4 12s0-2.9.1-3.9c.1-2.6 1.3-3.9 4-4 1-.1 1.3-.1 3.9-.1z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<nav class="dock" aria-label="Réserver"><a href="#" class="book" data-t="dockBook">Réserver</a><a href="tel:+18199195554" data-t="dockTel">Appeler</a></nav>
+
+<div class="nvp-bg" id="nvpBg"></div>
+<aside class="nvp" id="nvp" aria-label="Ce qui change">
+  <div class="nvp-h"><div><b>Ce qui change par rapport à votre site actuel</b><small>Tout le contenu vient de votre site ; voici ce que nous ajoutons.</small></div><button type="button" id="nvpX" aria-label="Fermer">×</button></div>
+  <ol>
+    <li><b>La réservation directe dès l’arrivée</b><span>Le bouton « Voir les disponibilités » est sur le premier écran et ouvre votre moteur Reservit actuel. Votre message « le meilleur prix, c’est en direct » est mis en avant au lieu d’être caché dans une fenêtre.</span><a href="#top" data-go>Voir</a></li>
+    <li><b>Vos chambres derrière leurs portes</b><span>Vos plaques peintes à la main deviennent la façon de choisir sa chambre, avec tarifs et détails réunis au même endroit.</span><a href="#chambres" data-go>Voir</a></li>
+    <li><b>Un site en français et en anglais</b><span>Pour vos visiteurs du Canada anglais et des États-Unis : le bouton EN est en haut de page.</span><a href="#" data-lang="en">Voir en anglais</a></li>
+    <li><b>Un conseiller virtuel jour et nuit</b><span>« Boisé Conseil » répond aux questions (tarifs, déjeuners, animaux, spa, annulation) avec vos vraies informations.</span><a href="#" data-chat>L’essayer</a></li>
+    <li><b>Vos forfaits Spa Bolton mis en valeur</b><span>Prix et contenu lisibles d’un coup d’œil, sur téléphone aussi.</span><a href="#forfaits" data-go>Voir</a></li>
+    <li><b>Une raison de venir à chaque saison</b><span>Avec Complet365, ce bloc est tenu à jour chaque mois, et des publications sont préparées pour remplir les périodes que vous choisissez.</span><a href="#saisons" data-go>Voir</a></li>
+    <li><b>Vos avis clients</b><span>Les avis de votre fiche Google seront repris sur le site, à l’endroit qui donne confiance juste avant de réserver.</span></li>
+    <li><b>Les petits défauts corrigés</b><span>Par exemple, les textes « Who we are? » et « Acorn Studio » répétés sur vos pages de chambres, et des noms de fichiers d’images visibles sur la page du gîte.</span><a href="https://boiseriviere.com/chambre-la-mesange/" target="_blank" rel="noopener">Votre page actuelle</a></li>
+  </ol>
+</aside>
+
+<div class="helper">
+  <div class="invite" id="invite"><button type="button" id="inviteX" aria-label="Fermer">×</button><span data-t="invite">Bonjour ! Une chambre, un forfait spa, une question sur la région ? Je peux vous aider.</span></div>
+  <button class="helper-btn openHelper" type="button"><i>B</i><span><b>Boisé Conseil</b><small data-t="helpSub">Je vous aide à choisir</small></span></button>
+</div>
+<div class="chat" id="chat" role="dialog" aria-label="Boisé Conseil">
+  <div class="chat-h"><div><b>Boisé Conseil</b><small data-t="chatSub">Assistant virtuel de Boisé Rivière</small></div><button type="button" id="chatX" aria-label="Fermer">×</button></div>
+  <div class="chat-log" id="log"></div>
+  <div class="chips" id="chips"></div>
+  <form id="chatForm"><input id="chatIn" autocomplete="off" data-tp="chatPh" placeholder="Posez votre question…"><button type="submit" data-t="chatSend">Envoyer</button></form>
+</div>
+
+<script>
+const BOOK='https://secure.reservit.com/fo/booking/58/433795/dates?specialMode=default&custid=58&hotelid=433795&m=booking&langcode=';
+const ROOMS=[
+ {name:'La Mésange',img:'https://boiseriviere.com/wp-content/uploads/2021/12/A7304275-1536x1024.jpg',
+  fr:{tag:'Chambre coquette, meubles d’époque',p:'Une chambre rayonnante, tout en soleil, avec ses meubles antiques et son ambiance chaleureuse.',li:['Grand lit (queen)','Maximum 2 personnes','Bureau, table de travail et 2 chaises de lecture','Salle de bain privée, bain sur pattes avec douche téléphone'],s:'occupation simple',d:'occupation double',alt:'Salle de bain de La Mésange'},
+  en:{tag:'Cosy room with period furniture',p:'A sunny, radiant room with antique furniture and a warm atmosphere.',li:['Queen bed','Up to 2 guests','Desk, work table and 2 reading chairs','Private bathroom, claw-foot tub with hand shower'],s:'single occupancy',d:'double occupancy',alt:'La Mésange bathroom'},pS:125,pD:140},
+ {name:'La Monarde',img:'https://boiseriviere.com/wp-content/uploads/2021/12/A7304255-1536x1024.jpg',
+  fr:{tag:'La chambre rose, vue sur le jardin et la forêt',p:'Admirez la forêt et les oiseaux dans le pommier centenaire. Et si vous écoutez bien, vous entendrez la rivière.',li:['Grand lit (queen)','Maximum 2 personnes','2 chaises de lecture','Salle de bain privée, bain sur pattes avec douche téléphone'],s:'occupation simple',d:'occupation double',alt:'Salle de bain de La Monarde'},
+  en:{tag:'The pink room, garden and forest view',p:'Watch the forest and the birds in the hundred-year-old apple tree. Listen closely and you will hear the river.',li:['Queen bed','Up to 2 guests','2 reading chairs','Private bathroom, claw-foot tub with hand shower'],s:'single occupancy',d:'double occupancy',alt:'La Monarde bathroom'},pS:135,pD:150},
+ {name:'La Missisquoi',img:'https://boiseriviere.com/wp-content/uploads/2021/12/A7304262-1536x1024.jpg',
+  fr:{tag:'La plus spacieuse, avec coin salon',p:'Pour ceux et celles qui veulent plus d’espace : un coin salon avec divan-lit double, un bureau et une chaise de lecture.',li:['Très grand lit (king) et divan-lit','Maximum 2 adultes et 1 enfant','Coin salon, bureau et chaise de lecture','Salle de bain privée, bain sur pattes avec douche téléphone'],s:'occupation simple',d:'occupation double',alt:'La chambre La Missisquoi'},
+  en:{tag:'The most spacious, with a sitting area',p:'For those who want more space: a sitting area with a double sofa bed, a desk and a reading chair.',li:['King bed and sofa bed','Up to 2 adults and 1 child','Sitting area, desk and reading chair','Private bathroom, claw-foot tub with hand shower'],s:'single occupancy',d:'double occupancy',alt:'La Missisquoi room'},pS:145,pD:160}
+];
+const I18N={en:{brandSub:"Country B&B · Bolton-Est, Eastern Townships",mHouse:"The house",mRooms:"Rooms & rates",mBreakfast:"Breakfast",mPacks:"Packages",mActs:"Things to do",mContact:"Contact",mHelper:"Boisé Conseil",hdrBook:"Book",
+h1:"The yellow house, on the banks of the Missisquoi River.",heroP:"A three-room B&B in an ancestral house from the late 1800s, with forest, flower garden and a river for swimming. Spa Bolton is a two-minute walk away.",heroBook:"Check availability",heroTel:"Call · 819 919-5554",direct:"The best rate is always when you book directly with us: booking platforms add their own fees.",heroCap:"895 route Missisquoi, Bolton-Est",
+s1:"3 rooms, private bathrooms",s2:"3-course breakfast included",s3:"Spa Bolton a 2-minute walk",s4:"EV charger on site",
+inT:"A period house, full of light",inP:"Woodwork, country décor and a hundred-year-old staircase. Downstairs: a large living room with a wood fireplace, a bright sunroom and a coffee and tea corner.",inP2:"A small fridge, glasses and plates for an aperitif, books, magazines and games are all yours to use.",inL:"See the rooms",
+outT:"Behind the house, the river",outP:"A garden with over 50 kinds of perennials, visited by hummingbirds and butterflies. Then a two-minute walk through the forest to the Missisquoi River.",outP2:"Swimming, Adirondack chairs, yoga or inukshuk building by the water; a small hiking (or snowshoe) trail winds along the river and the forest. Summer or winter, it is waiting for you.",
+rT:"Open a door",rP:"Three rooms upstairs, each with its own hand-painted sign, private bathroom and claw-foot tub. Wi-Fi and air conditioning throughout.",d0:"from $125",d1:"from $135",d2:"from $145",
+ruT:"Good to know",ru1:"Check-in 3 to 8 pm, check-out 11 am",ru2:"2-night stays preferred (exceptions possible)",ru3:"Free cancellation up to 7 days before arrival; after that, the full amount is non-refundable",ru4:"Extra person: $15 (0 to 2), $25 (3 to 11), $40 (12 to 17)",ru2T:"In the house",ru5:"100% non-smoking; no pets",ru6:"Shoes off at the door: slippers are waiting for you",ru7:"Cash, Interac, Visa or Mastercard",ru8:"All rates include the gourmet healthy breakfast",
+bfT:"Breakfast, served in the sunroom",bfP:"The flower garden in summer, birds at the feeders in winter. The bread, maple syrup, honey and jam are homemade; eggs, coffee, fruit and vegetables come from within 15 km.",c1T:"To start",c1:"A fruit juice, then coffee prepared by our in-house barista, loose-leaf tea, herbal tea or hot chocolate.",c2T:"Then something fresh",c2:"Fresh fruit, yogurt and homemade granola, or morning pudding.",c3T:"Finally, the chef’s dish",c3:"Savoury or sweet: grilled vegetable frittata, omelette with Saint-Benoît-du-Lac Abbey cheese, crêpes with strawberry compote, orange French toast…",bfNote:"An allergy or intolerance? Let us know in advance and we will adapt your breakfast.",
+pT:"Spa Bolton is our neighbour",pP:"Two minutes on foot and you are there. Summer or winter: a thermal experience in nature and riverside massages. Book your stay and the spa together, and save.",f1T:"Relaxation package",f1a:"2 nights double occupancy, 2 gourmet healthy breakfasts",f1b:"Spa access for 2 (Extended Relaxation, noon to 9 pm)",f1c:"Rental of 2 bathrobes and 2 towels",f1c2:"Rental of 2 bathrobes and 2 towels",from:"From",from2:"From",per:"per person, taxes extra",per2:"per person, taxes extra",f2T:"Massage package",f2a:"2 nights double occupancy, 2 gourmet healthy breakfasts",f2b:"One 60-minute massage and full-day spa access for 2",soon:"Owl’s Head ski package and La Marjolaine theatre package: details to come for the 2026-2027 season.",
+seaT:"When to come to Boisé Rivière",seaP:"Every season has its reasons, all from your own region.",se1T:"Summer",se1w:"June to August",se1P:"Swimming in the Missisquoi, the garden in bloom, La Marjolaine theatre and the Tour des Arts in July.",se2T:"Autumn",se2w:"September and October",se2P:"Brome-Missisquoi wine route, the Grape Harvest Festival and the Correspondances d’Eastman in September.",se3T:"Winter",se3w:"December to March",se3P:"Skiing at Owl’s Head, snowshoeing along the river, the outdoor spa in the snow.",se4T:"Spring",se4w:"April and May",se4P:"Hiking in Mont-Orford National Park and the first flowers in the garden.",
+aT:"Our favourite places",aP:"Where Orford, Magog and Owl’s Head meet. Need help planning your stay? Call us at 819 919-5554.",a1:"Cheeses, compotes, ciders and jams made by the Benedictine monks.",a2:"Local produce, wood-fired pizzas every summer weekend.",a3:"Quebec’s oldest summer theatre still running.",a4:"Free and guided visits, shop open year-round.",a5:"Vegan soaps and body products, including the famous Castile soap.",a6:"Hiking, cross-country skiing and snowshoeing.",a7s:"In September",a7:"The great literary festival.",a8s:"In July",a8:"Artists and craftspeople in their studios.",a9:"Twenty vineyards, by car or by bike.",a10:"Concerts all year round.",a11s:"In September",a11:"Meet the region’s winemakers.",a12s:"A 2-minute walk",a12:"The outdoor spa, summer or winter.",
+coT:"Contact us",coP:"Availability, information, ideas for your stay: we will be happy to help.",dTel:"Phone",dHours:"8 am to 8 pm, 7 days a week",dMail:"Email",dAddr:"Address",dCitq:"CITQ establishment",fT:"A question?",fName:"Your name",fMail:"Your email",fMsg:"Your message",fSend:"Send",fNote:"This form is not a booking: to book, use the “Book” button.",ftSub:"Country B&B · Eastern Townships",dockBook:"Book",dockTel:"Call",
+invite:"Hello! A room, a spa package, a question about the area? I can help.",helpSub:"I’ll help you choose",chatSub:"Virtual assistant of Boisé Rivière",chatPh:"Ask your question…",chatSend:"Send",
+altHero:"The big yellow house of Boisé Rivière",altSun:"The sunroom",altRead:"Reading corner",altRiver:"The Missisquoi River",altGarden:"The flower garden",altTable:"Breakfast table in the sunroom",altCoffee:"Hand-brewed coffee",altOmelet:"The chef’s omelette",altForest:"The forest and the river"}};
+const FR={};document.querySelectorAll('[data-t]').forEach(e=>FR[e.dataset.t]=e.innerHTML);document.querySelectorAll('[data-ta]').forEach(e=>FR[e.dataset.ta]=e.alt);document.querySelectorAll('[data-tp]').forEach(e=>FR[e.dataset.tp]=e.placeholder);
+let LANG='fr',ROOM=0;
+const tr=k=>LANG==='en'&&I18N.en[k]!==undefined?I18N.en[k]:FR[k];
+function renderRoom(anim){const r=ROOMS[ROOM],t=r[LANG],el=document.getElementById('room');
+  el.innerHTML=`<img src="${r.img}" alt="${t.alt}"><div><h3>${r.name}</h3><p class="tag">${t.tag}</p><p>${t.p}</p><ul>${t.li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="price"><div><b>${r.pS} $</b><span>${t.s}</span></div><div><b>${r.pD} $</b><span>${t.d}</span></div></div><a class="btn btn-forest book" href="${BOOK}${LANG.toUpperCase()}" target="_blank" rel="noopener">${LANG==='en'?'Book '+r.name:'Réserver '+r.name}</a></div>`;
+  if(anim){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
+document.querySelectorAll('.door').forEach(d=>d.onclick=()=>{ROOM=+d.dataset.room;document.querySelectorAll('.door').forEach(x=>x.setAttribute('aria-pressed',x===d));renderRoom(true)});
+function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderRoom(false);resetChat()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+document.addEventListener('click',e=>{const a=e.target.closest('.book');if(a&&!a.target){e.preventDefault();window.open(BOOK+LANG.toUpperCase(),'_blank','noopener')}});
+document.getElementById('ask').onsubmit=e=>{e.preventDefault();const f=e.target;location.href='mailto:info@boiseriviere.com?subject='+encodeURIComponent('Demande — '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' · '+f.e.value)};
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
+const CH={fr:{hello:"Bonjour, je suis Boisé Conseil, l’assistant virtuel de Boisé Rivière. Que puis-je faire pour vous ?",chips:["Tarifs des chambres","Le déjeuner","Forfaits Spa Bolton","Mon chien","Annulation","Que faire autour ?"],
+ a:{rates:"La Mésange : 125 $ (simple) / 140 $ (double). La Monarde : 135 $ / 150 $. La Missisquoi : 145 $ / 160 $. Le déjeuner 3 services est inclus. <a href='#chambres'>Voir les chambres</a>.",
+ bf:"Un déjeuner 3 services inclus, servi dans la verrière : pain, sirop d’érable, miel et confiture faits maison. Une allergie ? Prévenez-nous à l’avance.",
+ spa:"Forfait Détente dès 200 $ par personne, forfait Massage dès 280 $ par personne (2 nuits, occupation double, taxes en sus). Le Spa Bolton est à 2 minutes à pied. <a href='#forfaits'>Voir les forfaits</a>.",
+ dog:"Malheureusement, les animaux ne sont pas admis à Boisé Rivière.",
+ cancel:"L’annulation est gratuite jusqu’à 7 jours avant l’arrivée. Passé ce délai, le montant total n’est pas remboursable.",
+ visit:"Le Spa Bolton à 2 minutes à pied, l’Abbaye de Saint-Benoît-du-Lac, le parc du Mont-Orford, la route des vins… <a href='#activites'>Voir nos bonnes adresses</a>.",
+ hours:"Arrivée de 15 h à 20 h, départ à 11 h.",kids:"La Missisquoi accueille 2 adultes et 1 enfant. Personne supplémentaire : 15 $ (0-2 ans), 25 $ (3-11 ans), 40 $ (12-17 ans).",
+ ev:"Oui, une borne électrique est disponible sur place.",
+ none:"Je n’ai pas la réponse. Le mieux est d’appeler au <a href='tel:+18199195554'>819 919-5554</a> (de 8 h à 20 h) ou d’écrire à <a href='mailto:info@boiseriviere.com'>info@boiseriviere.com</a>."}},
+en:{hello:"Hello, I’m Boisé Conseil, the virtual assistant of Boisé Rivière. How can I help?",chips:["Room rates","Breakfast","Spa Bolton packages","My dog","Cancellation","Things to do"],
+ a:{rates:"La Mésange: $125 (single) / $140 (double). La Monarde: $135 / $150. La Missisquoi: $145 / $160. The 3-course breakfast is included. <a href='#chambres'>See the rooms</a>.",
+ bf:"A 3-course breakfast is included, served in the sunroom: homemade bread, maple syrup, honey and jam. An allergy? Let us know in advance.",
+ spa:"Relaxation package from $200 per person, Massage package from $280 per person (2 nights, double occupancy, taxes extra). Spa Bolton is a 2-minute walk. <a href='#forfaits'>See the packages</a>.",
+ dog:"Unfortunately, pets are not allowed at Boisé Rivière.",
+ cancel:"Cancellation is free up to 7 days before arrival. After that, the full amount is non-refundable.",
+ visit:"Spa Bolton a 2-minute walk away, Saint-Benoît-du-Lac Abbey, Mont-Orford park, the wine route… <a href='#activites'>See our favourite places</a>.",
+ hours:"Check-in 3 to 8 pm, check-out 11 am.",kids:"La Missisquoi sleeps 2 adults and 1 child. Extra person: $15 (0-2), $25 (3-11), $40 (12-17).",
+ ev:"Yes, there is an EV charger on site.",
+ none:"I don’t have the answer. Best is to call <a href='tel:+18199195554'>819 919-5554</a> (8 am to 8 pm) or email <a href='mailto:info@boiseriviere.com'>info@boiseriviere.com</a>."}}};
+const KEYS=['rates','bf','spa','dog','cancel','visit'];
+const RX=[['cancel',/annul|cancel|rembours|refund/i],['dog',/chien|chat|animal|dog|pet/i],['spa',/spa|massage|forfait|package/i],['bf',/d[ée]jeuner|breakfast|allerg/i],['kids',/enfant|kid|child|famil/i],['ev',/borne|électrique|electric|charg/i],['hours',/arriv|départ|check|heure|hour/i],['rates',/prix|tarif|price|rate|co[uû]t|cost|chambre|room/i],['visit',/visit|faire|activit|things|orford|abbaye|ski|vin|wine/i]];
+const log=document.getElementById('log'),chips=document.getElementById('chips'),chat=document.getElementById('chat');
+function say(t,w){const d=document.createElement('div');d.className='msg '+w;d.innerHTML=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function resetChat(){log.innerHTML='';const c=CH[LANG];say(c.hello,'bot');chips.innerHTML='';c.chips.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{say(t,'me');setTimeout(()=>say(c.a[KEYS[i]],'bot'),300)};chips.appendChild(b)})}
+document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatIn'),q=i.value.trim();if(!q)return;say(q.replace(/</g,'&lt;'),'me');i.value='';const hit=RX.find(([k,r])=>r.test(q));setTimeout(()=>say(CH[LANG].a[hit?hit[0]:'none'],'bot'),350)};
+function openChat(e){if(e)e.preventDefault();chat.classList.add('on');document.getElementById('invite').classList.remove('on')}
+document.querySelectorAll('.openHelper').forEach(b=>b.onclick=openChat);
+document.getElementById('chatX').onclick=()=>chat.classList.remove('on');
+document.getElementById('inviteX').onclick=()=>document.getElementById('invite').classList.remove('on');
+setTimeout(()=>{let seen=false;try{seen=sessionStorage.getItem('br-inv')}catch(e){}if(!seen&&!chat.classList.contains('on')){document.getElementById('invite').classList.add('on');try{sessionStorage.setItem('br-inv','1')}catch(e){}}},4000);
+const nvp=document.getElementById('nvp'),nvpBg=document.getElementById('nvpBg');
+function nvpClose(){nvp.classList.remove('on');nvpBg.classList.remove('on')}
+document.getElementById('nvToggle').onclick=()=>{nvp.classList.add('on');nvpBg.classList.add('on')};
+document.getElementById('nvpX').onclick=nvpClose;nvpBg.onclick=nvpClose;
+nvp.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',nvpClose));
+nvp.querySelector('[data-lang]').onclick=e=>{e.preventDefault();setLang('en');nvpClose();scrollTo({top:0,behavior:'smooth'})};
+nvp.querySelector('[data-chat]').onclick=e=>{nvpClose();openChat(e)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')nvpClose()});
+setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':'fr');
+</script>
+</body>
+</html>
