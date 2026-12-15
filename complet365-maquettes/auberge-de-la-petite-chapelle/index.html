@@ -123,14 +123,15 @@ header .btn{padding:.65rem 1.05rem}
 /* Chapelle et saisons */
 .chapel{background:var(--olive-soft)}
 .chapel-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
-.seasons{display:flex;gap:.5rem;margin-top:2.2rem}
-.seasons button{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:.6rem 1.1rem;font-weight:700;cursor:pointer}
-.seasons button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.chapel-view{position:relative;margin-top:1.2rem;border-radius:10px;overflow:hidden;aspect-ratio:21/9;background:#cfcbb5}
-.chapel-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
-.chapel-view img.on{opacity:1}
-.chapel-view figcaption{position:absolute;left:1.2rem;bottom:1.2rem;right:1.2rem;color:#fff;font-weight:600;text-shadow:0 2px 14px rgba(0,0,0,.6);max-width:46ch;font-size:1.02rem}
-@media (max-width:700px){.chapel-view{aspect-ratio:4/3}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem);margin-top:2.6rem;align-items:start}
+.card{background:#fff;padding:.8rem .8rem 1.1rem;border-radius:4px;box-shadow:0 22px 40px -22px rgba(40,38,20,.45);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.card figcaption{padding:.9rem .2rem 0}
+.card b{display:block;font:400 1.6rem/1.1 var(--serif);color:var(--brick)}
+.card span{font-size:.93rem;color:var(--muted)}
+.c1{transform:rotate(-1.6deg)}.c2{transform:rotate(1.2deg) translateY(1.6rem)}.c3{transform:rotate(-.8deg)}
+.card:hover{transform:rotate(0) translateY(-6px)}
+@media (max-width:860px){.cards{grid-template-columns:1fr;max-width:460px}.c2{transform:rotate(1.2deg)}}
 
 /* Route */
 .road{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
@@ -329,17 +330,11 @@ footer b{font:400 1.4rem var(--serif);color:#fff}
 <section id="chapelle" class="chapel">
   <div class="wrap">
     <div class="chapel-head rise"><div style="max-width:720px"><h2 data-t="chT">La petite chapelle, <em>à chaque saison</em></h2><p class="lead" style="margin-top:.8rem" data-t="chP">Dans un quartier boisé de La Tuque, l’auberge et sa chapelle ont été rénovées en 2012, en gardant tout leur cachet d’époque.</p></div></div>
-    <div class="seasons" role="group" aria-label="Saisons" id="seasons">
-      <button type="button" data-s="0" aria-pressed="true" data-t="sSum">Été</button>
-      <button type="button" data-s="1" aria-pressed="false" data-t="sAut">Automne</button>
-      <button type="button" data-s="2" aria-pressed="false" data-t="sWin">Hiver</button>
+    <div class="cards rise">
+      <figure class="card c1"><img loading="lazy" src="https://aubergelatuque.ca/img/Auberge%20et%20chapelle.jpg" alt="L’auberge et la chapelle en été" data-ta="altSum"><figcaption><b data-t="sSum">Été</b><span data-t="cSum">L’auberge et sa chapelle, au milieu d’une vaste propriété.</span></figcaption></figure>
+      <figure class="card c2"><img loading="lazy" src="https://aubergelatuque.ca/img/Automne.jpg" alt="La chapelle à l’automne" data-ta="altAut"><figcaption><b data-t="sAut">Automne</b><span data-t="cAut">Les couleurs de l’automne autour de la chapelle.</span></figcaption></figure>
+      <figure class="card c3"><img loading="lazy" src="https://aubergelatuque.ca/img/IMG_00000429.jpg" alt="La chapelle sous la neige" data-ta="altWin"><figcaption><b data-t="sWin">Hiver</b><span data-t="cWin">La neige, et les sentiers de motoneige à deux pas.</span></figcaption></figure>
     </div>
-    <figure class="chapel-view rise" id="chapelView">
-      <img class="on" src="https://aubergelatuque.ca/img/Auberge%20et%20chapelle.jpg" alt="L’auberge et la chapelle en été" data-ta="altSum">
-      <img loading="lazy" src="https://aubergelatuque.ca/img/Automne.jpg" alt="La chapelle à l’automne" data-ta="altAut">
-      <img loading="lazy" src="https://aubergelatuque.ca/img/IMG_00000429.jpg" alt="La chapelle sous la neige" data-ta="altWin">
-      <figcaption id="chapelCap"></figcaption>
-    </figure>
   </div>
 </section>
 
@@ -458,7 +453,7 @@ const I18N={en:{brandSub:"4-sun B&B · La Tuque",mRooms:"Rooms",mBf:"Breakfast",
 h1:"A period house, <em style=\"color:#e6e195\">in the heart of La Tuque</em>",heroP:"Five rooms with wood panelling and hardwood floors, a little chapel in the garden, and downtown less than 100 metres away.",heroAsk:"Request my dates",heroRooms:"Tour the rooms",stars:"4-sun CITQ B&B",tH:"Your night, breakfast included",tR1:"Rooms",tR1v:"from $175 for two",tR2:"Montague Brown Suite",tR2v:"$220 for two",tR3:"Healthy breakfast",tR3v:"3 courses, included",tR4:"Cancellation",tR4v:"free more than 3 weeks ahead",
 hT:"Come in, <em style=\"color:#e6e195\">choose your floor</em>",hP:"Tap a room of the house: front, back or under the roof, each one has its own character.",hint:"The four rooms are upstairs; the suite takes up the third floor.",names:"Each room bears the name of someone who helped the region prosper at the start of the last century: the history of La Tuque, in the spotlight.",
 bfT:"Mornings come <em>in three courses</em>",bfP:"Every stay includes a healthy breakfast each morning in the period dining room.",c1:"courses every morning",c1s:"A proper meal to start the day",c2:"main dishes to choose from",c2s:"Pick whichever you fancy that day",c3:"extra",c3s:"Breakfast is included in every stay",
-chT:"The little chapel, <em>in every season</em>",chP:"In a wooded part of La Tuque, the inn and its chapel were fully renovated in 2012, keeping all their period charm.",sSum:"Summer",sAut:"Autumn",sWin:"Winter",
+chT:"The little chapel, <em>in every season</em>",chP:"In a wooded part of La Tuque, the inn and its chapel were fully renovated in 2012, keeping all their period charm.",sSum:"Summer",sAut:"Autumn",sWin:"Winter",cSum:"The inn and its chapel, on a large property.",cAut:"Autumn colours around the chapel.",cWin:"Snow, with the snowmobile trails close by.",
 rT:"The drive is <em>a journey in itself</em>",rP:"La Tuque is 167 km north of Trois-Rivières, on Route 155 along the Saint-Maurice River.",f1:"Tourisme Mauricie made it a touring route: the Route des Rivières.",f2:"The travel agency Authentik Canada ranked it first for its panoramic views.",f3:"On site: direct access to snowmobile trails, bike paths and downtown restaurants.",kmT:"of scenic road",
 kT:"Good to know",kP:"House rules, clear before you book.",k1T:"Arrival and departure",k1P:"Check-in between 4 and 9 pm, check-out by 11 am. Arriving early or leaving late? Your luggage can stay at the inn.",k2T:"Cancellation",k2P:"Depending on notice before arrival:",k2a:"3+ weeks: no fee",k2b:"3 to 1 week: 50%",k2c:"under 1 week: 100%",k3T:"Payment",k3P:"Visa, MasterCard, debit or cash. Payment is due on arrival.",k4T:"A smoke-free house",k4P:"Cigarettes, vaping and candles are not allowed on site or in the inn. Pets are not admitted.",k5T:"Peace and quiet first",k5P:"Rooms are meant for rest: no visitors in the inn unless agreed with the owners.",k6T:"Beds",k6P:"Queen beds without springs, in high-density foam. The rooms’ layout does not allow an extra bed.",
 aT:"Your dates, <em>our answer</em>",aP:"Enter your dates and room: you see the price of your stay right away, and we confirm availability. Not sure? Give us a call.",dMail:"Email",dAddr:"Address",dCitq:"Rating",dCitqV:"4-sun CITQ B&B · establishment no. 295236",fT:"Booking request",fIn:"Arrival",fOut:"Departure",fRoom:"Room",fPpl:"Occupancy",fP2:"Two people",fP1:"One person",fName:"Your name",estL:"Your stay, before taxes",fSend:"Send my request",fNote:"2026 rates, breakfast included. Lodging tax (3.5%), GST (5%) and QST (9.975%) are added.",
@@ -476,8 +471,6 @@ function renderPanel(a){const r=ROOMS[CUR],t=r[LANG],el=document.getElementById(
  const b=el.querySelector('[data-room]');if(b)b.onclick=()=>{document.getElementById('fRoom').value=b.dataset.room;estimate()};
  if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
 document.querySelectorAll('#houseSvg .zone').forEach(z=>{const go=()=>{CUR=z.dataset.r;renderPanel(true)};z.addEventListener('click',go);z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
-function renderSeason(){document.querySelectorAll('#chapelView img').forEach((im,i)=>im.classList.toggle('on',i===SEA));document.getElementById('chapelCap').textContent=SEAS[LANG][SEA];document.querySelectorAll('#seasons button').forEach((b,i)=>b.setAttribute('aria-pressed',i===SEA))}
-document.querySelectorAll('#seasons button').forEach(b=>b.onclick=()=>{SEA=+b.dataset.s;renderSeason()});
 function roomOptions(){const s=document.getElementById('fRoom'),v=s.value||'mc';s.innerHTML=ORDER.map(k=>`<option value="${k}">${k==='mb'?(LANG==='en'?'Montague Brown Suite':'Suite Montague Brown'):ROOMS[k].name} · ${money(ROOMS[k].p[1])}</option>`).join('');s.value=v}
 function nights(){const a=new Date(document.getElementById('fIn').value),b=new Date(document.getElementById('fOut').value);const n=Math.round((b-a)/864e5);return isNaN(n)||n<1?0:n}
 function estimate(){const n=nights(),r=ROOMS[document.getElementById('fRoom').value],ppl=document.getElementById('fPpl').value;const v=document.getElementById('estV'),s=document.getElementById('estN');
@@ -486,7 +479,7 @@ function estimate(){const n=nights(),r=ROOMS[document.getElementById('fRoom').va
 ['fIn','fOut','fRoom','fPpl'].forEach(id=>document.getElementById(id).addEventListener('change',estimate));
 (function(){const d=new Date();d.setDate(d.getDate()+14);const o=new Date(d);o.setDate(o.getDate()+2);const f=x=>x.toISOString().slice(0,10);document.getElementById('fIn').value=f(d);document.getElementById('fOut').value=f(o);document.getElementById('fIn').min=f(new Date())})();
 document.getElementById('askForm').onsubmit=e=>{e.preventDefault();const k=document.getElementById('fRoom').value,n=nights();const room=k==='mb'?'Suite Montague Brown':'Chambre '+ROOMS[k].name;const body=`Bonjour,\n\nJe souhaite réserver : ${room}\nArrivée : ${document.getElementById('fIn').value}\nDépart : ${document.getElementById('fOut').value} (${n} nuit${n>1?'s':''})\nOccupation : ${document.getElementById('fPpl').value==='1'?'une personne':'deux personnes'}\n\nMerci de me confirmer la disponibilité.\n${document.getElementById('fName').value}`;location.href='mailto:info@aubergelatuque.ca?subject='+encodeURIComponent('Demande de réservation — '+room)+'&body='+encodeURIComponent(body)};
-function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('[data-st]').forEach(e=>e.textContent=tr(e.dataset.st));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderPanel(false);renderSeason();roomOptions();estimate();resetChat()}
+function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('[data-st]').forEach(e=>e.textContent=tr(e.dataset.st));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderPanel(false);roomOptions();estimate();resetChat()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
 const go=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');go.unobserve(e.target)}}),{threshold:.35});go.observe(document.getElementById('routeBox'));
