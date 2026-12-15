@@ -154,29 +154,77 @@ header .btn{padding:.65rem 1.1rem}
 @media (max-width:900px){.season-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.season-grid{grid-template-columns:1fr}}
 
-/* Activités */
-.acts-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2rem;margin-top:2.5rem}
-.act{padding:1.1rem 0;border-bottom:1px solid var(--line)}
-.act a{text-decoration:none;font:400 1.15rem var(--serif);color:var(--forest)}
-.act a:hover{color:var(--river)}
-.act small{display:block;font-size:.85rem;font-weight:700;color:var(--moss);margin-top:.15rem}
-.act p{font-size:.93rem;color:var(--muted);margin-top:.3rem}
-@media (max-width:900px){.acts-list{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.acts-list{grid-template-columns:1fr}}
+/* Le carnet */
+.carnet{background:var(--paper)}
+.carnet-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.filters button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.55rem 1rem;font-weight:600;font-size:.9rem;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.filters button:hover{border-color:var(--forest)}
+.filters button[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.5rem}
+.card{position:relative;display:flex;flex-direction:column;text-decoration:none;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.02);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,opacity .4s}
+.card:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 22px 40px -22px rgba(30,58,47,.45)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.card:hover img{transform:scale(1.06)}
+.card>div{padding:1rem 1.1rem 1.2rem}
+.card h3{font-size:1.12rem;color:var(--forest);line-height:1.2}
+.card p{font-size:.92rem;color:var(--muted);margin-top:.35rem}
+.card em{display:inline-block;margin-top:.7rem;font-style:normal;font-weight:700;color:var(--forest);border-bottom:2px solid var(--butter)}
+.stamp{position:absolute;top:.8rem;right:.8rem;background:var(--butter);color:var(--forest);font-weight:700;font-size:.78rem;padding:.35rem .65rem;border-radius:6px;transform:rotate(3deg);box-shadow:0 4px 10px rgba(0,0,0,.15);outline:1.5px dashed rgba(30,58,47,.45);outline-offset:-4px}
+.card.feature{grid-column:span 2;grid-row:span 2;background:var(--forest);border-color:var(--forest)}
+.card.feature img{aspect-ratio:auto;flex:1;min-height:260px}
+.card.feature h3{color:#fff;font-size:1.8rem}
+.card.feature p{color:#c7d6ce;font-size:1rem}
+.card.feature em{color:#fff}
+.card.out{opacity:0;transform:scale(.96);pointer-events:none}
+.card.gone{display:none}
+.card.enter{animation:cardIn .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.carnet-help{margin-top:2rem;color:var(--muted)}
+.carnet-help a{font-weight:700;color:var(--forest)}
+@media (max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}.card.feature{grid-row:auto}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}.card.feature{grid-column:auto}}
 
-/* Contact */
+/* Nous joindre */
 .contact{background:var(--linen)}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
-.contact dl{margin-top:1.5rem;display:grid;gap:1rem}
-.contact dt{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--river)}
-.contact dd a{font-weight:700}
-form.ask{background:#fff;border-radius:22px;padding:1.8rem;display:grid;gap:.9rem;border:1px solid var(--line)}
-form.ask h3{color:var(--forest)}
-form.ask label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;font-weight:600;color:var(--muted)}
-form.ask input,form.ask textarea{border:1.5px solid var(--line);padding:.75rem;border-radius:12px;background:var(--paper);font-size:1rem}
-form.ask small{font-size:.82rem;color:var(--muted)}
-.map{grid-column:1/-1;height:300px;border:0;width:100%;border-radius:20px}
-@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.4rem;align-items:stretch}
+.call{background:var(--forest);color:#e9efe9;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.call::after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:var(--butter);opacity:.12}
+.status{display:inline-flex;align-items:center;gap:.55rem;align-self:flex-start;background:rgba(255,255,255,.1);border-radius:999px;padding:.4rem .85rem;font-size:.88rem;font-weight:600}
+.status i{width:9px;height:9px;border-radius:50%;background:#9fd48a;box-shadow:0 0 0 0 rgba(159,212,138,.7);animation:pulse 2s infinite}
+.status.closed i{background:#f2c94c;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(159,212,138,0)}100%{box-shadow:0 0 0 0 rgba(159,212,138,0)}}
+.call h2{color:#fff;margin-top:1.2rem;font-size:clamp(2rem,3.6vw,2.8rem)}
+.call-sub{color:#b9cbc2;margin-top:.8rem;max-width:40ch}
+.call-big{display:inline-flex;align-items:center;gap:.8rem;margin-top:1.6rem;font:400 clamp(1.9rem,4vw,2.6rem) var(--serif);color:var(--butter);text-decoration:none;white-space:nowrap}
+.call-big svg{width:34px;height:34px;flex:none;background:var(--butter);color:var(--forest);border-radius:50%;padding:7px}
+.call-big:hover{color:#fff}
+.hours{color:#b9cbc2;margin-top:.3rem;font-size:.95rem}
+.call dl{display:grid;gap:1rem;margin-top:auto;padding-top:2rem}
+.call dt{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9fb5aa}
+.call dd{color:#fff}
+.call dd a{color:#fff;font-weight:700}
+.badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem}
+.badges span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.35rem .8rem;font-size:.82rem;color:#dbe6e0}
+.letter{position:relative;background:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.4rem);display:grid;gap:.95rem;border:1px solid var(--line);background-image:linear-gradient(transparent 31px,rgba(53,89,84,.06) 32px);background-size:100% 32px}
+.letter h3{font-size:2rem;color:var(--forest)}
+.letter-stamp{position:absolute;top:1.3rem;right:1.3rem;width:92px;height:72px;object-fit:cover;border:5px solid #fff;outline:2px dashed var(--line);transform:rotate(4deg);box-shadow:0 6px 14px rgba(0,0,0,.15)}
+.letter label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;font-weight:600;color:var(--muted)}
+.letter input,.letter select,.letter textarea{border:1.5px solid var(--line);padding:.75rem;border-radius:12px;background:var(--paper);font-size:1rem;transition:border-color .2s,box-shadow .2s}
+.letter input:focus,.letter select:focus,.letter textarea:focus{outline:0;border-color:var(--forest);box-shadow:0 0 0 3px rgba(242,201,76,.45)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.row3{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:.8rem}
+.letter-foot{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.letter-foot small{color:var(--muted);font-size:.84rem;max-width:34ch}
+.letter-foot small a{color:var(--forest);font-weight:700}
+.mapwrap{position:relative;margin-top:1.4rem;border-radius:24px;overflow:hidden;height:340px}
+.map{width:100%;height:100%;border:0;filter:saturate(.85)}
+.map-card{position:absolute;left:1.2rem;bottom:1.2rem;background:#fff;border-radius:16px;padding:1rem 1.2rem;display:flex;flex-direction:column;gap:.3rem;box-shadow:0 14px 30px -12px rgba(0,0,0,.35)}
+.map-card b{font:400 1.3rem var(--serif);color:var(--forest)}
+.map-card span{font-size:.9rem;color:var(--muted)}
+.map-card .btn{margin-top:.5rem;padding:.6rem 1rem;align-self:flex-start}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}.row3{grid-template-columns:1fr 1fr}.row3 label:last-child{grid-column:1/-1}}
+@media (max-width:520px){.row2{grid-template-columns:1fr}.letter-stamp{width:70px;height:54px}}
 footer{background:var(--forest);color:#c7d6ce;padding:2.5rem 0;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
 footer b{font:400 1.25rem var(--serif);color:#fff}
@@ -374,47 +422,70 @@ footer b{font:400 1.25rem var(--serif);color:#fff}
   </div>
 </section>
 
-<section id="activites">
+<section id="activites" class="carnet">
   <div class="wrap">
-    <div class="rise" style="max-width:760px"><h2 data-t="aT">Nos bonnes adresses</h2><p class="lead" style="margin-top:.8rem" data-t="aP">À la croisée d’Orford, de Magog et d’Owl’s Head. Besoin d’aide pour planifier votre séjour ? Appelez-nous au 819 919-5554.</p></div>
-    <div class="acts-list rise">
-      <div class="act"><a href="https://www.abbaye.ca/" target="_blank" rel="noopener">Abbaye Saint-Benoît-du-Lac</a><p data-t="a1">Fromages, compotes, cidres et confitures des moines bénédictins.</p></div>
-      <div class="act"><a href="https://www.lesjardinsbolton.com/" target="_blank" rel="noopener">Les Jardins Bolton</a><p data-t="a2">Produits locaux, pizzas au four à bois chaque week-end d’été.</p></div>
-      <div class="act"><a href="https://www.lamarjolaine.info/" target="_blank" rel="noopener">Théâtre La Marjolaine</a><p data-t="a3">Le plus vieux théâtre d’été toujours en activité au Québec.</p></div>
-      <div class="act"><a href="https://bleulavande.com/" target="_blank" rel="noopener">Bleu Lavande</a><p data-t="a4">Visites libres et guidées, boutique ouverte à l’année.</p></div>
-      <div class="act"><a href="https://savondescantons.com/" target="_blank" rel="noopener">Savon des Cantons</a><p data-t="a5">Savons et produits végétaliens, dont le savon de Castille.</p></div>
-      <div class="act"><a href="https://www.sepaq.com/pq/mor/" target="_blank" rel="noopener">Parc national du Mont-Orford</a><p data-t="a6">Randonnée, ski de fond et raquette.</p></div>
-      <div class="act"><a href="https://www.lescorrespondances.ca/" target="_blank" rel="noopener">Les Correspondances d’Eastman</a><small data-t="a7s">En septembre</small><p data-t="a7">Le grand festival littéraire.</p></div>
-      <div class="act"><a href="https://tourdesarts.com/" target="_blank" rel="noopener">Tour des Arts</a><small data-t="a8s">En juillet</small><p data-t="a8">Artistes et artisans dans leurs ateliers.</p></div>
-      <div class="act"><a href="https://www.laroutedesvins.ca/" target="_blank" rel="noopener">Route des vins Brome-Missisquoi</a><p data-t="a9">Vingt vignobles, en voiture ou à vélo.</p></div>
-      <div class="act"><a href="https://www.orford.mu/" target="_blank" rel="noopener">Orford Musique</a><p data-t="a10">Des concerts toute l’année.</p></div>
-      <div class="act"><a href="https://www.laroutedesvins.ca/" target="_blank" rel="noopener">Fête des Vendanges</a><small data-t="a11s">En septembre</small><p data-t="a11">Rencontrez les viticulteurs de la région.</p></div>
-      <div class="act"><a href="#forfaits">Spa Bolton</a><small data-t="a12s">À 2 minutes à pied</small><p data-t="a12">Été comme hiver, le spa en nature.</p></div>
+    <div class="carnet-head rise">
+      <div><h2 data-t="aT">Le carnet de la maison</h2><p class="lead" style="margin-top:.8rem" data-t="aP">À la croisée d’Orford, de Magog et d’Owl’s Head : nos adresses préférées, pour chaque envie.</p></div>
+      <div class="filters" role="group" aria-label="Filtrer" id="filters">
+        <button type="button" data-f="all" aria-pressed="true" data-t="fAll">Tout</button>
+        <button type="button" data-f="taste" aria-pressed="false" data-t="fTaste">Saveurs et boutiques</button>
+        <button type="button" data-f="nature" aria-pressed="false" data-t="fNature">Nature</button>
+        <button type="button" data-f="culture" aria-pressed="false" data-t="fCulture">Culture et festivals</button>
+      </div>
     </div>
+    <div class="cards" id="cards">
+      <a class="card feature" data-c="nature" href="#forfaits"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/06/bois-1.jpg" alt=""><span class="stamp" data-t="k12s">2 min à pied</span><div><h3>Spa Bolton</h3><p data-t="a12">Notre voisin. Été comme hiver, le spa en nature, et des forfaits à réserver avec votre séjour.</p><em data-t="seePacks">Voir les forfaits</em></div></a>
+      <a class="card" data-c="taste" href="https://www.abbaye.ca/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/abbaye.jpg" alt=""><div><h3>Abbaye Saint-Benoît-du-Lac</h3><p data-t="a1">Fromages, compotes, cidres et confitures des moines bénédictins.</p></div></a>
+      <a class="card" data-c="taste" href="https://www.lesjardinsbolton.com/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2025/05/Pizza.jpeg" alt=""><span class="stamp" data-t="k2s">Week-ends d’été</span><div><h3>Les Jardins Bolton</h3><p data-t="a2">Produits locaux et pizzas au four à bois.</p></div></a>
+      <a class="card" data-c="culture" href="https://www.lamarjolaine.info/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/ART_Theatre_La_Marjolaine-1-1600x1063-1-1024x680-1.jpg" alt=""><span class="stamp" data-t="k3s">Depuis 1960</span><div><h3>Théâtre La Marjolaine</h3><p data-t="a3">Le plus vieux théâtre d’été toujours en activité au Québec.</p></div></a>
+      <a class="card" data-c="taste" href="https://bleulavande.com/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/image-bleu-lavande59306-1024x575.jpeg" alt=""><div><h3>Bleu Lavande</h3><p data-t="a4">Visites libres et guidées, boutique ouverte à l’année.</p></div></a>
+      <a class="card" data-c="nature" href="https://www.sepaq.com/pq/mor/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/parc-orford.jpg" alt=""><div><h3>Parc national du Mont-Orford</h3><p data-t="a6">Les plus beaux points de vue des Cantons : randonnée, ski de fond, raquette.</p></div></a>
+      <a class="card" data-c="taste" href="https://savondescantons.com/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/fixedw_large_4x-e1580852958945-1024x642-1.jpg" alt=""><div><h3>Savon des Cantons</h3><p data-t="a5">Savons et produits végétaliens, dont le savon de Castille.</p></div></a>
+      <a class="card" data-c="culture" href="https://www.lescorrespondances.ca/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/resize-e1580860984256.jpg" alt=""><span class="stamp" data-t="k7s">Septembre</span><div><h3>Les Correspondances d’Eastman</h3><p data-t="a7">Le grand festival littéraire.</p></div></a>
+      <a class="card" data-c="culture" href="https://tourdesarts.com/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/brush-painting-color-paint-102127-e1580859860293-1024x636-1.jpg" alt=""><span class="stamp" data-t="k8s">Juillet</span><div><h3>Tour des Arts</h3><p data-t="a8">Artistes et artisans dans leurs ateliers.</p></div></a>
+      <a class="card" data-c="taste" href="https://www.laroutedesvins.ca/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/vins.jpg" alt=""><div><h3>Route des vins Brome-Missisquoi</h3><p data-t="a9">Vingt vignobles, en voiture ou à vélo.</p></div></a>
+      <a class="card" data-c="culture" href="https://www.orford.mu/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/orford-musique-3067574-e1580854553957-1024x635-1.jpg" alt=""><span class="stamp" data-t="k10s">Toute l’année</span><div><h3>Orford Musique</h3><p data-t="a10">Des concerts de jeunes musiciens de haut niveau.</p></div></a>
+      <a class="card" data-c="culture" href="https://www.fetedesvendanges.com/" target="_blank" rel="noopener"><img loading="lazy" src="https://boiseriviere.com/wp-content/uploads/2020/03/IMG_6787-1024x683-1.jpg" alt=""><span class="stamp" data-t="k11s">Septembre</span><div><h3>Fête des Vendanges</h3><p data-t="a11">Rencontrez les viticulteurs de la région.</p></div></a>
+    </div>
+    <p class="carnet-help rise" data-t="aHelp">Besoin d’aide pour planifier votre séjour ? <a href="tel:+18199195554">819 919-5554</a>, de 8 h à 20 h.</p>
   </div>
 </section>
 
 <section id="contact" class="contact">
   <div class="wrap">
-    <div>
-      <h2 data-t="coT">Nous joindre</h2>
-      <p class="lead" style="margin-top:.8rem" data-t="coP">Disponibilités, renseignements, idées pour votre séjour : il nous fera plaisir de vous aider.</p>
-      <dl>
-        <dt data-t="dTel">Téléphone</dt><dd><a href="tel:+18199195554">819 919-5554</a> · <span data-t="dHours">de 8 h à 20 h, 7 jours sur 7</span></dd>
-        <dt data-t="dMail">Courriel</dt><dd><a href="mailto:info@boiseriviere.com">info@boiseriviere.com</a></dd>
-        <dt data-t="dAddr">Adresse</dt><dd>895 route Missisquoi, Bolton-Est (Québec) J0E 1G0</dd>
-        <dt data-t="dCitq">Établissement CITQ</dt><dd>n° 120691</dd>
-      </dl>
+    <div class="contact-grid">
+      <aside class="call rise">
+        <p class="status" id="status"><i></i><span></span></p>
+        <h2 data-t="coT">On vous répond, de vive voix.</h2>
+        <p class="call-sub" data-t="coP">Disponibilités, forfaits, idées pour votre séjour : il nous fera plaisir de vous aider.</p>
+        <a class="call-big" href="tel:+18199195554"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>819 919-5554</a>
+        <p class="hours" data-t="dHours">De 8 h à 20 h, 7 jours sur 7</p>
+        <dl>
+          <div><dt data-t="dMail">Courriel</dt><dd><a href="mailto:info@boiseriviere.com">info@boiseriviere.com</a></dd></div>
+          <div><dt data-t="dAddr">Adresse</dt><dd>895 route Missisquoi<br>Bolton-Est (Québec) J0E 1G0</dd></div>
+        </dl>
+        <div class="badges"><span data-t="b1">Borne électrique sur place</span><span>CITQ n° 120691</span></div>
+      </aside>
+      <form class="letter rise" id="ask">
+        <img class="letter-stamp" src="https://boiseriviere.com/wp-content/uploads/2021/12/DSC08590-1024x685.jpg" alt="">
+        <h3 data-t="fT">Écrivez-nous</h3>
+        <div class="row2">
+          <label><span data-t="fName">Votre nom</span><input required name="n" autocomplete="name"></label>
+          <label><span data-t="fMail">Votre courriel</span><input required type="email" name="e" autocomplete="email"></label>
+        </div>
+        <div class="row3">
+          <label><span data-t="fIn">Arrivée</span><input type="date" name="i"></label>
+          <label><span data-t="fOut">Départ</span><input type="date" name="o"></label>
+          <label><span data-t="fRoom">Chambre</span><select name="r"><option value="" data-t="fAny">Pas encore décidé</option><option>La Mésange</option><option>La Monarde</option><option>La Missisquoi</option></select></label>
+        </div>
+        <label><span data-t="fMsg">Votre message</span><textarea rows="4" name="m" data-tp="fMsgPh" placeholder="Une allergie, une occasion spéciale, une question sur les forfaits…"></textarea></label>
+        <div class="letter-foot"><button class="btn btn-forest" type="submit" data-t="fSend">Envoyer</button><small data-t="fNote">Ce message n’est pas une réservation. Pour réserver tout de suite : <a href="#" class="book">nos disponibilités</a>.</small></div>
+      </form>
     </div>
-    <form class="ask" id="ask">
-      <h3 data-t="fT">Une question ?</h3>
-      <label><span data-t="fName">Votre nom</span><input required name="n"></label>
-      <label><span data-t="fMail">Votre courriel</span><input required type="email" name="e"></label>
-      <label><span data-t="fMsg">Votre message</span><textarea rows="4" name="m"></textarea></label>
-      <button class="btn btn-forest" type="submit" data-t="fSend">Envoyer</button>
-      <small data-t="fNote">Ce formulaire ne constitue pas une réservation : pour réserver, utilisez le bouton « Réserver ».</small>
-    </form>
-    <iframe class="map" loading="lazy" title="Plan d'accès" src="https://www.google.com/maps?q=895+route+Missisquoi,+Bolton-Est,+QC+J0E+1G0&output=embed"></iframe>
+    <div class="mapwrap rise">
+      <iframe class="map" loading="lazy" title="Plan d'accès" src="https://www.google.com/maps?q=895+route+Missisquoi,+Bolton-Est,+QC+J0E+1G0&output=embed"></iframe>
+      <div class="map-card"><b>Boisé Rivière</b><span data-t="mapTxt">À 2 minutes à pied du Spa Bolton</span><a class="btn btn-butter" href="https://www.google.com/maps/dir/?api=1&destination=895+route+Missisquoi+Bolton-Est+QC+J0E+1G0" target="_blank" rel="noopener" data-t="mapGo">Itinéraire</a></div>
+    </div>
   </div>
 </section>
 </main>
@@ -479,8 +550,8 @@ ruT:"Good to know",ru1:"Check-in 3 to 8 pm, check-out 11 am",ru2:"2-night stays 
 bfT:"Breakfast, served in the sunroom",bfP:"The flower garden in summer, birds at the feeders in winter. The bread, maple syrup, honey and jam are homemade; eggs, coffee, fruit and vegetables come from within 15 km.",c1T:"To start",c1:"A fruit juice, then coffee prepared by our in-house barista, loose-leaf tea, herbal tea or hot chocolate.",c2T:"Then something fresh",c2:"Fresh fruit, yogurt and homemade granola, or morning pudding.",c3T:"Finally, the chef’s dish",c3:"Savoury or sweet: grilled vegetable frittata, omelette with Saint-Benoît-du-Lac Abbey cheese, crêpes with strawberry compote, orange French toast…",bfNote:"An allergy or intolerance? Let us know in advance and we will adapt your breakfast.",
 pT:"Spa Bolton is our neighbour",pP:"Two minutes on foot and you are there. Summer or winter: a thermal experience in nature and riverside massages. Book your stay and the spa together, and save.",f1T:"Relaxation package",f1a:"2 nights double occupancy, 2 gourmet healthy breakfasts",f1b:"Spa access for 2 (Extended Relaxation, noon to 9 pm)",f1c:"Rental of 2 bathrobes and 2 towels",f1c2:"Rental of 2 bathrobes and 2 towels",from:"From",from2:"From",per:"per person, taxes extra",per2:"per person, taxes extra",f2T:"Massage package",f2a:"2 nights double occupancy, 2 gourmet healthy breakfasts",f2b:"One 60-minute massage and full-day spa access for 2",soon:"Owl’s Head ski package and La Marjolaine theatre package: details to come for the 2026-2027 season.",
 seaT:"When to come to Boisé Rivière",seaP:"Every season has its reasons, all from your own region.",se1T:"Summer",se1w:"June to August",se1P:"Swimming in the Missisquoi, the garden in bloom, La Marjolaine theatre and the Tour des Arts in July.",se2T:"Autumn",se2w:"September and October",se2P:"Brome-Missisquoi wine route, the Grape Harvest Festival and the Correspondances d’Eastman in September.",se3T:"Winter",se3w:"December to March",se3P:"Skiing at Owl’s Head, snowshoeing along the river, the outdoor spa in the snow.",se4T:"Spring",se4w:"April and May",se4P:"Hiking in Mont-Orford National Park and the first flowers in the garden.",
-aT:"Our favourite places",aP:"Where Orford, Magog and Owl’s Head meet. Need help planning your stay? Call us at 819 919-5554.",a1:"Cheeses, compotes, ciders and jams made by the Benedictine monks.",a2:"Local produce, wood-fired pizzas every summer weekend.",a3:"Quebec’s oldest summer theatre still running.",a4:"Free and guided visits, shop open year-round.",a5:"Vegan soaps and body products, including the famous Castile soap.",a6:"Hiking, cross-country skiing and snowshoeing.",a7s:"In September",a7:"The great literary festival.",a8s:"In July",a8:"Artists and craftspeople in their studios.",a9:"Twenty vineyards, by car or by bike.",a10:"Concerts all year round.",a11s:"In September",a11:"Meet the region’s winemakers.",a12s:"A 2-minute walk",a12:"The outdoor spa, summer or winter.",
-coT:"Contact us",coP:"Availability, information, ideas for your stay: we will be happy to help.",dTel:"Phone",dHours:"8 am to 8 pm, 7 days a week",dMail:"Email",dAddr:"Address",dCitq:"CITQ establishment",fT:"A question?",fName:"Your name",fMail:"Your email",fMsg:"Your message",fSend:"Send",fNote:"This form is not a booking: to book, use the “Book” button.",ftSub:"Country B&B · Eastern Townships",dockBook:"Book",dockTel:"Call",
+aT:"The house notebook",fAll:"All",fTaste:"Food and shops",fNature:"Nature",fCulture:"Culture and festivals",k12s:"2-min walk",seePacks:"See the packages",k2s:"Summer weekends",k3s:"Since 1960",k7s:"September",k8s:"July",k10s:"All year",k11s:"September",aHelp:"Need help planning your stay? <a href=\"tel:+18199195554\">819 919-5554</a>, 8 am to 8 pm.",b1:"EV charger on site",fIn:"Arrival",fOut:"Departure",fRoom:"Room",fAny:"Not decided yet",fMsgPh:"An allergy, a special occasion, a question about the packages…",mapTxt:"A 2-minute walk from Spa Bolton",mapGo:"Directions",aTold:"x",aP:"Where Orford, Magog and Owl’s Head meet: our favourite places, for every mood.",a1:"Cheeses, compotes, ciders and jams made by the Benedictine monks.",a2:"Local produce, wood-fired pizzas every summer weekend.",a3:"Quebec’s oldest summer theatre still running.",a4:"Free and guided visits, shop open year-round.",a5:"Vegan soaps and body products, including the famous Castile soap.",a6:"The best views in the Townships: hiking, cross-country skiing, snowshoeing.",a7s:"In September",a7:"The great literary festival.",a8s:"In July",a8:"Artists and craftspeople in their studios.",a9:"Twenty vineyards, by car or by bike.",a10:"Concerts by top young musicians.",a11s:"In September",a11:"Meet the region’s winemakers.",a12s:"A 2-minute walk",a12:"Our neighbour. The outdoor spa, summer or winter, with packages to book with your stay.",
+coT:"We’ll answer, in person.",coP:"Availability, packages, ideas for your stay: we will be happy to help.",dTel:"Phone",dHours:"8 am to 8 pm, 7 days a week",dMail:"Email",dAddr:"Address",dCitq:"CITQ establishment",fT:"Write to us",fName:"Your name",fMail:"Your email",fMsg:"Your message",fSend:"Send",fNote:"This message is not a booking. To book right now: <a href=\"#\" class=\"book\">our availability</a>.",ftSub:"Country B&B · Eastern Townships",dockBook:"Book",dockTel:"Call",
 invite:"Hello! A room, a spa package, a question about the area? I can help.",helpSub:"I’ll help you choose",chatSub:"Virtual assistant of Boisé Rivière",chatPh:"Ask your question…",chatSend:"Send",
 altHero:"The big yellow house of Boisé Rivière",altSun:"The sunroom",altRead:"Reading corner",altRiver:"The Missisquoi River",altGarden:"The flower garden",altTable:"Breakfast table in the sunroom",altCoffee:"Hand-brewed coffee",altOmelet:"The chef’s omelette",altForest:"The forest and the river"}};
 const FR={};document.querySelectorAll('[data-t]').forEach(e=>FR[e.dataset.t]=e.innerHTML);document.querySelectorAll('[data-ta]').forEach(e=>FR[e.dataset.ta]=e.alt);document.querySelectorAll('[data-tp]').forEach(e=>FR[e.dataset.tp]=e.placeholder);
@@ -490,10 +561,14 @@ function renderRoom(anim){const r=ROOMS[ROOM],t=r[LANG],el=document.getElementBy
   el.innerHTML=`<img src="${r.img}" alt="${t.alt}"><div><h3>${r.name}</h3><p class="tag">${t.tag}</p><p>${t.p}</p><ul>${t.li.map(x=>`<li>${x}</li>`).join('')}</ul><div class="price"><div><b>${r.pS} $</b><span>${t.s}</span></div><div><b>${r.pD} $</b><span>${t.d}</span></div></div><a class="btn btn-forest book" href="${BOOK}${LANG.toUpperCase()}" target="_blank" rel="noopener">${LANG==='en'?'Book '+r.name:'Réserver '+r.name}</a></div>`;
   if(anim){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
 document.querySelectorAll('.door').forEach(d=>d.onclick=()=>{ROOM=+d.dataset.room;document.querySelectorAll('.door').forEach(x=>x.setAttribute('aria-pressed',x===d));renderRoom(true)});
-function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderRoom(false);resetChat()}
+function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderRoom(false);resetChat();status()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 document.addEventListener('click',e=>{const a=e.target.closest('.book');if(a&&!a.target){e.preventDefault();window.open(BOOK+LANG.toUpperCase(),'_blank','noopener')}});
-document.getElementById('ask').onsubmit=e=>{e.preventDefault();const f=e.target;location.href='mailto:info@boiseriviere.com?subject='+encodeURIComponent('Demande — '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' · '+f.e.value)};
+document.getElementById('ask').onsubmit=e=>{e.preventDefault();const f=e.target,en=LANG==='en';const lines=[f.i.value&&((en?'Arrival: ':'Arrivée : ')+f.i.value),f.o.value&&((en?'Departure: ':'Départ : ')+f.o.value),f.r.value&&((en?'Room: ':'Chambre : ')+f.r.value),'',f.m.value,'',f.n.value+' · '+f.e.value].filter(x=>x!==false&&x!==undefined).join('\n');location.href='mailto:info@boiseriviere.com?subject='+encodeURIComponent((en?'Request — ':'Demande — ')+f.n.value)+'&body='+encodeURIComponent(lines)};
+/* Filtres du carnet */
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{const f=b.dataset.f;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));const cards=[...document.querySelectorAll('#cards .card')];cards.forEach(c=>{const show=f==='all'||c.dataset.c===f;if(!show){c.classList.add('out');setTimeout(()=>{if(c.classList.contains('out'))c.classList.add('gone')},350)}else{const was=c.classList.contains('gone');c.classList.remove('out','gone');if(was){c.classList.remove('enter');void c.offsetWidth;c.classList.add('enter')}}})});
+/* Ouvert maintenant ? (heure de Bolton-Est) */
+function status(){const h=+new Intl.DateTimeFormat('en-CA',{hour:'numeric',hour12:false,timeZone:'America/Toronto'}).format(new Date());const open=h>=8&&h<20,el=document.getElementById('status'),en=LANG==='en';el.classList.toggle('closed',!open);el.querySelector('span').textContent=open?(en?'We’re answering the phone right now':'On répond au téléphone en ce moment'):(en?'Phone line opens at 8 am (Québec time)':'Téléphone ouvert dès 8 h (heure du Québec)')}
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
 const CH={fr:{hello:"Bonjour, je suis Boisé Conseil, l’assistant virtuel de Boisé Rivière. Que puis-je faire pour vous ?",chips:["Tarifs des chambres","Le déjeuner","Forfaits Spa Bolton","Mon chien","Annulation","Que faire autour ?"],
  a:{rates:"La Mésange : 125 $ (simple) / 140 $ (double). La Monarde : 135 $ / 150 $. La Missisquoi : 145 $ / 160 $. Le déjeuner 3 services est inclus. <a href='#chambres'>Voir les chambres</a>.",
