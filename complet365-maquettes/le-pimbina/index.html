@@ -97,46 +97,59 @@ header .btn{padding:.65rem 1.1rem}
 @media (max-width:860px){.moment{grid-template-columns:1fr}.moments button{padding:.6rem .5rem;font-size:.88rem}}
 
 /* Chambres */
-.rooms-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:2.4rem}
-.rooms-tabs button{display:flex;align-items:baseline;gap:.5rem;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:.8rem 1.1rem;cursor:pointer;text-align:left;transition:border-color .2s,transform .2s}
-.rooms-tabs button:hover{transform:translateY(-2px)}
-.rooms-tabs b{font:400 2rem/1 var(--serif);color:var(--berry)}
-.rooms-tabs span{font-weight:700;font-size:.92rem}
-.rooms-tabs button[aria-pressed="true"]{border-color:var(--berry);box-shadow:0 0 0 3px var(--berry-soft)}
-.room{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.5rem,4vw,3rem);margin-top:1.4rem;background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(1rem,2.5vw,1.6rem);align-items:center}
-.room .pics{display:grid;grid-template-columns:2fr 1fr;gap:.6rem}
-.room .pics img{width:100%;height:100%;object-fit:cover;border-radius:16px;aspect-ratio:4/3}
-.room .pics img:nth-child(2){aspect-ratio:auto}
-.room h3{font-size:2.4rem}
+.rooms-tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem;margin-top:2.4rem}
+.rooms-tabs button{position:relative;border:0;padding:0;background:none;cursor:pointer;text-align:left;border-radius:16px;overflow:hidden;aspect-ratio:4/3;transition:transform .25s}
+.rooms-tabs button img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.rooms-tabs button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(20,14,16,.78));transition:background .3s}
+.rooms-tabs button:hover img{transform:scale(1.06)}
+.rooms-tabs .lab{position:absolute;left:.8rem;bottom:.6rem;z-index:1;color:#fff;display:flex;align-items:baseline;gap:.45rem}
+.rooms-tabs .lab b{font:400 2rem/1 var(--serif)}
+.rooms-tabs .lab span{font-weight:700;font-size:.85rem}
+.rooms-tabs button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--birch),0 0 0 5px var(--berry);transform:translateY(-3px)}
+.rooms-tabs button[aria-pressed="true"]::after{background:linear-gradient(180deg,transparent 30%,rgba(122,24,50,.85))}
+.room{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);margin-top:2rem;align-items:center}
+.room .stage{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:#e9e4dc}
+.room .stage img{width:100%;height:100%;object-fit:cover;animation:fadein .5s ease}
+@keyframes fadein{from{opacity:.2;transform:scale(1.02)}}
+.room .num{position:absolute;left:1.2rem;top:.6rem;font:400 clamp(4.5rem,9vw,7.5rem)/1 var(--serif);color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.room .thumbs{position:absolute;right:1rem;bottom:1rem;display:flex;gap:.45rem}
+.room .thumbs button{width:64px;height:48px;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,.7);padding:0;cursor:pointer;opacity:.75}
+.room .thumbs button[aria-pressed="true"]{border-color:#fff;opacity:1}
+.room .thumbs img{width:100%;height:100%;object-fit:cover;animation:none}
+.room h3{font-size:clamp(2.2rem,3.4vw,3rem)}
 .room .tag{font-weight:700;color:var(--berry);margin:.3rem 0 .8rem}
 .room ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.45rem 1rem;margin:1.1rem 0 1.4rem;font-size:.93rem}
 .room li{display:flex;gap:.45rem}
 .room li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--berry);margin-top:.55rem}
-.room.swap{animation:swap .45s ease}
-.rooms-note{margin-top:1rem;font-size:.92rem;color:var(--muted)}
-@media (max-width:900px){.room{grid-template-columns:1fr}.room ul{grid-template-columns:1fr}}
+.room .info.swap{animation:swap .45s ease}
+.rooms-note{margin-top:1.4rem;font-size:.92rem;color:var(--muted)}
+@media (max-width:900px){.room{grid-template-columns:1fr}.rooms-tabs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:42%;overflow-x:auto;padding:.4rem .2rem;scrollbar-width:none}}
+@media (max-width:520px){.room ul{grid-template-columns:1fr}.room .thumbs button{width:52px;height:40px}}
 
 /* Distances */
 .near{background:var(--pine);color:#e7efea}
 .near .lead{color:#b4c4bb}
-.ruler{position:relative;margin-top:3rem;padding-top:4.5rem}
-.ruler-line{position:relative;height:4px;border-radius:4px;background:rgba(255,255,255,.15)}
-.ruler-line::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,#f3a9bb,var(--berry));transform:scaleX(0);transform-origin:left;transition:transform 2s cubic-bezier(.65,0,.35,1)}
+.ruler{margin-top:3rem;overflow-x:auto;scrollbar-width:none}
+.ruler::-webkit-scrollbar{display:none}
+.ruler .inner{position:relative;height:13rem;min-width:760px;margin:0 70px}
+.ruler-line{position:absolute;left:0;right:0;top:6.2rem;height:4px;border-radius:4px;background:rgba(255,255,255,.15)}
+.ruler-line::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,#f3a9bb,var(--berry));transform:scaleX(0);transform-origin:left;transition:transform 2.2s cubic-bezier(.65,0,.35,1)}
 .ruler.go .ruler-line::after{transform:scaleX(1)}
-.home{position:absolute;left:0;top:3.2rem;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:#fff;border:5px solid var(--berry)}
-.stop{position:absolute;top:0;transform:translateX(-50%);text-align:center;width:140px;opacity:0;transition:opacity .6s ease}
+.home{position:absolute;left:0;top:6.2rem;width:26px;height:26px;margin:-11px 0 0 -13px;border-radius:50%;background:#fff;border:6px solid var(--berry);z-index:2}
+.home-l{position:absolute;left:0;top:8rem;transform:translateX(-50%);font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#f3a9bb;white-space:nowrap}
+.stop{position:absolute;top:0;height:6.2rem;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;width:150px;padding-bottom:1.1rem;opacity:0;transition:opacity .6s ease}
+.stop.down{top:6.2rem;justify-content:flex-start;padding:1.3rem 0 0}
 .ruler.go .stop{opacity:1}
-.stop b{display:block;font:400 2rem/1 var(--serif);color:#fff}
-.stop span{display:block;font-size:.82rem;color:#b4c4bb;line-height:1.3;margin-top:.2rem}
-.stop::after{content:"";position:absolute;left:50%;top:4.15rem;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#f3a9bb}
-.stop.down{top:6rem}
-.stop.down::after{top:-1.85rem}
-.ruler{height:12rem}
-.partners{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
-.partner{border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1.3rem}
-.partner h3{font-size:1.5rem;color:#fff}
-.partner p{color:#b4c4bb;font-size:.95rem;margin-top:.3rem}
-@media (max-width:860px){.ruler{overflow-x:auto;height:13rem}.ruler-line,.ruler .inner{min-width:760px}.partners{grid-template-columns:1fr}}
+.stop b{font:400 2.1rem/1 var(--serif);color:#fff}
+.stop span{font-size:.82rem;color:#b4c4bb;line-height:1.3;margin-top:.25rem}
+.stop::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#f3a9bb}
+.stop.down::after{bottom:auto;top:-4px}
+.stop.down b{order:1}
+.partners{margin-top:3.5rem;display:grid;grid-template-columns:1fr 1fr;column-gap:3rem;border-top:1px solid rgba(255,255,255,.16)}
+.partner{display:grid;grid-template-columns:13rem 1fr;gap:1rem;padding:1.15rem 0;border-bottom:1px solid rgba(255,255,255,.16);align-items:baseline}
+.partner h3{font-size:1.45rem;color:#fff}
+.partner p{color:#b4c4bb;font-size:.95rem}
+@media (max-width:860px){.partners{grid-template-columns:1fr}.partner{grid-template-columns:1fr;gap:.2rem}}
 
 /* Vélo */
 .bike{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
@@ -245,13 +258,13 @@ footer b{font:400 1.5rem var(--serif);color:#fff}
 <main id="top">
 <section class="hero">
   <div class="wrap hero-grid">
-    <div class="rise">
+    <div>
       <h1 data-t="h1">Ralentir, <em>respirer</em>, décrocher.</h1>
       <p data-t="heroP">Un gîte de charme de cinq chambres à Mont-Tremblant : déjeuner maison le matin, spa extérieur quatre saisons le soir, et le coin du feu entre les deux.</p>
       <div class="acts"><a class="btn btn-berry book" href="#" data-t="heroBook">Voir les disponibilités</a><a class="btn btn-line" href="#journee" data-t="heroDay">Une journée au Pimbina</a></div>
       <ul><li data-t="c1">Déjeuner maison inclus</li><li data-t="c2">Spa extérieur 4 saisons</li><li data-t="c3">P’tit Train du Nord à 800 m</li><li data-t="c4">Stationnement gratuit</li></ul>
     </div>
-    <div class="hero-pics rise">
+    <div class="hero-pics">
       <img class="p1" src="https://static.wixstatic.com/media/ad45e7_88a174e2f7724f3ea823b204a08482c8~mv2.jpg/v1/fit/w_1400,h_1400,q_82/salon.jpg" alt="Le salon et son foyer de pierre" data-ta="altSalon" fetchpriority="high">
       <img class="p2" src="https://static.wixstatic.com/media/8ad3c2_bf52a0cd08f14d1fae4bfbb64250e9da~mv2.png/v1/fit/w_900,h_900,q_82/maison.jpg" alt="La maison du Pimbina" data-ta="altHouse">
       <span class="tagc" data-t="tagc">Village de Tremblant à 9 km</span>
@@ -285,9 +298,9 @@ footer b{font:400 1.5rem var(--serif);color:#fff}
   <div class="wrap">
     <div class="rise" style="max-width:780px"><h2 data-t="nT">Tout est à <em style="color:#f3a9bb">deux pas</em></h2><p class="lead" style="margin-top:.8rem" data-t="nP">Le point de départ idéal pour les Laurentides, en toute saison. Et la navette gratuite de Mont-Tremblant s’arrête juste devant la maison.</p></div>
     <div class="ruler" id="ruler">
-      <div class="inner" style="position:relative">
+      <div class="inner">
         <div class="ruler-line"></div>
-        <span class="home" title="Le Pimbina"></span>
+        <span class="home" title="Le Pimbina"></span><span class="home-l">Le Pimbina</span>
       </div>
     </div>
     <div class="partners rise">
@@ -387,11 +400,11 @@ en:[['Morning','Homemade breakfast','Every morning, two dishes that change from 
 ['Daytime','The Laurentians at your door','The P’tit Train du Nord 800 m away, Domaine Saint-Bernard 7 km, Tremblant village 9 km, the national park 27 km. And the free shuttle stops right outside.',['Skiing, snowshoeing, cross-country, cycling','Partners: Scandinave Spa, D-Tour Tremblant, Héli-Tremblant'],'8ad3c2_af3924af9bcf45bda2b51eee84c6c69b~mv2.jpg'],
 ['Evening','The spa, then the fireside','After your day, the outdoor spa, open all year, then an evening in the lounge by the big stone fireplace.',['Four-season outdoor spa','Perfect for a getaway for two'],'ad45e7_88a174e2f7724f3ea823b204a08482c8~mv2.jpg']]};
 const EQ={fr:['Salle de bain privée avec douche','Télévision avec Chromecast et Fire TV Stick','Climatisation et chauffage individuels','Produits de bain Oneka, fabriqués au Québec','Sèche-cheveux','Déjeuner maison inclus'],en:['Private bathroom with shower','TV with Chromecast and Fire TV Stick','Individual air conditioning and heating','Oneka bath products, made in Québec','Hairdryer','Homemade breakfast included']};
-const ROOMS=[{n:'1',name:'King',img:['8ad3c2_e44d9f399a6a4e61a43c331e31adf077~mv2.jpg','ad45e7_e6a3838ef5d741e1a2919391a04d549b~mv2.jpg'],fr:{t:'Spacieuse et chaleureuse',p:'Un lit King, du charme et du confort : idéale pour une escapade à deux.',b:'Lit King · 2 personnes'},en:{t:'Spacious and warm',p:'A king bed, charm and comfort: perfect for a getaway for two.',b:'King bed · 2 guests'}},
-{n:'2',name:'Queen',img:['8ad3c2_a6af2c7c56424de485c18a2c2dc40a8f~mv2.jpg','ad45e7_dca3b61eb9664a9fa92ed68aa8eb0c14~mv2.jpg'],fr:{t:'Intime et douillette',p:'Plus modeste par la taille, soigneusement aménagée : un vrai petit cocon pour deux.',b:'Lit Queen · 2 personnes'},en:{t:'Intimate and cosy',p:'Smaller in size, carefully furnished: a true little cocoon for two.',b:'Queen bed · 2 guests'}},
-{n:'3',name:'Queen',img:['8ad3c2_82e0915897fc464182b5748f95226fe8~mv2.jpg','ad45e7_d1d6f75e432b4adf95f90326e6c1d997~mv2.jpg'],fr:{t:'Mobilier d’époque',p:'Le charme du mobilier d’époque et le confort d’aujourd’hui, dans une ambiance apaisante.',b:'Lit Queen · 2 personnes'},en:{t:'Period furniture',p:'The charm of period furniture with today’s comfort, in a soothing atmosphere.',b:'Queen bed · 2 guests'}},
-{n:'4',name:'Suite',img:['ad45e7_cb8f4dc516b94966a97ff3b0bc6f6914~mv2.jpg','ad45e7_87e29d2c8b724b6aaf53a05165fe1953~mv2.jpg'],fr:{t:'La plus spacieuse, avec coin salon',p:'Un coin salon privé avec sofa, et au choix un lit King ou deux lits simples.',b:'King ou 2 lits simples · 2 personnes'},en:{t:'The most spacious, with a sitting area',p:'A private sitting area with sofa, and a king bed or two singles, as you prefer.',b:'King or 2 singles · 2 guests'}},
-{n:'5',name:'Queen RDC',img:['8ad3c2_3b8ab327773744dea0559f40e4b4e711~mv2.jpg','ad45e7_03c24175cc7b4189adfa8acc45a9a81f~mv2.jpg'],fr:{t:'Au rez-de-chaussée, sans escalier',p:'La plus grande de nos chambres Queen, appréciée de ceux qui préfèrent éviter les escaliers.',b:'Lit Queen · 2 personnes'},en:{t:'Ground floor, no stairs',p:'Our largest Queen room, loved by guests who prefer to avoid stairs.',b:'Queen bed · 2 guests'}}];
+const ROOMS=[{n:'1',name:'King',img:['8ad3c2_e44d9f399a6a4e61a43c331e31adf077~mv2.jpg','ad45e7_e6a3838ef5d741e1a2919391a04d549b~mv2.jpg','8ad3c2_a349e63e89994d7b9b588ed7b8de856e~mv2.jpg'],fr:{t:'Spacieuse et chaleureuse',p:'Un lit King, du charme et du confort : idéale pour une escapade à deux.',b:'Lit King · 2 personnes'},en:{t:'Spacious and warm',p:'A king bed, charm and comfort: perfect for a getaway for two.',b:'King bed · 2 guests'}},
+{n:'2',name:'Queen',img:['ad45e7_3ec4e18709ac401bade281f4adc9fc33~mv2.jpg','8ad3c2_a6af2c7c56424de485c18a2c2dc40a8f~mv2.jpg','ad45e7_dca3b61eb9664a9fa92ed68aa8eb0c14~mv2.jpg','8ad3c2_fe11f909f4214997a88e4a0a1e3f1872~mv2.jpg'],fr:{t:'Intime et douillette',p:'Plus modeste par la taille, soigneusement aménagée : un vrai petit cocon pour deux.',b:'Lit Queen · 2 personnes'},en:{t:'Intimate and cosy',p:'Smaller in size, carefully furnished: a true little cocoon for two.',b:'Queen bed · 2 guests'}},
+{n:'3',name:'Queen',img:['ad45e7_eedadc8cfc8345b581007e20b273628d~mv2.jpg','8ad3c2_82e0915897fc464182b5748f95226fe8~mv2.jpg','ad45e7_d1d6f75e432b4adf95f90326e6c1d997~mv2.jpg','ad45e7_863a2f4ee08541a5b69099328fca44ee~mv2.jpg'],fr:{t:'Mobilier d’époque',p:'Le charme du mobilier d’époque et le confort d’aujourd’hui, dans une ambiance apaisante.',b:'Lit Queen · 2 personnes'},en:{t:'Period furniture',p:'The charm of period furniture with today’s comfort, in a soothing atmosphere.',b:'Queen bed · 2 guests'}},
+{n:'4',name:'Suite',img:['ad45e7_cb8f4dc516b94966a97ff3b0bc6f6914~mv2.jpg','ad45e7_e6e1c27801134c52af108dafe7a73e40~mv2.jpg','ad45e7_87e29d2c8b724b6aaf53a05165fe1953~mv2.jpg'],fr:{t:'La plus spacieuse, avec coin salon',p:'Un coin salon privé avec sofa, et au choix un lit King ou deux lits simples.',b:'King ou 2 lits simples · 2 personnes'},en:{t:'The most spacious, with a sitting area',p:'A private sitting area with sofa, and a king bed or two singles, as you prefer.',b:'King or 2 singles · 2 guests'}},
+{n:'5',name:'Queen RDC',img:['ad45e7_058bfe4bd1784a46b037a2db129e4e62~mv2.jpg','8ad3c2_3b8ab327773744dea0559f40e4b4e711~mv2.jpg','ad45e7_03c24175cc7b4189adfa8acc45a9a81f~mv2.jpg'],fr:{t:'Au rez-de-chaussée, sans escalier',p:'La plus grande de nos chambres Queen, appréciée de ceux qui préfèrent éviter les escaliers.',b:'Lit Queen · 2 personnes'},en:{t:'Ground floor, no stairs',p:'Our largest Queen room, loved by guests who prefer to avoid stairs.',b:'Queen bed · 2 guests'}}];
 const STOPS=[[800,'800 m','P’tit Train du Nord','P’tit Train du Nord'],[5000,'5 km','Scandinave Spa','Scandinave Spa'],[7000,'7 km','Domaine Saint-Bernard','Domaine Saint-Bernard'],[9000,'9 km','Village de Tremblant','Tremblant village'],[27000,'27 km','Parc national du Mont-Tremblant','Mont-Tremblant National Park']];
 const I18N={en:{brandSub:"Country B&B · Mont-Tremblant",mDay:"A day here",mRooms:"Rooms",mNear:"Around us",mBike:"By bike",mContact:"Contact",mHelper:"Pimbina Conseil",hdrBook:"Book",h1:"Slow down, <em>breathe</em>, unplug.",heroP:"A charming five-room B&B in Mont-Tremblant: homemade breakfast in the morning, a four-season outdoor spa in the evening, and the fireside in between.",heroBook:"Check availability",heroDay:"A day at Le Pimbina",c1:"Homemade breakfast included",c2:"Four-season outdoor spa",c3:"P’tit Train du Nord 800 m away",c4:"Free parking",tagc:"Tremblant village 9 km away",
 dT:"A day at Le Pimbina",dP:"From the first coffee to the last soak under the stars: tap a moment of the day.",m0:"Morning",m1:"Daytime",m2:"Evening",rT:"Five rooms, <em>five cocoons</em>",rP:"Each with a private bathroom, individual air conditioning and heating, and Oneka bath products made in Québec. Homemade breakfast included.",rNote:"Rooms welcome adults and children aged 12 and over.",
@@ -408,9 +421,13 @@ function renderMoment(a){const m=MOM[LANG][MO],el=document.getElementById('momen
  el.innerHTML=`<img src="${W(m[4],1400)}" alt=""><div><h3>${m[1]}</h3><p>${m[2]}</p><ul>${m[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
  document.querySelectorAll('#moments button').forEach((b,i)=>b.setAttribute('aria-pressed',i===MO));if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
 document.querySelectorAll('#moments button').forEach(b=>b.onclick=()=>{MO=+b.dataset.m;renderMoment(true)});
-function renderRooms(a){const tabs=document.getElementById('roomTabs');tabs.innerHTML='';ROOMS.forEach((r,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===RO);b.innerHTML=`<b>#${r.n}</b><span>${r.name}</span>`;b.onclick=()=>{RO=i;renderRooms(true)};tabs.appendChild(b)});
- const r=ROOMS[RO],t=r[LANG],el=document.getElementById('room');el.innerHTML=`<div class="pics"><img src="${W(r.img[0],1200)}" alt=""><img src="${W(r.img[1],700)}" alt=""></div><div><h3>${r.name} #${r.n}</h3><p class="tag">${t.t}</p><p>${t.p}</p><p style="margin-top:.6rem;font-weight:700">${t.b}</p><ul>${EQ[LANG].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-berry book" href="${BOOK}${LANG.toUpperCase()}" target="_blank" rel="noopener">${LANG==='en'?'Rates and availability':'Voir les tarifs et disponibilités'}</a></div>`;if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
-function renderRuler(){const inner=document.querySelector('#ruler .inner');inner.querySelectorAll('.stop').forEach(s=>s.remove());const sc=d=>Math.log10(d/400)/Math.log10(30000/400)*100;STOPS.forEach((s,i)=>{const e=document.createElement('div');e.className='stop'+(i%2?' down':'');e.style.left=sc(s[0])+'%';e.style.transitionDelay=(.35+i*.35)+'s';e.innerHTML=`<b>${s[1]}</b><span>${LANG==='en'?s[3]:s[2]}</span>`;inner.appendChild(e)})}
+let PH=0;
+function renderRooms(a){const tabs=document.getElementById('roomTabs');tabs.innerHTML='';ROOMS.forEach((r,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===RO);b.setAttribute('aria-label',(LANG==='en'?'Room ':'Chambre ')+r.name+' #'+r.n);b.innerHTML=`<img src="${W(r.img[0],480)}" alt="" loading="lazy"><span class="lab"><b>#${r.n}</b><span>${r.name}</span></span>`;b.onclick=()=>{RO=i;PH=0;renderRooms(true)};tabs.appendChild(b)});
+ const r=ROOMS[RO],t=r[LANG],el=document.getElementById('room');
+ el.innerHTML=`<div class="stage"><img id="roomPic" src="${W(r.img[PH],1400)}" alt="${r.name} #${r.n}"><span class="num">#${r.n}</span><div class="thumbs">${r.img.map((im,j)=>`<button type="button" aria-pressed="${j===PH}" aria-label="Photo ${j+1}"><img src="${W(im,200)}" alt=""></button>`).join('')}</div></div><div class="info"><h3>${r.name} #${r.n}</h3><p class="tag">${t.t}</p><p>${t.p}</p><p style="margin-top:.6rem;font-weight:700">${t.b}</p><ul>${EQ[LANG].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-berry" href="${BOOK}${LANG.toUpperCase()}" target="_blank" rel="noopener">${LANG==='en'?'Rates and availability':'Voir les tarifs et disponibilités'}</a></div>`;
+ el.querySelectorAll('.thumbs button').forEach((b,j)=>b.onclick=()=>{PH=j;el.querySelector('#roomPic').src=W(r.img[j],1400);el.querySelector('#roomPic').style.animation='none';void el.offsetWidth;el.querySelector('#roomPic').style.animation='';el.querySelectorAll('.thumbs button').forEach((x,k)=>x.setAttribute('aria-pressed',k===j))});
+ if(a){const inf=el.querySelector('.info');inf.classList.add('swap')}}
+function renderRuler(){const inner=document.querySelector('#ruler .inner');inner.querySelectorAll('.stop').forEach(s=>s.remove());const sc=d=>Math.log10(d/350)/Math.log10(27000/350)*100;STOPS.forEach((s,i)=>{const e=document.createElement('div');e.className='stop'+(i%2?' down':'');e.style.left=sc(s[0])+'%';e.style.transitionDelay=(.35+i*.35)+'s';e.innerHTML=`<b>${s[1]}</b><span>${LANG==='en'?s[3]:s[2]}</span>`;inner.appendChild(e)})}
 function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderMoment(false);renderRooms(false);renderRuler();resetChat()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 document.addEventListener('click',e=>{const a=e.target.closest('.book');if(a&&!a.target){e.preventDefault();window.open(BOOK+LANG.toUpperCase(),'_blank','noopener')}});
