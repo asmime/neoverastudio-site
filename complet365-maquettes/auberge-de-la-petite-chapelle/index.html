@@ -50,16 +50,16 @@ nav.menu a:hover{border-color:var(--brick)}
 .lang button{border:0;background:none;padding:.4rem .7rem;font-weight:700;font-size:.82rem;cursor:pointer;color:var(--muted)}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
 header .btn{padding:.65rem 1.05rem}
-@media (max-width:1240px){.bar{flex-wrap:wrap;row-gap:.4rem}nav.menu{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-bottom:.3rem}nav.menu::-webkit-scrollbar{display:none}.tools{margin-left:auto}}
+@media (max-width:1420px){.bar{flex-wrap:wrap;row-gap:.4rem}nav.menu{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-bottom:.3rem}nav.menu::-webkit-scrollbar{display:none}.tools{margin-left:auto}}
 @media (max-width:600px){.brand small,.tools .tel{display:none}header .btn{padding:.55rem .8rem;font-size:.85rem}}
 
 /* Héros */
 .hero{position:relative;min-height:min(86svh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.04);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes settle{to{transform:none}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,22,18,.1) 30%,rgba(15,22,18,.78))}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,22,18,.72) 0%,rgba(15,22,18,.35) 45%,transparent 70%),linear-gradient(180deg,transparent 45%,rgba(15,22,18,.7))}
 .hero .wrap{position:relative;z-index:1;padding:0 0 clamp(2.5rem,6vw,4.5rem);display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:end}
-.hero h1{font-size:clamp(2.9rem,6.6vw,5.8rem)}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.9rem)}
 .hero p{margin-top:1.1rem;font-size:1.15rem;max-width:44ch;color:#e9ece6}
 .hero .acts{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
 .hero .btn-line{color:#fff}
