@@ -1,101 +1,519 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Auberge de la Petite Chapelle — Proposition Complet365</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--sand:#f5efe5;--sea:#7a4430;--deep:#2b2220;--coral:#b07d33;--ink:#1c2326;--muted:#5d6b70;--r:18px;--head:'Playfair Display',serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
-img{display:block;max-width:100%}a{color:inherit}
-.wrap{width:min(1120px,92vw);margin:auto}
-.ribbon{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding:8px 12px}.ribbon b{color:#fff3e8;font-weight:600}
-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--sand) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{font-family:var(--head);font-size:20px;font-weight:600;color:var(--deep);text-decoration:none}
-.logo small{font-family:Inter;font-size:12px;color:var(--muted);font-weight:500;margin-left:6px;letter-spacing:.08em}
-nav{display:flex;gap:22px;font-size:15px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--deep)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}.btn.ghost{background:transparent;border:1.5px solid #fff;color:#fff}
-.hero{position:relative;min-height:84vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;animation:zoom 18s ease-out both}
-@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,color-mix(in srgb,var(--deep) 88%,transparent))}
-.hero .wrap{position:relative;z-index:1;padding-bottom:9vh}
-.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:13px;opacity:.9}
-h1{font-family:var(--head);font-weight:600;font-size:clamp(38px,6vw,72px);line-height:1.05;margin:.3em 0 .35em;max-width:13em}
-.hero p{font-size:clamp(17px,2vw,20px);max-width:34em;opacity:.95;margin:0 0 28px}.cta{display:flex;flex-wrap:wrap;gap:12px}
-section{padding:96px 0}
-h2{font-family:var(--head);font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 18px;color:var(--deep)}
-.lead{font-size:19px;color:var(--muted);max-width:38em}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
-.fact{background:#fff;border-radius:var(--r);padding:24px}.fact b{display:block;font-family:var(--head);font-size:28px;color:var(--sea)}.fact span{color:var(--muted);font-size:15px}
-.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}.split img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
-.list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}.list li{display:flex;gap:12px;align-items:flex-start}
-.list li:before{content:"";flex:0 0 10px;height:10px;margin-top:8px;border-radius:50%;background:var(--coral)}
-.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:14px;margin-top:40px}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gallery figure{margin:0;overflow:hidden;border-radius:16px}
-.gallery figure:hover img{transform:scale(1.05)}.gallery .big{grid-row:span 2}
-.dark{background:var(--deep);color:#fff}.dark h2{color:#fff}.dark .lead{color:rgba(255,255,255,.78)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
-.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);overflow:hidden}
-.card img{aspect-ratio:16/9;object-fit:cover;width:100%}.card div{padding:20px 22px 24px}.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:rgba(255,255,255,.78);font-size:15px}
-.stay{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}.stay article{background:#fff;border-radius:24px;padding:34px}
-.stay h3{font-family:var(--head);font-size:26px;margin:0 0 8px;color:var(--deep)}.stay p{color:var(--muted);margin:0 0 22px}
-.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
-blockquote{margin:0;background:#fff;border-radius:var(--r);padding:28px}blockquote p{font-family:var(--head);font-size:19px;margin:0 0 14px;color:var(--deep)}blockquote cite{font-style:normal;color:var(--muted);font-size:14px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.contact dl{margin:0;display:grid;gap:18px}
-.contact dt{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.65)}.contact dd{margin:2px 0 0;font-size:18px}
-.mapbox{border-radius:24px;overflow:hidden;min-height:320px;background:#ddd}.mapbox iframe{width:100%;height:340px;border:0;display:block}
-footer{padding:34px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(0,0,0,.08)}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.hero img{animation:none}.reveal{opacity:1;transform:none}}
-@media (max-width:860px){nav{display:none}.facts{grid-template-columns:1fr 1fr}.split,.stay,.contact{grid-template-columns:1fr}.cards,.quotes{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.gallery .big{grid-column:span 2}section{padding:72px 0}}
+:root{--brick:#7c2b24;--brick-d:#5f1f19;--trim:#f5f4ef;--spruce:#22352c;--spruce-2:#2e463a;--olive:#bdb860;--olive-soft:#eceac7;--ink:#1d1b19;--muted:#5c5852;--line:#dedbd2;
+--serif:"Gloock",Georgia,serif;--sans:"Schibsted Grotesk",system-ui,sans-serif;--wrap:min(1180px,calc(100% - 2.5rem))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{font:400 1.04rem/1.65 var(--sans);color:var(--ink);background:var(--trim);-webkit-font-smoothing:antialiased}
+::selection{background:var(--brick);color:#fff}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+img{display:block;max-width:100%}
+a{color:inherit}
+a[href^="tel"]{white-space:nowrap}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(2.3rem,4.8vw,3.9rem)}
+h2 em,h1 em{font-style:normal;color:var(--brick)}
+p{text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.lead{font-size:1.12rem;max-width:58ch;color:var(--muted)}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:.98rem;padding:.95rem 1.45rem;border-radius:6px;transition:background .2s,transform .2s}
+.btn-brick{background:var(--brick);color:#fff}.btn-brick:hover{background:var(--brick-d)}
+.btn-line{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+.prop{background:#000;color:#cfd2cc;font-size:.86rem;text-align:center;padding:.55rem 1rem}
+.prop strong{color:#fff}
+.prop button{background:none;border:0;color:#e6e195;font-weight:700;cursor:pointer;margin-left:.6rem;border-bottom:1px solid #e6e195}
+header{position:sticky;top:0;z-index:50;background:rgba(245,244,239,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.4rem;padding:.75rem 0}
+.brand{text-decoration:none;display:flex;align-items:center;gap:.7rem;flex-shrink:0;white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}
+.brand span{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font:400 1.35rem var(--serif)}
+.brand small{font-size:.72rem;color:var(--muted);font-weight:600;letter-spacing:.04em}
+nav.menu{display:flex;gap:1.2rem;margin-left:auto}
+nav.menu a{text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.menu a:hover{border-color:var(--brick)}
+.tools{display:flex;align-items:center;gap:.7rem}
+.tools .tel{text-decoration:none;font-weight:700;font-size:.9rem}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:6px;overflow:hidden}
+.lang button{border:0;background:none;padding:.4rem .7rem;font-weight:700;font-size:.82rem;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+header .btn{padding:.65rem 1.05rem}
+@media (max-width:1240px){.bar{flex-wrap:wrap;row-gap:.4rem}nav.menu{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-bottom:.3rem}nav.menu::-webkit-scrollbar{display:none}.tools{margin-left:auto}}
+@media (max-width:600px){.brand small,.tools .tel{display:none}header .btn{padding:.55rem .8rem;font-size:.85rem}}
+
+/* Héros */
+.hero{position:relative;min-height:min(86svh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.04);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,22,18,.1) 30%,rgba(15,22,18,.78))}
+.hero .wrap{position:relative;z-index:1;padding:0 0 clamp(2.5rem,6vw,4.5rem);display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:end}
+.hero h1{font-size:clamp(2.9rem,6.6vw,5.8rem)}
+.hero p{margin-top:1.1rem;font-size:1.15rem;max-width:44ch;color:#e9ece6}
+.hero .acts{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
+.hero .btn-line{color:#fff}
+.ticket{background:var(--trim);color:var(--ink);border-radius:8px;padding:1.3rem 1.4rem;box-shadow:0 30px 60px -25px rgba(0,0,0,.6)}
+.ticket .row{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.ticket .row:last-child{border:0}
+.ticket b{font-weight:800}
+.ticket .t-h{font:400 1.35rem var(--serif);margin-bottom:.3rem}
+.ticket .stars{color:var(--brick);font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{min-height:auto;padding-top:16rem}}
+
+/* Maison en coupe */
+.house-sec{background:var(--spruce);color:#e6ece7}
+.house-sec .lead{color:#b5c3ba}
+.house-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,4vw,3.5rem);margin-top:3rem;align-items:start}
+.house svg{width:100%;height:auto;overflow:visible}
+.house .roof{fill:#3c5447}
+.house .wall{fill:#f3efe6}
+.house .floorline{stroke:#c9c2b2;stroke-width:3}
+.house .zone{cursor:pointer;fill:#ebe5d6;transition:fill .25s}
+.house .zone:hover{fill:#e0d6be}
+.house .zone[aria-pressed="true"]{fill:var(--olive)}
+.house .zone:focus-visible{outline:none;stroke:var(--brick);stroke-width:4}
+.house text{font-family:var(--sans);font-size:15px;font-weight:700;fill:#2a2723;pointer-events:none}
+.house text.sm{font-size:12px;font-weight:600;fill:#5c5852}
+.house .side{font-size:12px;font-weight:800;letter-spacing:.12em;fill:#9fb3a7;text-transform:uppercase}
+.house .win{fill:#9fb7c2;pointer-events:none}
+.house .hint{margin-top:1rem;color:#b5c3ba;font-size:.92rem}
+.panel{background:var(--trim);color:var(--ink);border-radius:10px;overflow:hidden}
+.panel .pics{display:grid;grid-template-columns:2fr 1fr;gap:3px;background:var(--trim)}
+.panel .pics img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.panel .pics img:nth-child(2){aspect-ratio:auto}
+.panel .body{padding:1.4rem 1.5rem 1.6rem}
+.panel .where{font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brick)}
+.panel h3{font-size:clamp(1.9rem,3vw,2.5rem);margin:.25rem 0 .6rem}
+.panel ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.panel li{background:var(--olive-soft);border-radius:4px;padding:.3rem .65rem;font-size:.86rem;font-weight:600}
+.price{display:flex;gap:1.6rem;align-items:baseline;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1rem;margin-top:.4rem}
+.price div{display:flex;flex-direction:column}
+.price small{font-size:.8rem;color:var(--muted);font-weight:600}
+.price b{font:400 2rem/1.1 var(--serif)}
+.price .btn{margin-left:auto}
+.panel.swap{animation:swap .45s ease}
+@keyframes swap{from{opacity:0;transform:translateY(10px)}}
+.names{margin-top:1.6rem;font-size:.95rem;color:#b5c3ba;max-width:62ch}
+@media (max-width:960px){.house-grid{grid-template-columns:1fr}}
+
+/* Petit-déjeuner */
+.bf{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.bf .stack{position:relative;height:clamp(380px,42vw,520px)}
+.bf .stack img{position:absolute;object-fit:cover;border-radius:8px}
+.bf .stack .a{left:0;top:0;width:72%;height:76%}
+.bf .stack .b{right:0;bottom:0;width:52%;height:54%;border:8px solid var(--trim)}
+.courses{list-style:none;margin-top:1.8rem;counter-reset:c;border-top:1px solid var(--line)}
+.courses li{display:grid;grid-template-columns:4.6rem 1fr;align-items:baseline;padding:1rem 0;border-bottom:1px solid var(--line)}
+.courses li span{font:400 2.2rem/1 var(--serif);color:var(--brick)}
+.courses li b{display:block;font-size:1.05rem}
+.courses li small{color:var(--muted);font-size:.93rem}
+@media (max-width:860px){.bf{grid-template-columns:1fr}}
+
+/* Chapelle et saisons */
+.chapel{background:var(--olive-soft)}
+.chapel-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.seasons{display:flex;gap:.5rem;margin-top:2.2rem}
+.seasons button{border:1.5px solid var(--ink);background:transparent;border-radius:6px;padding:.6rem 1.1rem;font-weight:700;cursor:pointer}
+.seasons button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chapel-view{position:relative;margin-top:1.2rem;border-radius:10px;overflow:hidden;aspect-ratio:21/9;background:#cfcbb5}
+.chapel-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
+.chapel-view img.on{opacity:1}
+.chapel-view figcaption{position:absolute;left:1.2rem;bottom:1.2rem;right:1.2rem;color:#fff;font-weight:600;text-shadow:0 2px 14px rgba(0,0,0,.6);max-width:46ch;font-size:1.02rem}
+@media (max-width:700px){.chapel-view{aspect-ratio:4/3}}
+
+/* Route */
+.road{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.route{position:relative;background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.6rem 1.6rem 1.4rem}
+.route svg{width:100%;height:auto}
+.route .river{fill:none;stroke:#8fb2c4;stroke-width:9;stroke-linecap:round;opacity:.55}
+.route .hwy{fill:none;stroke:var(--brick);stroke-width:3.5;stroke-dasharray:1000;stroke-dashoffset:1000;transition:stroke-dashoffset 2.6s cubic-bezier(.6,0,.3,1)}
+.route.go .hwy{stroke-dashoffset:0}
+.route text{font-family:var(--sans);font-size:14px;font-weight:700;fill:var(--ink)}
+.route text.sm{font-size:12px;font-weight:600;fill:var(--muted)}
+.route .km{font:400 2.6rem/1 var(--serif);color:var(--brick)}
+.facts{list-style:none;margin-top:1.6rem;display:grid;gap:.9rem}
+.facts li{padding-left:1.4rem;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.6rem;width:8px;height:8px;background:var(--brick);transform:rotate(45deg)}
+@media (max-width:860px){.road{grid-template-columns:1fr}}
+
+/* Bon à savoir */
+.know{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.know-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2.4rem;border-top:2px solid var(--ink)}
+.know-grid>div{padding:1.4rem 1.4rem 1.6rem 0;border-bottom:1px solid var(--line)}
+.know-grid>div:not(:nth-child(3n)){border-right:1px solid var(--line);margin-right:1.4rem}
+.know-grid h3{font-size:1.35rem;margin-bottom:.5rem}
+.know-grid p{font-size:.95rem;color:var(--muted)}
+.cancel{display:flex;gap:3px;margin-top:.8rem}
+.cancel span{flex:1;padding:.45rem .5rem;font-size:.78rem;font-weight:700;line-height:1.3;color:#fff}
+@media (max-width:900px){.know-grid{grid-template-columns:1fr 1fr}.know-grid>div{margin-right:0!important;border-right:0!important;padding-right:0}}
+@media (max-width:560px){.know-grid{grid-template-columns:1fr}}
+
+/* Demande */
+.ask{background:var(--brick);color:#fff}
+.ask-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.ask h2 em{color:#e6e195}
+.ask p{color:#f1d9d5}
+.ask .big{font:400 clamp(2rem,4vw,2.8rem) var(--serif);color:#fff;text-decoration:none;display:inline-block;margin-top:1.4rem}
+.ask dl{margin-top:1.6rem;display:grid;gap:.8rem}
+.ask dt{font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#e3b3ab}
+.ask dd a{color:#fff;font-weight:700}
+.form{background:var(--trim);color:var(--ink);border-radius:10px;padding:1.6rem}
+.form h3{font-size:1.7rem}
+.form .grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.2rem}
+.form label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;font-weight:700}
+.form input,.form select{border:1.5px solid var(--line);border-radius:6px;padding:.7rem .8rem;background:#fff;font-weight:500}
+.form .full{grid-column:1/-1}
+.est{margin-top:1.1rem;background:var(--olive-soft);border-radius:8px;padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.est b{font:400 2rem var(--serif);color:var(--brick)}
+.est small{display:block;color:var(--muted);font-size:.82rem}
+.form .btn{width:100%;margin-top:1rem}
+.form .note{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+@media (max-width:900px){.ask-grid{grid-template-columns:1fr}}
+@media (max-width:480px){.form .grid{grid-template-columns:1fr}}
+.map{display:block;width:100%;height:380px;border:0;border-radius:10px;margin-top:2.5rem}
+footer{background:var(--spruce);color:#b5c3ba;padding:2.4rem 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
+footer b{font:400 1.4rem var(--serif);color:#fff}
+.social a{width:42px;height:42px;border:1px solid rgba(255,255,255,.3);border-radius:50%;display:grid;place-items:center}
+.social svg{width:18px;height:18px;fill:#fff}
+.dock{display:none}
+@media (max-width:760px){.dock{position:fixed;inset:auto 0 0;z-index:65;display:grid;grid-template-columns:1fr 1fr;background:var(--ink)}.dock a{padding:.95rem .5rem;text-align:center;color:#fff;font-weight:700;text-decoration:none}.dock a:first-child{background:var(--brick)}footer{padding-bottom:6rem}}
+
+.helper{position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:.7rem}
+.helper-btn{display:flex;align-items:center;gap:.7rem;background:var(--ink);color:#fff;border:0;border-radius:40px;padding:.5rem 1.1rem .5rem .5rem;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.helper-btn i{width:38px;height:38px;border-radius:50%;background:var(--brick);display:grid;place-items:center;font:400 1.2rem var(--serif);font-style:normal}
+.helper-btn span{display:flex;flex-direction:column;text-align:left;line-height:1.2}
+.helper-btn b{font-size:.95rem}.helper-btn small{font-size:.78rem;color:#bdb5ab}
+.invite{background:#fff;padding:1rem 2.4rem 1rem 1.1rem;border-radius:12px;max-width:280px;font-size:.92rem;box-shadow:0 12px 30px rgba(0,0,0,.18);position:relative;display:none}
+.invite.on{display:block;animation:swap .4s ease-out}
+.invite button{position:absolute;top:.4rem;right:.5rem;border:0;background:none;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+.chat{position:fixed;right:1.2rem;bottom:5.6rem;z-index:71;width:min(380px,calc(100% - 2rem));height:min(540px,calc(100svh - 8rem));background:var(--trim);border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+.chat.on{display:flex}
+.chat-h{background:var(--ink);color:#fff;padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center}
+.chat-h b{font:400 1.25rem var(--serif)}.chat-h small{display:block;font-size:.78rem;color:#bdb5ab}
+.chat-h button{background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
+.chat-log{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.msg{max-width:88%;padding:.7rem .9rem;border-radius:12px;font-size:.93rem;line-height:1.5}
+.msg.bot{background:#fff;border:1px solid var(--line)}
+.msg.me{background:var(--ink);color:#fff;align-self:flex-end}
+.msg a{color:var(--brick);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .7rem}
+.chips button{border:1.5px solid var(--ink);background:#fff;border-radius:30px;padding:.35rem .75rem;font-size:.84rem;cursor:pointer;font-weight:600}
+.chips button:hover{background:var(--ink);color:#fff}
+.chat form{display:flex;border-top:1px solid var(--line)}
+.chat form input{flex:1;border:0;padding:.9rem 1rem;background:#fff}
+.chat form button{border:0;background:var(--brick);color:#fff;font-weight:700;padding:0 1.1rem;cursor:pointer}
+@media (max-width:760px){body .helper{bottom:4.6rem}body .chat{bottom:8.6rem;height:min(500px,calc(100svh - 11rem))}}
+.nvp{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(420px,100%);background:var(--trim);box-shadow:-20px 0 60px rgba(0,0,0,.3);transform:translateX(105%);transition:transform .35s ease;display:flex;flex-direction:column;visibility:hidden}
+.nvp.on{transform:none;visibility:visible}
+.nvp-h{background:var(--ink);color:#fff;padding:1.3rem 1.4rem;display:flex;justify-content:space-between;align-items:start;gap:1rem}
+.nvp-h b{font:400 1.45rem/1.15 var(--serif)}.nvp-h small{display:block;color:#bdb5ab;font-size:.85rem;margin-top:.3rem}
+.nvp-h button{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
+.nvp ol{list-style:none;overflow:auto;padding:.6rem 1.4rem 1.4rem;counter-reset:n}
+.nvp li{padding:1rem 0;border-bottom:1px solid var(--line);counter-increment:n;display:grid;grid-template-columns:2rem 1fr;gap:.2rem .6rem}
+.nvp li::before{content:counter(n);font:400 1.45rem var(--serif);color:var(--brick);grid-row:span 3}
+.nvp li b{font-weight:700}.nvp li span{font-size:.92rem;color:var(--muted)}
+.nvp li a{font-size:.88rem;font-weight:700;color:var(--brick);justify-self:start}
+.nvp-bg{position:fixed;inset:0;z-index:89;background:rgba(29,27,25,.45);display:none}.nvp-bg.on{display:block}
+.js .rise{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rise{opacity:1;transform:none}html{scroll-behavior:auto}.route .hwy{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
-<div class="ribbon">Proposition de nouveau site pour <b>Auberge de la Petite Chapelle</b>, préparée par Complet365 · aperçu non publié</div>
-<header><div class="wrap">
-  <a class="logo" href="#">Auberge de la Petite Chapelle</a>
-  <nav><a href="#auberge">L&#x27;auberge</a><a href="#saisons">En toute saison</a><a href="#chambres">Chambres</a></nav>
-  <a class="btn" href="#contact">Réserver</a>
-</div></header>
-<div class="hero">
-  <img src="https://www.aubergelatuque.ca/img/Auberge%20et%20chapelle.jpg" alt="L&#x27;auberge et la petite chapelle">
-  <div class="wrap">
-    <div class="kicker">La Tuque · Mauricie</div>
-    <h1>Le charme d&#x27;époque, à deux pas du centre-ville.</h1>
-    <p>Cinq chambres rénovées avec soin dans un quartier boisé, à moins de 100 mètres du centre-ville de La Tuque.</p>
-    <div class="cta"><a class="btn" href="#contact">Voir les chambres</a><a class="btn ghost" href="tel:+18196802020">819 680-2020</a></div>
+<div class="prop">Proposition de nouveau site pour <strong>l’Auberge de la Petite Chapelle</strong>, préparée par Complet365 · contenu repris de votre site actuel <button type="button" id="nvToggle">Voir ce qui change</button></div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3 4 15h3v15h20V15h3z" fill="#7c2b24"/><path d="M17 3v-1" stroke="#22352c" stroke-width="2"/><rect x="14" y="20" width="6" height="10" fill="#f5f4ef"/><rect x="15.4" y="9" width="3.2" height="4" fill="#f5f4ef"/></svg><span><b>Auberge de la Petite Chapelle</b><small data-t="brandSub">Gîte 4 soleils · La Tuque</small></span></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#maison" data-t="mRooms">Les chambres</a>
+      <a href="#dejeuner" data-t="mBf">Le déjeuner</a>
+      <a href="#chapelle" data-t="mChapel">La chapelle</a>
+      <a href="#route" data-t="mRoad">Venir à La Tuque</a>
+      <a href="#savoir" data-t="mKnow">Bon à savoir</a>
+      <a href="#demande" data-t="mAsk">Réservation</a>
+      <a href="#" class="openHelper" data-t="mHelper">Chapelle Conseil</a>
+    </nav>
+    <div class="tools">
+      <a class="tel" href="tel:+18196802020">819 680-2020</a>
+      <div class="lang" role="group" aria-label="Langue"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-brick" href="#demande" data-t="hdrBook">Réserver</a>
+    </div>
   </div>
-</div>
-<section id="auberge"><div class="wrap">
-  <div class="reveal"><h2>Confort et tranquillité, en plein cœur de La Tuque</h2><p class="lead">Rénovée intégralement en 2012, l&#x27;auberge a gardé son cachet d&#x27;époque : boiseries, planchers de bois franc et accueil personnalisé.</p></div>
-  <div class="facts reveal"><div class="fact"><b>4 soleils</b><span>Gîte classé CITQ (no 295236)</span></div><div class="fact"><b>5</b><span>chambres, chacune avec salle d&#x27;eau privée</span></div><div class="fact"><b>&lt; 100 m</b><span>du centre-ville</span></div><div class="fact"><b>2012</b><span>rénovation complète, cachet d&#x27;époque conservé</span></div></div>
-  <div class="gallery reveal"><figure class="big"><img src="https://www.aubergelatuque.ca/img/Auberge%20La%20Tuque%201.jpg" alt="L&#x27;auberge" loading="lazy"></figure><figure><img src="https://www.aubergelatuque.ca/img/Lobby.jpg" alt="Le hall d&#x27;entrée" loading="lazy"></figure><figure><img src="https://www.aubergelatuque.ca/img/Salle%20%C3%A0%20manger%201.jpg" alt="La salle à manger" loading="lazy"></figure><figure><img src="https://www.aubergelatuque.ca/img/Chambre%20Montague%20brown%201.jpg" alt="La suite Montague Brown" loading="lazy"></figure><figure><img src="https://www.aubergelatuque.ca/img/Chambre%20Mccormick.jpg" alt="La chambre Anne McCormick" loading="lazy"></figure></div>
-</div></section>
-<section id="saisons" class="dark"><div class="wrap">
-  <div class="reveal"><h2>Partir à l&#x27;aventure, revenir au calme</h2><p class="lead">Depuis l&#x27;auberge, accès direct aux sentiers de motoneige, aux pistes cyclables et aux restaurants du centre-ville.</p></div>
-  <div class="cards reveal"><div class="card"><div><h3>Motoneige</h3><p>Les sentiers de motoneige partent tout près de l&#x27;auberge.</p></div></div><div class="card"><div><h3>Vélo</h3><p>Accès direct aux pistes cyclables.</p></div></div><div class="card"><img src="https://www.aubergelatuque.ca/img/Salle%20%C3%A0%20manger%202.jpg" alt="Restaurants" loading="lazy"><div><h3>Restaurants</h3><p>Les meilleures tables du centre-ville à quelques pas.</p></div></div><div class="card"><img src="https://www.aubergelatuque.ca/img/Salle%20%C3%A0%20manger%201.jpg" alt="Déjeuner santé" loading="lazy"><div><h3>Déjeuner santé</h3><p>Un petit-déjeuner santé 3 services, inclus dans chaque nuitée.</p></div></div><div class="card"><img src="https://www.aubergelatuque.ca/img/Chambre%20W%20Plante.jpg" alt="Douche multijets" loading="lazy"><div><h3>Douche multijets</h3><p>Chaque chambre a sa salle d&#x27;eau privée, avec douche multijets et porte vitrée.</p></div></div><div class="card"><div><h3>Sans fumée</h3><p>Un environnement sans fumée, soigneusement entretenu.</p></div></div></div>
-</div></section>
-<section id="chambres"><div class="wrap">
-  <div class="split reveal"><img src="https://www.aubergelatuque.ca/img/Chambre%20Montague%20brown%201.jpg" alt="La suite Montague Brown" loading="lazy"><div><h2>Choisissez votre chambre</h2><p class="lead">Lit Queen, salle d&#x27;eau privée, air climatisé à commande individuelle, télé HD et Wi-Fi gratuit dans toutes les chambres. Déjeuner inclus.</p><ul class="list"><li>Chambres en façade (Anne McCormick, Jean Crête) : 155 $ la nuit en occupation simple</li><li>Chambres arrière (Dr Max Comtois, Wenceslas Plante) : 180 $ la nuit en occupation double, vue sur le boisé</li><li>Suite Montague Brown au 3e étage : 225 $ la nuit en occupation double, balcon avec vue sur la vallée</li><li>Animaux de compagnie non admis</li></ul></div></div>
-  <div class="stay reveal"><article><h3>La suite Montague Brown</h3><p>Foyer, salon et salle à manger privés, baignoire sur pattes et balcon avec vue sur la vallée : la fierté de l&#x27;auberge.</p><a class="btn" href="#contact">Réserver la suite</a></article><article><h3>Les chambres</h3><p>Grandes fenêtres en façade, ou solarium trois saisons et vue sur le boisé à l&#x27;arrière.</p><a class="btn" href="#contact">Voir les disponibilités</a></article></div>
-</div></section>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+  <img src="https://aubergelatuque.ca/img/Auberge%20La%20Tuque%201.jpg" alt="L’Auberge de la Petite Chapelle et sa grande galerie" data-ta="altHero" fetchpriority="high">
+  <div class="wrap">
+    <div>
+      <h1 data-t="h1">Une maison d’époque, <em style="color:#e6e195">au cœur de La Tuque</em></h1>
+      <p data-t="heroP">Cinq chambres en boiserie et bois franc, une petite chapelle dans le jardin, et le centre-ville à moins de 100 mètres.</p>
+      <div class="acts"><a class="btn btn-brick" href="#demande" data-t="heroAsk">Demander mes dates</a><a class="btn btn-line" href="#maison" data-t="heroRooms">Visiter les chambres</a></div>
+    </div>
+    <div class="ticket">
+      <p class="stars" data-t="stars">Gîte 4 soleils CITQ</p>
+      <p class="t-h" data-t="tH">Votre nuit, déjeuner compris</p>
+      <div class="row"><span data-t="tR1">Chambres</span><b data-t="tR1v">dès 175 $ pour deux</b></div>
+      <div class="row"><span data-t="tR2">Suite Montague Brown</span><b data-t="tR2v">220 $ pour deux</b></div>
+      <div class="row"><span data-t="tR3">Déjeuner santé</span><b data-t="tR3v">3 services, inclus</b></div>
+      <div class="row"><span data-t="tR4">Annulation</span><b data-t="tR4v">sans frais à plus de 3 semaines</b></div>
+    </div>
+  </div>
+</section>
 
-<section id="contact" class="dark"><div class="wrap contact">
-  <div class="reveal"><h2>Réservez votre séjour</h2><p class="lead">Une question, une disponibilité ? Écrivez-nous ou appelez-nous.</p>
-    <dl><div><dt>Téléphone</dt><dd><a href="tel:+18196802020">819 680-2020</a></dd></div><div><dt>Courriel</dt><dd><a href="mailto:info@aubergelatuque.ca">info@aubergelatuque.ca</a></dd></div><div><dt>Adresse</dt><dd>511, rue du Saint-Maurice, La Tuque (Québec)</dd></div></dl></div>
-  <div class="mapbox reveal"><iframe title="Plan d'accès" loading="lazy" src="https://www.google.com/maps?q=511%2C+rue+du+Saint-Maurice%2C+La+Tuque+%28Qu%C3%A9bec%29&output=embed"></iframe></div>
-</div></section>
-<footer><div class="wrap">© Auberge de la Petite Chapelle · Maquette de démonstration préparée par Complet365, non publiée.</div></footer>
+<section id="maison" class="house-sec">
+  <div class="wrap">
+    <div class="rise" style="max-width:760px"><h2 data-t="hT">Entrez, <em style="color:#e6e195">choisissez votre étage</em></h2><p class="lead" style="margin-top:.8rem" data-t="hP">Touchez une pièce de la maison : en façade, à l’arrière ou sous le toit, chaque chambre a son caractère.</p></div>
+    <div class="house-grid">
+      <div class="house rise">
+        <svg viewBox="0 0 620 520" role="group" aria-label="Plan de la maison" id="houseSvg">
+          <polygon class="roof" points="40,168 310,20 580,168"/>
+          <rect class="wall" x="70" y="160" width="480" height="340"/>
+          <rect class="zone" data-r="mb" x="185" y="92" width="250" height="88" rx="2" tabindex="0" role="button"/>
+          <text x="310" y="132" text-anchor="middle" data-st="zSuite">Suite Montague Brown</text>
+          <text class="sm" x="310" y="152" text-anchor="middle" data-st="zSuiteS">3e étage · balcon sur la vallée</text>
+          <line class="floorline" x1="70" y1="192" x2="550" y2="192"/>
+          <rect class="zone" data-r="mc" x="82" y="204" width="110" height="140" rx="2" tabindex="0" role="button"/>
+          <rect class="zone" data-r="jc" x="198" y="204" width="110" height="140" rx="2" tabindex="0" role="button"/>
+          <rect class="zone" data-r="wp" x="314" y="204" width="110" height="140" rx="2" tabindex="0" role="button"/>
+          <rect class="zone" data-r="mx" x="430" y="204" width="110" height="140" rx="2" tabindex="0" role="button"/>
+          <rect class="win" x="112" y="222" width="50" height="40"/><rect class="win" x="228" y="222" width="50" height="40"/><rect class="win" x="344" y="222" width="50" height="40"/><rect class="win" x="460" y="222" width="50" height="40"/>
+          <text x="137" y="292" text-anchor="middle">Anne</text><text x="137" y="310" text-anchor="middle">McCormick</text>
+          <text x="253" y="292" text-anchor="middle">Jean</text><text x="253" y="310" text-anchor="middle">Crête</text>
+          <text x="369" y="292" text-anchor="middle">Wenceslas</text><text x="369" y="310" text-anchor="middle">Plante</text>
+          <text x="485" y="292" text-anchor="middle">Dr Max</text><text x="485" y="310" text-anchor="middle">Comtois</text>
+          <text class="side" x="195" y="372" text-anchor="middle" data-st="zFront">— en façade —</text>
+          <text class="side" x="427" y="372" text-anchor="middle" data-st="zBack">— à l’arrière —</text>
+          <line class="floorline" x1="70" y1="384" x2="550" y2="384"/>
+          <rect class="zone" data-r="bf" x="82" y="396" width="458" height="92" rx="2" tabindex="0" role="button"/>
+          <text x="311" y="438" text-anchor="middle" data-st="zGround">Rez-de-chaussée · salle à manger</text>
+          <text class="sm" x="311" y="460" text-anchor="middle" data-st="zGroundS">le déjeuner santé, chaque matin</text>
+        </svg>
+        <p class="hint" data-t="hint">Les quatre chambres sont à l’étage ; la suite occupe le 3e étage.</p>
+      </div>
+      <article class="panel rise" id="panel" aria-live="polite"></article>
+    </div>
+    <p class="names rise" data-t="names">Chaque chambre porte le nom d’une personne qui a fait prospérer la région au début du siècle dernier : l’histoire de La Tuque, mise en avant-scène.</p>
+  </div>
+</section>
+
+<section id="dejeuner">
+  <div class="wrap bf">
+    <div class="stack rise">
+      <img class="a" loading="lazy" src="https://aubergelatuque.ca/img/Salle%20%C3%A0%20manger%201.jpg" alt="La salle à manger et son foyer de brique" data-ta="altDin">
+      <img class="b" loading="lazy" src="https://aubergelatuque.ca/img/Salle%20%C3%A0%20manger%202.jpg" alt="La salle à manger et le piano" data-ta="altDin2">
+    </div>
+    <div class="rise">
+      <h2 data-t="bfT">Le matin se prend <em>en trois services</em></h2>
+      <p class="lead" style="margin-top:.8rem" data-t="bfP">Chaque séjour comprend, tous les matins, un déjeuner santé dans la salle à manger d’époque.</p>
+      <ol class="courses">
+        <li><span>3</span><div><b data-t="c1">services, chaque matin</b><small data-t="c1s">Un vrai repas pour commencer la journée</small></div></li>
+        <li><span>2</span><div><b data-t="c2">plats principaux au choix</b><small data-t="c2s">Vous choisissez selon votre envie du jour</small></div></li>
+        <li><span>0 $</span><div><b data-t="c3">de supplément</b><small data-t="c3s">Le déjeuner est inclus dans chaque séjour</small></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="chapelle" class="chapel">
+  <div class="wrap">
+    <div class="chapel-head rise"><div style="max-width:720px"><h2 data-t="chT">La petite chapelle, <em>à chaque saison</em></h2><p class="lead" style="margin-top:.8rem" data-t="chP">Dans un quartier boisé de La Tuque, l’auberge et sa chapelle ont été rénovées en 2012, en gardant tout leur cachet d’époque.</p></div></div>
+    <div class="seasons" role="group" aria-label="Saisons" id="seasons">
+      <button type="button" data-s="0" aria-pressed="true" data-t="sSum">Été</button>
+      <button type="button" data-s="1" aria-pressed="false" data-t="sAut">Automne</button>
+      <button type="button" data-s="2" aria-pressed="false" data-t="sWin">Hiver</button>
+    </div>
+    <figure class="chapel-view rise" id="chapelView">
+      <img class="on" src="https://aubergelatuque.ca/img/Auberge%20et%20chapelle.jpg" alt="L’auberge et la chapelle en été" data-ta="altSum">
+      <img loading="lazy" src="https://aubergelatuque.ca/img/Automne.jpg" alt="La chapelle à l’automne" data-ta="altAut">
+      <img loading="lazy" src="https://aubergelatuque.ca/img/IMG_00000429.jpg" alt="La chapelle sous la neige" data-ta="altWin">
+      <figcaption id="chapelCap"></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="route">
+  <div class="wrap road">
+    <div class="rise">
+      <h2 data-t="rT">La route est <em>déjà un voyage</em></h2>
+      <p class="lead" style="margin-top:.8rem" data-t="rP">La Tuque est à 167 km au nord de Trois-Rivières, par la route 155 qui longe la rivière Saint-Maurice.</p>
+      <ul class="facts">
+        <li data-t="f1">Tourisme Mauricie en a fait un circuit : la Route des Rivières.</li>
+        <li data-t="f2">L’agence de voyages Authentik Canada l’a placée sur la plus haute marche du podium pour sa vue panoramique.</li>
+        <li data-t="f3">Sur place : accès direct aux sentiers de motoneige, aux pistes cyclables et aux restaurants du centre-ville.</li>
+      </ul>
+    </div>
+    <div class="route rise" id="routeBox">
+      <svg viewBox="0 0 420 380" aria-hidden="true">
+        <path class="river" d="M150 360 C 190 300 140 250 200 200 S 250 110 230 40"/>
+        <path class="hwy" d="M120 350 C 170 300 125 250 182 200 S 230 110 214 48"/>
+        <circle cx="120" cy="350" r="8" fill="#22352c"/>
+        <circle cx="214" cy="48" r="11" fill="#7c2b24"/><circle cx="214" cy="48" r="4" fill="#fff"/>
+        <text x="138" y="355">Trois-Rivières</text>
+        <text x="234" y="44">La Tuque</text>
+        <text class="sm" x="234" y="62" data-st="rAub">L’Auberge, centre-ville</text>
+        <text class="sm" x="258" y="200" data-st="rRiver">rivière Saint-Maurice</text>
+        <text class="sm" x="70" y="230" data-st="rHwy">route 155</text>
+      </svg>
+      <p><span class="km">167 km</span> <span data-t="kmT">de route panoramique</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="savoir" class="know">
+  <div class="wrap">
+    <div class="rise"><h2 data-t="kT">Bon à savoir</h2><p class="lead" style="margin-top:.6rem" data-t="kP">Les règles de la maison, claires avant de réserver.</p></div>
+    <div class="know-grid rise">
+      <div><h3 data-t="k1T">Arrivée et départ</h3><p data-t="k1P">Accueil entre 16 h et 21 h, chambre libérée pour 11 h. Arrivée tôt ou départ tard : vos bagages peuvent rester à l’auberge.</p></div>
+      <div><h3 data-t="k2T">Annulation</h3><p data-t="k2P">Selon le délai avant votre arrivée :</p><div class="cancel"><span style="background:#4f7a5c" data-t="k2a">+ de 3 semaines : aucun frais</span><span style="background:#a9852f" data-t="k2b">3 à 1 semaine : 50 %</span><span style="background:var(--brick)" data-t="k2c">− d’1 semaine : 100 %</span></div></div>
+      <div><h3 data-t="k3T">Paiement</h3><p data-t="k3P">Visa, MasterCard, débit ou comptant. Le séjour se règle à l’arrivée.</p></div>
+      <div><h3 data-t="k4T">Une maison sans fumée</h3><p data-t="k4P">Cigarette, vapoteuse et chandelles sont interdites sur le site et dans l’auberge. Les animaux ne sont pas admis.</p></div>
+      <div><h3 data-t="k5T">Le calme, avant tout</h3><p data-t="k5P">Les chambres sont faites pour le repos : pas de visiteurs dans l’auberge, sauf entente avec les propriétaires.</p></div>
+      <div><h3 data-t="k6T">Lits</h3><p data-t="k6P">Grands lits (Queen) sans ressorts, en mousse haute densité. L’aménagement des chambres ne permet pas de lit d’appoint.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="demande" class="ask">
+  <div class="wrap">
+    <div class="ask-grid">
+      <div class="rise">
+        <h2 data-t="aT">Vos dates, <em>notre réponse</em></h2>
+        <p style="margin-top:1rem" data-t="aP">Indiquez vos dates et votre chambre : vous voyez tout de suite le prix de votre séjour, et nous vous confirmons la disponibilité. Vous hésitez ? Appelez-nous.</p>
+        <a class="big" href="tel:+18196802020">819 680-2020</a>
+        <dl>
+          <div><dt data-t="dMail">Courriel</dt><dd><a href="mailto:info@aubergelatuque.ca">info@aubergelatuque.ca</a></dd></div>
+          <div><dt data-t="dAddr">Adresse</dt><dd>511, rue du Saint-Maurice, centre-ville de La Tuque</dd></div>
+          <div><dt data-t="dCitq">Classification</dt><dd data-t="dCitqV">Gîte 4 soleils CITQ · établissement n° 295236</dd></div>
+        </dl>
+      </div>
+      <form class="form rise" id="askForm">
+        <h3 data-t="fT">Demande de réservation</h3>
+        <div class="grid">
+          <label><span data-t="fIn">Arrivée</span><input type="date" id="fIn" required></label>
+          <label><span data-t="fOut">Départ</span><input type="date" id="fOut" required></label>
+          <label class="full"><span data-t="fRoom">Chambre</span><select id="fRoom"></select></label>
+          <label><span data-t="fPpl">Occupation</span><select id="fPpl"><option value="2" data-t="fP2">Deux personnes</option><option value="1" data-t="fP1">Une personne</option></select></label>
+          <label><span data-t="fName">Votre nom</span><input id="fName" autocomplete="name"></label>
+        </div>
+        <div class="est"><div><span data-t="estL">Votre séjour, avant taxes</span><small id="estN"></small></div><b id="estV">—</b></div>
+        <button class="btn btn-brick" type="submit" data-t="fSend">Envoyer ma demande</button>
+        <p class="note" data-t="fNote">Tarifs 2026, déjeuner inclus. S’ajoutent la taxe d’hébergement (3,5 %), la TPS (5 %) et la TVQ (9,975 %).</p>
+      </form>
+    </div>
+    <iframe class="map rise" loading="lazy" title="Plan d'accès" src="https://www.google.com/maps?q=511+rue+du+Saint-Maurice,+La+Tuque,+QC&output=embed"></iframe>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div><b>Auberge de la Petite Chapelle</b><br><span data-t="ftSub">511, rue du Saint-Maurice · La Tuque (Québec) · Gîte 4 soleils CITQ n° 295236</span></div><div class="social"><a href="https://www.facebook.com/aubergelatuque/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8h3.2z"/></svg></a></div></div></footer>
+<nav class="dock" aria-label="Réserver"><a href="#demande" data-t="dockBook">Réserver</a><a href="tel:+18196802020" data-t="dockTel">Appeler</a></nav>
+
+<div class="nvp-bg" id="nvpBg"></div>
+<aside class="nvp" id="nvp" aria-label="Ce qui change">
+  <div class="nvp-h"><div><b>Ce qui change par rapport à votre site actuel</b><small>Tout le contenu vient de votre site ; voici ce que nous ajoutons et corrigeons.</small></div><button type="button" id="nvpX" aria-label="Fermer">×</button></div>
+  <ol>
+    <li><b>Plus aucune publicité d’autres entreprises</b><span>Votre page « Localisation » affiche aujourd’hui des annonces Google pour d’autres sites. Ici, chaque page ne parle que de vous.</span></li>
+    <li><b>La maison en coupe</b><span>Le visiteur choisit sa chambre sur le plan de la maison (façade, arrière, 3e étage), avec photos, confort et prix.</span><a href="#maison" data-go>Voir</a></li>
+    <li><b>Les prix visibles tout de suite</b><span>Aujourd’hui, il faut aller sur la page des chambres pour les trouver. Ici, ils sont dès le premier écran.</span><a href="#top" data-go>Voir</a></li>
+    <li><b>Une demande de réservation qui calcule le séjour</b><span>Dates, chambre, occupation : le total avant taxes s’affiche, puis la demande vous arrive par courriel.</span><a href="#demande" data-go>Voir</a></li>
+    <li><b>Les bonnes coordonnées partout</b><span>Votre page « Localisation » indique info@auberge.ca, et le lien courriel de l’accueil ne mène nulle part. Ici, une seule adresse : info@aubergelatuque.ca.</span><a href="#demande" data-go>Voir</a></li>
+    <li><b>Un nombre de chambres cohérent</b><span>Votre accueil parle de cinq chambres, la page des chambres de quatre. Ici : quatre chambres et une suite, clairement.</span></li>
+    <li><b>La chapelle et la route des Rivières mises en scène</b><span>Vos photos des saisons et votre texte sur la route 155 deviennent des raisons de venir.</span><a href="#chapelle" data-go>Voir</a></li>
+    <li><b>Un conseiller virtuel jour et nuit</b><span>« Chapelle Conseil » répond avec vos vraies informations : prix, déjeuner, annulation, accès.</span><a href="#" data-chat>L’essayer</a></li>
+    <li><b>Français et anglais, et des textes relus</b><span>Plus de fautes visibles (« ibérée », « excluses », « satélite »…).</span><a href="#" data-lang="en">Voir en anglais</a></li>
+  </ol>
+</aside>
+<div class="helper">
+  <div class="invite" id="invite"><button type="button" id="inviteX" aria-label="Fermer">×</button><span data-t="invite">Bonjour ! Une chambre, un prix, la route jusqu’à La Tuque ? Je peux vous aider.</span></div>
+  <button class="helper-btn openHelper" type="button"><i>C</i><span><b>Chapelle Conseil</b><small data-t="helpSub">Je vous aide à choisir</small></span></button>
+</div>
+<div class="chat" id="chat" role="dialog" aria-label="Chapelle Conseil">
+  <div class="chat-h"><div><b>Chapelle Conseil</b><small data-t="chatSub">Assistant virtuel de l’auberge</small></div><button type="button" id="chatX" aria-label="Fermer">×</button></div>
+  <div class="chat-log" id="log"></div><div class="chips" id="chips"></div>
+  <form id="chatForm"><input id="chatIn" autocomplete="off" data-tp="chatPh" placeholder="Posez votre question…"><button type="submit" data-t="chatSend">Envoyer</button></form>
+</div>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const IMG=u=>'https://aubergelatuque.ca/img/'+u;
+const ROOMS={
+mc:{name:'Anne McCormick',p:[150,175],img:['Chambre%20Mccormick.jpg','gallery/large/pic_14.jpg'],fr:{w:'Chambre en façade · à l’étage',d:'De grandes fenêtres sur la rue et une salle d’eau luxueuse.',x:['Grand lit (Queen)','Salle d’eau privée','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Front room · upstairs',d:'Large windows on the street and a luxurious shower room.',x:['Queen bed','Private shower room','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+jc:{name:'Jean Crête',p:[150,175],img:['Chambre%20JeanCrete.jpg','gallery/large/pic_13.jpg'],fr:{w:'Chambre en façade · à l’étage',d:'De grandes fenêtres sur la rue et une salle d’eau luxueuse.',x:['Grand lit (Queen)','Salle d’eau privée','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Front room · upstairs',d:'Large windows on the street and a luxurious shower room.',x:['Queen bed','Private shower room','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+wp:{name:'Wenceslas Plante',p:[150,175],img:['Chambre%20W%20Plante.jpg','gallery/large/pic_15.jpg'],fr:{w:'Chambre à l’arrière · à l’étage',d:'Vue sur le boisé et un grand secrétaire pour travailler.',x:['Grand lit (Queen)','Salle d’eau privée','Bureau de travail','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Back room · upstairs',d:'A view of the woods and a large writing desk.',x:['Queen bed','Private shower room','Work desk','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+mx:{name:'Dr Max Comtois',p:[150,175],img:['Chambre%20Dr%20Max%20Comtois.jpg','gallery/large/pic_12.jpg'],fr:{w:'Chambre à l’arrière · à l’étage',d:'Vue sur le boisé et un solarium privé trois saisons.',x:['Grand lit (Queen)','Salle d’eau privée','Solarium privé 3 saisons','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Back room · upstairs',d:'A view of the woods and a private three-season sunroom.',x:['Queen bed','Private shower room','Private 3-season sunroom','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+mb:{name:'Suite Montague Brown',p:[200,220],img:['gallery/large/pic_16.jpg','gallery/large/pic_3.jpg'],fr:{w:'Suite · 3e étage',d:'La fierté de l’auberge : un balcon avec une vue imprenable sur la vallée. Ici, le cocooning prend tout son sens.',x:['Grand lit (Queen)','Baignoire sur pattes','Foyer et salon privé','Salle à manger privée','Balcon privé','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Suite · third floor',d:'The pride of the inn: a balcony with a breathtaking view of the valley. The perfect place to cocoon.',x:['Queen bed','Clawfoot tub','Fireplace and private lounge','Private dining room','Private balcony','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+bf:{name:null,img:['gallery/large/pic_5.jpg','Lobby.jpg'],fr:{t:'La salle à manger',w:'Rez-de-chaussée',d:'Chaque matin, un déjeuner santé de trois services, avec deux plats principaux au choix. Inclus dans tous les séjours.',x:['Déjeuner inclus','Deux plats au choix']},en:{t:'The dining room',w:'Ground floor',d:'Every morning, a healthy three-course breakfast with a choice of two main dishes. Included with every stay.',x:['Breakfast included','Choice of two mains']}}};
+const ORDER=['mc','jc','wp','mx','mb'];
+const SEAS={fr:['L’été, l’auberge et sa chapelle au milieu d’une vaste propriété.','L’automne colore le jardin de la chapelle.','L’hiver, la neige et les sentiers de motoneige à deux pas.'],en:['Summer: the inn and its chapel on a large property.','Autumn colours the chapel garden.','Winter: snow, with the snowmobile trails close by.']};
+const I18N={en:{brandSub:"4-sun B&B · La Tuque",mRooms:"Rooms",mBf:"Breakfast",mChapel:"The chapel",mRoad:"Getting here",mKnow:"Good to know",mAsk:"Booking",mHelper:"Chapelle Conseil",hdrBook:"Book",
+h1:"A period house, <em style=\"color:#e6e195\">in the heart of La Tuque</em>",heroP:"Five rooms with wood panelling and hardwood floors, a little chapel in the garden, and downtown less than 100 metres away.",heroAsk:"Request my dates",heroRooms:"Tour the rooms",stars:"4-sun CITQ B&B",tH:"Your night, breakfast included",tR1:"Rooms",tR1v:"from $175 for two",tR2:"Montague Brown Suite",tR2v:"$220 for two",tR3:"Healthy breakfast",tR3v:"3 courses, included",tR4:"Cancellation",tR4v:"free more than 3 weeks ahead",
+hT:"Come in, <em style=\"color:#e6e195\">choose your floor</em>",hP:"Tap a room of the house: front, back or under the roof, each one has its own character.",hint:"The four rooms are upstairs; the suite takes up the third floor.",names:"Each room bears the name of someone who helped the region prosper at the start of the last century: the history of La Tuque, in the spotlight.",
+bfT:"Mornings come <em>in three courses</em>",bfP:"Every stay includes a healthy breakfast each morning in the period dining room.",c1:"courses every morning",c1s:"A proper meal to start the day",c2:"main dishes to choose from",c2s:"Pick whichever you fancy that day",c3:"extra",c3s:"Breakfast is included in every stay",
+chT:"The little chapel, <em>in every season</em>",chP:"In a wooded part of La Tuque, the inn and its chapel were fully renovated in 2012, keeping all their period charm.",sSum:"Summer",sAut:"Autumn",sWin:"Winter",
+rT:"The drive is <em>a journey in itself</em>",rP:"La Tuque is 167 km north of Trois-Rivières, on Route 155 along the Saint-Maurice River.",f1:"Tourisme Mauricie made it a touring route: the Route des Rivières.",f2:"The travel agency Authentik Canada ranked it first for its panoramic views.",f3:"On site: direct access to snowmobile trails, bike paths and downtown restaurants.",kmT:"of scenic road",
+kT:"Good to know",kP:"House rules, clear before you book.",k1T:"Arrival and departure",k1P:"Check-in between 4 and 9 pm, check-out by 11 am. Arriving early or leaving late? Your luggage can stay at the inn.",k2T:"Cancellation",k2P:"Depending on notice before arrival:",k2a:"3+ weeks: no fee",k2b:"3 to 1 week: 50%",k2c:"under 1 week: 100%",k3T:"Payment",k3P:"Visa, MasterCard, debit or cash. Payment is due on arrival.",k4T:"A smoke-free house",k4P:"Cigarettes, vaping and candles are not allowed on site or in the inn. Pets are not admitted.",k5T:"Peace and quiet first",k5P:"Rooms are meant for rest: no visitors in the inn unless agreed with the owners.",k6T:"Beds",k6P:"Queen beds without springs, in high-density foam. The rooms’ layout does not allow an extra bed.",
+aT:"Your dates, <em>our answer</em>",aP:"Enter your dates and room: you see the price of your stay right away, and we confirm availability. Not sure? Give us a call.",dMail:"Email",dAddr:"Address",dCitq:"Rating",dCitqV:"4-sun CITQ B&B · establishment no. 295236",fT:"Booking request",fIn:"Arrival",fOut:"Departure",fRoom:"Room",fPpl:"Occupancy",fP2:"Two people",fP1:"One person",fName:"Your name",estL:"Your stay, before taxes",fSend:"Send my request",fNote:"2026 rates, breakfast included. Lodging tax (3.5%), GST (5%) and QST (9.975%) are added.",
+ftSub:"511 rue du Saint-Maurice · La Tuque, Québec · 4-sun CITQ B&B no. 295236",dockBook:"Book",dockTel:"Call",invite:"Hello! A room, a price, the road to La Tuque? I can help.",helpSub:"I’ll help you choose",chatSub:"Virtual assistant of the inn",chatPh:"Ask your question…",chatSend:"Send",
+altHero:"The Auberge de la Petite Chapelle and its large veranda",altDin:"The dining room and its brick fireplace",altDin2:"The dining room and the piano",altSum:"The inn and the chapel in summer",altAut:"The chapel in autumn",altWin:"The chapel in the snow",
+zSuite:"Montague Brown Suite",zSuiteS:"3rd floor · balcony over the valley",zFront:"— front —",zBack:"— back —",zGround:"Ground floor · dining room",zGroundS:"healthy breakfast every morning",rAub:"The inn, downtown",rRiver:"Saint-Maurice River",rHwy:"Route 155"}};
+const FR={};document.querySelectorAll('[data-t]').forEach(e=>FR[e.dataset.t]=e.innerHTML);document.querySelectorAll('[data-ta]').forEach(e=>FR[e.dataset.ta]=e.alt);document.querySelectorAll('[data-tp]').forEach(e=>FR[e.dataset.tp]=e.placeholder);document.querySelectorAll('[data-st]').forEach(e=>FR[e.dataset.st]=e.textContent);
+let LANG='fr',CUR='mb',SEA=0;
+const tr=k=>LANG==='en'&&I18N.en[k]!==undefined?I18N.en[k]:FR[k];
+const money=n=>LANG==='en'?'$'+n.toLocaleString('en-CA'):n.toLocaleString('fr-CA')+' $';
+function renderPanel(a){const r=ROOMS[CUR],t=r[LANG],el=document.getElementById('panel');
+ document.querySelectorAll('#houseSvg .zone').forEach(z=>z.setAttribute('aria-pressed',z.dataset.r===CUR));
+ const price=r.p?`<div class="price"><div><small>${LANG==='en'?'one person':'une personne'}</small><b>${money(r.p[0])}</b></div><div><small>${LANG==='en'?'two people':'deux personnes'}</small><b>${money(r.p[1])}</b></div><a class="btn btn-brick" href="#demande" data-room="${CUR}">${LANG==='en'?'Request this room':'Demander cette chambre'}</a></div><p style="font-size:.8rem;color:var(--muted);margin-top:.5rem">${LANG==='en'?'Per night, 2026, before taxes, breakfast included.':'Par nuit, tarifs 2026 avant taxes, déjeuner inclus.'}</p>`:`<div class="price"><a class="btn btn-brick" href="#dejeuner">${LANG==='en'?'About breakfast':'Le déjeuner en détail'}</a></div>`;
+ el.innerHTML=`<div class="pics"><img src="${IMG(r.img[0])}" alt="${r.name||t.t}"><img src="${IMG(r.img[1])}" alt=""></div><div class="body"><p class="where">${t.w}</p><h3>${r.name?(CUR==='mb'?(LANG==='en'?'Montague Brown Suite':r.name):(LANG==='en'?'The ':'Chambre ')+r.name+(LANG==='en'?' room':'')):t.t}</h3><p>${t.d}</p><ul>${t.x.map(x=>`<li>${x}</li>`).join('')}</ul>${price}</div>`;
+ const b=el.querySelector('[data-room]');if(b)b.onclick=()=>{document.getElementById('fRoom').value=b.dataset.room;estimate()};
+ if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
+document.querySelectorAll('#houseSvg .zone').forEach(z=>{const go=()=>{CUR=z.dataset.r;renderPanel(true)};z.addEventListener('click',go);z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+function renderSeason(){document.querySelectorAll('#chapelView img').forEach((im,i)=>im.classList.toggle('on',i===SEA));document.getElementById('chapelCap').textContent=SEAS[LANG][SEA];document.querySelectorAll('#seasons button').forEach((b,i)=>b.setAttribute('aria-pressed',i===SEA))}
+document.querySelectorAll('#seasons button').forEach(b=>b.onclick=()=>{SEA=+b.dataset.s;renderSeason()});
+function roomOptions(){const s=document.getElementById('fRoom'),v=s.value||'mc';s.innerHTML=ORDER.map(k=>`<option value="${k}">${k==='mb'?(LANG==='en'?'Montague Brown Suite':'Suite Montague Brown'):ROOMS[k].name} · ${money(ROOMS[k].p[1])}</option>`).join('');s.value=v}
+function nights(){const a=new Date(document.getElementById('fIn').value),b=new Date(document.getElementById('fOut').value);const n=Math.round((b-a)/864e5);return isNaN(n)||n<1?0:n}
+function estimate(){const n=nights(),r=ROOMS[document.getElementById('fRoom').value],ppl=document.getElementById('fPpl').value;const v=document.getElementById('estV'),s=document.getElementById('estN');
+ if(!n){v.textContent='—';s.textContent=LANG==='en'?'Choose your dates':'Choisissez vos dates';return}
+ const per=r.p[ppl==='1'?0:1];v.textContent=money(per*n);s.textContent=`${n} ${LANG==='en'?(n>1?'nights':'night'):(n>1?'nuits':'nuit')} × ${money(per)}`}
+['fIn','fOut','fRoom','fPpl'].forEach(id=>document.getElementById(id).addEventListener('change',estimate));
+(function(){const d=new Date();d.setDate(d.getDate()+14);const o=new Date(d);o.setDate(o.getDate()+2);const f=x=>x.toISOString().slice(0,10);document.getElementById('fIn').value=f(d);document.getElementById('fOut').value=f(o);document.getElementById('fIn').min=f(new Date())})();
+document.getElementById('askForm').onsubmit=e=>{e.preventDefault();const k=document.getElementById('fRoom').value,n=nights();const room=k==='mb'?'Suite Montague Brown':'Chambre '+ROOMS[k].name;const body=`Bonjour,\n\nJe souhaite réserver : ${room}\nArrivée : ${document.getElementById('fIn').value}\nDépart : ${document.getElementById('fOut').value} (${n} nuit${n>1?'s':''})\nOccupation : ${document.getElementById('fPpl').value==='1'?'une personne':'deux personnes'}\n\nMerci de me confirmer la disponibilité.\n${document.getElementById('fName').value}`;location.href='mailto:info@aubergelatuque.ca?subject='+encodeURIComponent('Demande de réservation — '+room)+'&body='+encodeURIComponent(body)};
+function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('[data-st]').forEach(e=>e.textContent=tr(e.dataset.st));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderPanel(false);renderSeason();roomOptions();estimate();resetChat()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
+const go=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');go.unobserve(e.target)}}),{threshold:.35});go.observe(document.getElementById('routeBox'));
+const CH={fr:{hello:"Bonjour, je suis Chapelle Conseil, l’assistant virtuel de l’Auberge de la Petite Chapelle. Que puis-je faire pour vous ?",chips:["Les prix","Le déjeuner","La suite","Annulation","Venir à La Tuque","Animaux ?"],
+ a:{price:"Tarifs 2026 par nuit, avant taxes, déjeuner inclus : chambres 150 $ pour une personne, 175 $ pour deux ; suite Montague Brown 200 $ et 220 $. <a href='#demande'>Calculer mon séjour</a>.",bf:"Chaque matin, un déjeuner santé de trois services, avec deux plats principaux au choix. Il est inclus dans le séjour.",suite:"La suite Montague Brown occupe le 3e étage : balcon avec vue sur la vallée, baignoire sur pattes, foyer et salon privé, salle à manger privée. 220 $ la nuit pour deux, avant taxes.",cancel:"Plus de 3 semaines avant l’arrivée : aucun frais. Entre 3 et 1 semaine : 50 % de la réservation. Moins d’une semaine : 100 %.",road:"La Tuque est à 167 km au nord de Trois-Rivières par la route 155, le long de la rivière Saint-Maurice. L’auberge est au 511, rue du Saint-Maurice, au centre-ville.",pets:"Les animaux de compagnie ne sont pas admis, et la maison est entièrement sans fumée.",time:"Accueil entre 16 h et 21 h ; la chambre doit être libérée pour 11 h. Vos bagages peuvent rester à l’auberge.",pay:"Visa, MasterCard, débit ou comptant ; le séjour se règle à l’arrivée.",none:"Je n’ai pas la réponse. Appelez l’auberge au <a href='tel:+18196802020'>819 680-2020</a> ou écrivez à <a href='mailto:info@aubergelatuque.ca'>info@aubergelatuque.ca</a>."}},
+en:{hello:"Hello, I’m Chapelle Conseil, the virtual assistant of the Auberge de la Petite Chapelle. How can I help?",chips:["Rates","Breakfast","The suite","Cancellation","Getting to La Tuque","Pets?"],
+ a:{price:"2026 rates per night, before taxes, breakfast included: rooms $150 for one, $175 for two; Montague Brown Suite $200 and $220. <a href='#demande'>Price my stay</a>.",bf:"Every morning, a healthy three-course breakfast with a choice of two main dishes. It is included in your stay.",suite:"The Montague Brown Suite takes up the third floor: balcony with a valley view, clawfoot tub, fireplace and private lounge, private dining room. $220 a night for two, before taxes.",cancel:"More than 3 weeks before arrival: no fee. Between 3 and 1 week: 50% of the booking. Less than a week: 100%.",road:"La Tuque is 167 km north of Trois-Rivières on Route 155, along the Saint-Maurice River. The inn is at 511 rue du Saint-Maurice, downtown.",pets:"Pets are not admitted, and the house is entirely smoke-free.",time:"Check-in between 4 and 9 pm; check-out by 11 am. Your luggage can stay at the inn.",pay:"Visa, MasterCard, debit or cash; payment is due on arrival.",none:"I don’t have the answer. Call the inn at <a href='tel:+18196802020'>819 680-2020</a> or email <a href='mailto:info@aubergelatuque.ca'>info@aubergelatuque.ca</a>."}}};
+const KEYS=['price','bf','suite','cancel','road','pets'];
+const RX=[['pets',/anima|chien|chat|pet|dog|fum|smok/i],['cancel',/annul|cancel|rembours|refund/i],['bf',/d[ée]jeuner|breakfast|manger/i],['suite',/suite|montague|balcon|bain|tub/i],['time',/heure|arriv|d[ée]part|check|time/i],['pay',/paie|paye|carte|visa|pay|cash|comptant/i],['road',/route|venir|acc[eè]s|trois-rivi|o[uù]|where|drive|adresse|address|motoneige|v[ée]lo/i],['price',/prix|tarif|co[uû]t|price|rate|cost|combien|how much|chambre|room|r[ée]serv|book/i]];
+const log=document.getElementById('log'),chips=document.getElementById('chips'),chat=document.getElementById('chat');
+function say(t,w){const d=document.createElement('div');d.className='msg '+w;d.innerHTML=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function resetChat(){log.innerHTML='';const c=CH[LANG];say(c.hello,'bot');chips.innerHTML='';c.chips.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{say(t,'me');setTimeout(()=>say(c.a[KEYS[i]],'bot'),300)};chips.appendChild(b)})}
+document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatIn'),q=i.value.trim();if(!q)return;say(q.replace(/</g,'&lt;'),'me');i.value='';const hit=RX.find(([k,r])=>r.test(q));setTimeout(()=>say(CH[LANG].a[hit?hit[0]:'none'],'bot'),350)};
+function openChat(e){if(e)e.preventDefault();chat.classList.add('on');document.getElementById('invite').classList.remove('on')}
+document.querySelectorAll('.openHelper').forEach(b=>b.onclick=openChat);
+document.getElementById('chatX').onclick=()=>chat.classList.remove('on');
+document.getElementById('inviteX').onclick=()=>document.getElementById('invite').classList.remove('on');
+setTimeout(()=>{let s=false;try{s=sessionStorage.getItem('pc-inv')}catch(e){}if(!s&&!chat.classList.contains('on')){document.getElementById('invite').classList.add('on');try{sessionStorage.setItem('pc-inv','1')}catch(e){}}},4000);
+const nvp=document.getElementById('nvp'),nvpBg=document.getElementById('nvpBg');
+function nvpClose(){nvp.classList.remove('on');nvpBg.classList.remove('on')}
+document.getElementById('nvToggle').onclick=()=>{nvp.classList.add('on');nvpBg.classList.add('on')};
+document.getElementById('nvpX').onclick=nvpClose;nvpBg.onclick=nvpClose;
+nvp.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',nvpClose));
+nvp.querySelector('[data-lang]').onclick=e=>{e.preventDefault();setLang('en');nvpClose();scrollTo({top:0,behavior:'smooth'})};
+nvp.querySelector('[data-chat]').onclick=e=>{nvpClose();openChat(e)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')nvpClose()});
+setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':'fr');
 </script>
 </body>
 </html>
