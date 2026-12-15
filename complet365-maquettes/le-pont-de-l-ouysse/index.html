@@ -285,6 +285,22 @@ dialog.carte::backdrop{background:rgba(8,24,21,.7)}
 .chat form input{flex:1;border:0;padding:.9rem 1rem;background:#fff}
 .chat form button{border:0;background:var(--lamp);color:var(--river);font-weight:700;padding:0 1.1rem;cursor:pointer}
 
+
+/* Panneau des nouveautés */
+.nvp{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(420px,100%);background:var(--paper);color:var(--ink);box-shadow:-20px 0 60px rgba(0,0,0,.35);transform:translateX(105%);transition:transform .35s ease;display:flex;flex-direction:column;visibility:hidden}
+.nvp.on{transform:none;visibility:visible}
+.nvp-h{background:var(--river);color:#fff;padding:1.3rem 1.4rem;display:flex;justify-content:space-between;align-items:start;gap:1rem}
+.nvp-h b{font:500 1.35rem/1.2 var(--serif)}
+.nvp-h small{display:block;color:var(--on-dark-muted);font-size:.85rem;margin-top:.3rem}
+.nvp-h button{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
+.nvp ol{list-style:none;overflow:auto;padding:.6rem 1.4rem 1.4rem;counter-reset:n}
+.nvp li{padding:1rem 0;border-bottom:1px solid var(--line);counter-increment:n;display:grid;grid-template-columns:2rem 1fr;gap:.2rem .6rem}
+.nvp li::before{content:counter(n);font:500 1.3rem var(--serif);color:var(--lamp-deep);grid-row:span 3}
+.nvp li b{font-weight:600}
+.nvp li span{font-size:.92rem;color:var(--muted)}
+.nvp li a{font-size:.88rem;font-weight:600;color:var(--emerald);justify-self:start}
+.nvp-bg{position:fixed;inset:0;z-index:89;background:rgba(8,24,21,.5);display:none}
+.nvp-bg.on{display:block}
 /* Nouveautés (vue proposition) */
 .nv{display:none}
 body.show-nv .nv{display:inline-flex;align-items:center;gap:.4rem;background:#fff3d6;color:#5a3d00;border:1px dashed var(--lamp-deep);font:600 .78rem/1.3 var(--sans);padding:.35rem .6rem;border-radius:2px;margin:.4rem 0;max-width:46ch;text-align:left}
@@ -412,7 +428,7 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   </div>
 </section>
 
-<section class="reviews">
+<section class="reviews" id="avis">
   <div class="wrap">
     <div class="rv-head rise">
       <div><h2 data-t="rvT">Ce qu’en disent nos clients</h2><span class="nv" data-t="nvRv">Vos avis clients repris et mis en valeur</span></div>
@@ -617,6 +633,21 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   </div>
 </dialog>
 
+<div class="nvp-bg" id="nvpBg"></div>
+<aside class="nvp" id="nvp" aria-label="Ce qui change">
+  <div class="nvp-h"><div><b>Ce qui change par rapport à votre site actuel</b><small>Tout le contenu vient de votre site ; voici ce que nous ajoutons.</small></div><button type="button" id="nvpX" aria-label="Fermer">×</button></div>
+  <ol>
+    <li><b>La réservation directe dès l’arrivée</b><span>Dates et nombre de personnes sur le premier écran ; le bouton ouvre votre moteur de réservation actuel, dates déjà remplies. Sans commission de plateforme.</span><a href="#reserver" data-go>Voir</a></li>
+    <li><b>Réserver une table en un geste</b><span>Votre numéro devient un bouton d’appel, en haut de page et en bas de l’écran sur téléphone.</span><a href="#top" data-go>Voir</a></li>
+    <li><b>Vos avis clients mis en valeur</b><span>Les avis de votre site, lisibles et bien placés.</span><a href="#avis" data-go>Voir</a></li>
+    <li><b>Votre site en 4 langues</b><span>Français, anglais, allemand, néerlandais : le sélecteur est en haut de page.</span><a href="#" data-lang="en">Voir en anglais</a></li>
+    <li><b>Un conseiller virtuel jour et nuit</b><span>«&#8239;Ouysse Conseil&#8239;» répond aux questions des voyageurs (horaires, menus, chiens, piscine, accès) avec vos vraies informations.</span><a href="#" data-chat>L’essayer</a></li>
+    <li><b>Toute votre carte lisible sur téléphone</b><span>Vos 4 menus et la carte complète, avec les prix.</span><a href="#table" data-go>Voir</a></li>
+    <li><b>Votre histoire depuis 1884</b><span>Vos photos d’archives : faites glisser le curseur pour passer de chez Maury à votre terrasse d’aujourd’hui.</span><a href="#histoire" data-go>Voir</a></li>
+    <li><b>Une raison de venir à chaque saison</b><span>Avec Complet365, ce bloc est tenu à jour chaque mois, et des publications sont préparées pour remplir les périodes que vous choisissez.</span><a href="#saisons" data-go>Voir</a></li>
+    <li><b>Les petits défauts corrigés</b><span>Par exemple, la phrase «&#8239;Ici la description alternative&#8239;», visible aujourd’hui sur votre site, disparaît.</span><a href="https://www.lepontdelouysse.com/" target="_blank" rel="noopener">Votre site actuel</a></li>
+  </ol>
+</aside>
 <div class="helper">
   <div class="invite" id="invite"><button type="button" id="inviteX" aria-label="Fermer">×</button><span data-t="invite">Bonjour ! Une chambre, une table, une question sur la région ? Je peux vous aider.</span></div>
   <span class="nv" data-t="nvHelp">Conseiller disponible jour et nuit, en 4 langues</span>
@@ -694,8 +725,6 @@ function setLang(l){LANG=l;document.documentElement.lang=l;
   resetChat();}
 const sel=document.getElementById('lang');sel.onchange=()=>setLang(sel.value);
 
-/* Vue « ce qui change » */
-document.getElementById('nvToggle').onclick=function(){const on=document.body.classList.toggle('show-nv');this.textContent=on?'Masquer les nouveautés':'Voir ce qui change'};
 
 /* Réservation : moteur de réservation actuel de l’hôtel */
 const dIn=document.getElementById('dIn'),dOut=document.getElementById('dOut');
@@ -794,6 +823,15 @@ document.getElementById('chatX').onclick=()=>chat.classList.remove('on');
 document.getElementById('inviteX').onclick=()=>{document.getElementById('invite').classList.remove('on');try{sessionStorage.setItem('pdo-inv','1')}catch(e){}};
 setTimeout(()=>{let seen=false;try{seen=sessionStorage.getItem('pdo-inv')}catch(e){}if(!seen&&!chat.classList.contains('on')){document.getElementById('invite').classList.add('on');try{sessionStorage.setItem('pdo-inv','1')}catch(e){}}},4000);
 
+
+const nvp=document.getElementById('nvp'),nvpBg=document.getElementById('nvpBg');
+function nvpClose(){nvp.classList.remove('on');nvpBg.classList.remove('on')}
+document.getElementById('nvToggle').onclick=()=>{nvp.classList.add('on');nvpBg.classList.add('on');document.body.classList.add('show-nv')};
+document.getElementById('nvpX').onclick=nvpClose;nvpBg.onclick=nvpClose;
+nvp.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',nvpClose));
+nvp.querySelector('[data-lang]').onclick=e=>{e.preventDefault();sel.value='en';setLang('en');nvpClose();scrollTo({top:0,behavior:'smooth'})};
+nvp.querySelector('[data-chat]').onclick=e=>{nvpClose();openChat(e)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')nvpClose()});
 let saved='fr';try{saved=localStorage.getItem('pdo-lang')||'fr'}catch(e){}
 const urlL=new URLSearchParams(location.search).get('lang');if(urlL&&I18N[urlL])saved=urlL;
 sel.value=saved;setLang(saved);
