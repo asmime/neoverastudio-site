@@ -97,35 +97,83 @@ header .btn{padding:.65rem 1rem;font-size:.92rem}
 .strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
 @media (max-width:700px){.strip{grid-template-columns:1fr 1fr}}
 
-/* Inclus */
-.incl{background:var(--frost)}
-.incl-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);margin-top:2.5rem}
-.incl ul{list-style:none;display:grid;gap:.1rem}
-.incl li{padding:.7rem 0;border-bottom:1px solid var(--line)}
-.incl h3{margin-bottom:.6rem}
-.incl .opt li{color:var(--muted)}
-.fly{margin-top:2.5rem;background:var(--ink);color:#fff;border-radius:6px;padding:1.5rem 1.8rem;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
-.fly b{font:800 1.5rem var(--head)}
-.fly p{color:#c3d0d9;flex:1;min-width:240px}
-@media (max-width:800px){.incl-grid{grid-template-columns:1fr}}
+/* Trajet : de l’aéroport au chalet */
+.trip{position:relative;background:var(--night);color:#e6edf1;overflow:hidden}
+.trip-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;filter:saturate(.6)}
+.trip::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 80% 0%,transparent,var(--night) 70%)}
+.trip .wrap{position:relative}
+.trip-head{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:end}
+.trip-head h2{font-size:clamp(2.3rem,5vw,4rem);color:#fff}
+.trip-head .lead{color:#b8c6d0}
+@media (max-width:860px){.trip-head{grid-template-columns:1fr;gap:1rem}}
+.route{list-style:none;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:3.5rem 0 3rem;padding-top:2.6rem}
+.route::before,.route::after{content:"";position:absolute;top:1.1rem;left:1.1rem;right:1.1rem;height:3px;border-radius:3px;background:rgba(255,255,255,.14)}
+.route::after{background:linear-gradient(90deg,#ff8d84,var(--red));transform-origin:left;transform:scaleX(0);transition:transform 2.2s cubic-bezier(.65,0,.35,1)}
+.route.go::after{transform:scaleX(1)}
+.route li{position:relative;display:flex;flex-direction:column;gap:.3rem;opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+.route.go li{opacity:1;transform:none}
+.route.go li:nth-child(2){transition-delay:.55s}.route.go li:nth-child(3){transition-delay:1.1s}.route.go li:nth-child(4){transition-delay:1.65s}
+.route .pin{position:absolute;top:-2.6rem;left:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--night);border:3px solid #ff8d84;display:grid;place-items:center;font:800 .95rem var(--head);color:#fff;z-index:1}
+.route li:last-child .pin{background:var(--red);border-color:#fff}
+.route b{font:800 1.15rem var(--head);color:#fff}
+.route small{color:#a9b8c3;font-size:.95rem}
+@media (max-width:760px){.route{grid-template-columns:1fr;padding:0 0 0 3.2rem;gap:1.6rem}.route::before,.route::after{top:.5rem;bottom:.5rem;left:1rem;right:auto;width:3px;height:auto}.route::after{transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,#ff8d84,var(--red))}.route.go::after{transform:scaleY(1)}.route .pin{top:0;left:-3.2rem}}
+.pass{display:grid;grid-template-columns:1fr 320px;background:var(--snow);color:var(--ink);border-radius:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);position:relative}
+.pass::before,.pass::after{content:"";position:absolute;right:308px;width:24px;height:24px;border-radius:50%;background:var(--night)}
+.pass::before{top:-12px}.pass::after{bottom:-12px}
+.pass-main{padding:clamp(1.4rem,3vw,2.2rem)}
+.pass-top{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;padding-bottom:1.2rem;margin-bottom:1.2rem;border-bottom:1px solid var(--line);color:var(--muted);font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.pass-top b{font:800 1.9rem var(--head);color:var(--ink);letter-spacing:0}
+.pass-top svg{width:90px;height:24px;color:var(--red);flex:none}
+.pass h3{font-size:1.2rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.8rem}
+.pass-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.55rem 1.8rem}
+.pass-list li{display:grid;grid-template-columns:1.3rem 1fr;gap:.4rem;font-size:.96rem;line-height:1.45}
+.pass-list li::before{content:"";width:1rem;height:1rem;margin-top:.15rem;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/80% no-repeat}
+.pass-stub{border-left:2px dashed var(--line);padding:clamp(1.4rem,3vw,2rem);background:var(--frost);border-radius:0 14px 14px 0;display:flex;flex-direction:column}
+.pass-stub ul{list-style:none;display:grid;gap:.55rem;font-size:.94rem;color:var(--muted)}
+.pass-stub li::before{content:"+ ";font-weight:800;color:var(--red)}
+.pass-stub p{margin-top:.9rem;font-size:.85rem;color:var(--muted)}
+.barcode{margin-top:auto;padding-top:1.4rem;height:58px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px,var(--ink) 9px 12px,transparent 12px 14px);background-clip:content-box;opacity:.85}
+@media (max-width:900px){.pass{grid-template-columns:1fr}.pass::before,.pass::after{display:none}.pass-stub{border-left:0;border-top:2px dashed var(--line);border-radius:0 0 14px 14px}.pass-list{grid-template-columns:1fr}}
 
-/* Dates et tarifs */
-.dates-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.5rem}
-.date{position:relative;border:2px solid var(--line);border-radius:6px;padding:1.2rem;cursor:pointer;background:#fff;display:block}
-.date input{position:absolute;opacity:0}
-.date b{display:block;font:800 1.15rem var(--head)}
-.date span{display:block;color:var(--muted);font-size:.93rem;margin-top:.2rem}
-.date strong{display:block;margin-top:.8rem;font:800 1.5rem var(--head);color:var(--red)}
-.date em{font-style:normal;font-size:.88rem;color:var(--muted)}
-.date:has(input:checked){border-color:var(--red);box-shadow:0 0 0 3px rgba(179,38,30,.15)}
-.date:has(input:focus-visible){outline:2px solid var(--red);outline-offset:2px}
-.rate-note{margin-top:1rem;font-size:.9rem;color:var(--muted)}
-.ask{margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:.8rem;align-items:end}
-.ask label{display:flex;flex-direction:column;gap:.3rem;font-size:.85rem;font-weight:600;color:var(--muted)}
-.ask input,.ask select{border:2px solid var(--line);border-radius:4px;padding:.8rem;background:#fff;font-size:1rem}
-@media (max-width:900px){.dates-grid{grid-template-columns:1fr 1fr}.ask{grid-template-columns:1fr}}
-@media (max-width:520px){.dates-grid{grid-template-columns:1fr}}
-
+/* Choix des dates : la saison en frise */
+.season-pick{position:relative;background:var(--frost);overflow:hidden}
+.sp-bg{position:absolute;top:0;left:0;width:100%;height:58%;object-fit:cover;object-position:50% 70%}
+.season-pick::before{content:"";position:absolute;top:0;left:0;right:0;height:58%;background:linear-gradient(180deg,rgba(15,26,36,.55),rgba(15,26,36,.35) 50%,var(--frost))}
+.season-pick .wrap{position:relative}
+.sp-head{color:#fff;max-width:760px}
+.sp-head .lead{color:#e6edf1;margin-top:.8rem}
+.calendar{margin-top:2.5rem;background:rgba(246,248,249,.92);backdrop-filter:blur(6px);border-radius:14px;padding:1.4rem 1.4rem 1.6rem;box-shadow:0 30px 60px -30px rgba(15,26,36,.5)}
+.months{position:relative;height:1.6rem;margin-bottom:.6rem;border-bottom:1px solid var(--line)}
+.months span{position:absolute;top:0;font:800 .82rem var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-left:.4rem;border-left:1px solid var(--line);height:1.6rem}
+.lanes{position:relative;height:150px}
+.slot{position:absolute;height:64px;border:0;border-radius:10px;cursor:pointer;text-align:left;padding:.5rem .7rem;color:#fff;overflow:hidden;transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .25s;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
+.calendar.go .slot{transform:scaleX(1)}
+.slot.peak{background:linear-gradient(135deg,var(--red),var(--red-d))}
+.slot.calm{background:linear-gradient(135deg,#2b5a7a,#1d3f57)}
+.slot b{display:block;font:800 .95rem var(--head);white-space:nowrap}
+.slot span{display:block;font-size:.8rem;opacity:.9;white-space:nowrap}
+.slot:hover{filter:brightness(1.1)}
+.slot[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink),0 12px 24px -8px rgba(0,0,0,.5)}
+.legend{display:flex;gap:1.2rem;margin-top:1rem;font-size:.85rem;color:var(--muted);flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:.4rem;vertical-align:-1px}
+@media (max-width:760px){.calendar{overflow-x:auto}.months,.lanes{min-width:720px}}
+.sp-card{margin-top:1.4rem;background:var(--ink);color:#fff;border-radius:14px;padding:clamp(1.3rem,3vw,2rem);display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center}
+.sp-sum small{display:block;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ff9b93}
+.sp-sum h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:.35rem 0 .6rem;color:#fff}
+.sp-sum .big{font:800 clamp(2rem,4vw,2.8rem) var(--head);letter-spacing:-.02em}
+.sp-sum .big em{font:600 1rem var(--sans);font-style:normal;color:#a9b8c3;margin-left:.5rem}
+.sp-sum .per{color:#a9b8c3;font-size:.95rem;margin-top:.3rem}
+.sp-sum.swap{animation:swap .4s ease}
+.sp-form{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;align-items:end}
+.sp-form label{display:flex;flex-direction:column;gap:.3rem;font-size:.82rem;font-weight:600;color:#a9b8c3}
+.sp-form input{border:1px solid #2c3a47;background:#1b2632;color:#fff;border-radius:8px;padding:.8rem;font-size:1rem}
+.stepper{display:flex;align-items:center;border:1px solid #2c3a47;border-radius:8px;background:#1b2632;height:48px}
+.stepper button{width:44px;height:100%;border:0;background:none;color:#fff;font-size:1.3rem;cursor:pointer}
+.stepper output{flex:1;text-align:center;font:800 1.1rem var(--head);color:#fff}
+.sp-form .btn{height:48px;justify-content:center}
+.sp-card .rate-note{grid-column:1/-1;font-size:.85rem;color:#8ea2b1;margin-top:-.4rem}
+@media (max-width:860px){.sp-card{grid-template-columns:1fr}.sp-form{grid-template-columns:1fr}}
 /* Nous */
 .us{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
 .us img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
@@ -256,32 +304,51 @@ footer b{font:800 1.2rem var(--head);color:#fff}
   </div>
 </section>
 
-<section id="inclus" class="incl">
+<section id="inclus" class="trip">
+  <img class="trip-bg" loading="lazy" src="https://shack-charlevoix.com/data/gallery/gallery1/img/img-4563.jpg" alt="">
   <div class="wrap">
-    <div class="rise" style="max-width:760px"><h2 data-t="iT">Vous réservez votre vol. Nous faisons le reste.</h2><p class="lead" style="margin-top:.8rem" data-t="iP">Nous venons vous chercher aux portes de l’aéroport de Québec (pas Montréal), nous restons à votre disposition pendant tout le séjour, puis nous vous y ramenons.</p></div>
-    <div class="incl-grid rise">
-      <div><h3 data-t="i1T">Compris dans le tarif</h3><ul>
-        <li data-t="i1">Transferts aller-retour depuis l’aéroport de Québec</li><li data-t="i2">Véhicule privé avec chauffeur, chaque jour, dans Charlevoix</li><li data-t="i3">Les activités « découverte »</li><li data-t="i4">Un apéritif québécois au chalet</li><li data-t="i5">Les petits-déjeuners</li><li data-t="i6">Thés, cafés et boissons sans alcool à volonté</li><li data-t="i7">Lits faits, linge, peignoirs, chaussons, produits d’accueil</li><li data-t="i8">Feu de foyer préparé chaque jour, conciergerie, ménage de fin de séjour</li><li data-t="i9">Raquettes et patins à glace, accès aux sentiers et patinoires</li>
-      </ul></div>
-      <div class="opt"><h3 data-t="i2T">À la carte, en supplément</h3><ul>
-        <li data-t="o1">Motoneige, ski, luge, hélicoptère et autres activités</li><li data-t="o2">Location de matériel de ski, forfaits de ski livrés au chalet</li><li data-t="o3">Garde d’enfants</li><li data-t="o4">Repas au chalet, chef à domicile, brunchs</li>
-      </ul><p style="margin-top:1rem;color:var(--muted);font-size:.93rem" data-t="oNote">Sous réserve de disponibilité.</p></div>
+    <div class="trip-head rise"><h2 data-t="iT">Vous réservez votre vol. Nous faisons le reste.</h2><p class="lead" data-t="iP">Nous venons vous chercher aux portes de l’aéroport de Québec (pas Montréal), nous restons à votre disposition pendant tout le séjour, puis nous vous y ramenons.</p></div>
+    <ol class="route" id="route">
+      <li><span class="pin">1</span><b data-t="r1T">Aéroport de Québec</b><small data-t="r1">On vous attend aux portes, à l’arrivée.</small></li>
+      <li><span class="pin">2</span><b data-t="r2T">Route vers Charlevoix</b><small data-t="r2">Votre chauffeur privé vous conduit au chalet.</small></li>
+      <li><span class="pin">3</span><b data-t="r3T">Le chalet, prêt</b><small data-t="r3">Lits faits, feu préparé, apéritif québécois.</small></li>
+      <li><span class="pin">4</span><b data-t="r4T">10 jours d’hiver</b><small data-t="r4">Activités incluses, chauffeur chaque jour.</small></li>
+    </ol>
+    <div class="pass rise">
+      <div class="pass-main">
+        <div class="pass-top"><span data-t="pFrom">Départ</span><b>YQB</b><svg viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12h104" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 5"/><path d="M104 5l12 7-12 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>SHACK</b><span data-t="pTo">Les Éboulements</span></div>
+        <h3 data-t="i1T">Compris dans le tarif</h3>
+        <ul class="pass-list">
+          <li data-t="i1">Transferts aller-retour depuis l’aéroport de Québec</li><li data-t="i2">Véhicule privé avec chauffeur, chaque jour, dans Charlevoix</li><li data-t="i3">Les activités « découverte »</li><li data-t="i4">Un apéritif québécois au chalet</li><li data-t="i5">Les petits-déjeuners</li><li data-t="i6">Thés, cafés et boissons sans alcool à volonté</li><li data-t="i7">Lits faits, linge, peignoirs, chaussons, produits d’accueil</li><li data-t="i8">Feu de foyer préparé chaque jour, conciergerie, ménage de fin de séjour</li><li data-t="i9">Raquettes et patins à glace, accès aux sentiers et patinoires</li>
+        </ul>
+      </div>
+      <div class="pass-stub">
+        <h3 data-t="i2T">À la carte, en supplément</h3>
+        <ul><li data-t="o1">Motoneige, ski, luge, hélicoptère et autres activités</li><li data-t="o2">Location de matériel de ski, forfaits de ski livrés au chalet</li><li data-t="o3">Garde d’enfants</li><li data-t="o4">Repas au chalet, chef à domicile, brunchs</li></ul>
+        <p data-t="oNote">Sous réserve de disponibilité.</p>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="dates">
+<section id="dates" class="season-pick">
+  <img class="sp-bg" loading="lazy" src="https://shack-charlevoix.com/data/gallery/gallery1/img/img-4562-1749482189.jpg" alt="">
   <div class="wrap">
-    <div class="rise" style="max-width:760px"><h2 data-t="dT">Hiver 2026-2027 : choisissez vos 10 jours</h2><p class="lead" style="margin-top:.8rem" data-t="dP">Le chalet se loue en entier, pour 6 personnes au maximum.</p></div>
-    <form id="pick">
-      <div class="dates-grid rise" id="datesGrid"></div>
-      <p class="rate-note" data-t="rateNote">Tarifs hors taxes et frais. 1 CAD = 0,62 € à titre indicatif, selon le taux de change en vigueur.</p>
-      <div class="ask">
+    <div class="sp-head rise"><h2 data-t="dT">Hiver 2026-2027 : choisissez vos 10 jours</h2><p class="lead" data-t="dP">Le chalet se loue en entier, pour 6 personnes au maximum.</p></div>
+    <div class="calendar rise" id="calendar" aria-label="Calendrier de l’hiver">
+      <div class="months" id="months"></div>
+      <div class="lanes" id="lanes"></div>
+    </div>
+    <form id="pick" class="sp-card rise">
+      <div class="sp-sum" id="sum" aria-live="polite"></div>
+      <div class="sp-form">
         <label><span data-t="fName">Votre nom</span><input name="n" required autocomplete="name"></label>
         <label><span data-t="fMail">Votre courriel</span><input name="e" type="email" required autocomplete="email"></label>
-        <label><span data-t="fPeople">Nombre de personnes</span><select name="p"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>
+        <label><span data-t="fPeople">Nombre de personnes</span><span class="stepper"><button type="button" id="minus" aria-label="Moins">−</button><output id="ppl">4</output><button type="button" id="plus" aria-label="Plus">+</button></span></label>
         <button class="btn btn-red" type="submit" data-t="fSend">Demander ces dates</button>
       </div>
+      <p class="rate-note" data-t="rateNote">Tarifs hors taxes et frais. 1 CAD = 0,62 € à titre indicatif, selon le taux de change en vigueur.</p>
     </form>
   </div>
 </section>
@@ -376,7 +443,7 @@ h1:"Québec winter, <span>all taken care of</span>.",heroP:"A chalet for 6 in th
 wT:"Your week, day by day",wP:"Tap a day to see what awaits you. The “discovery” activities are included in your booking.",extras:"À la carte, at extra cost: snowmobile, skiing, toboggan, helicopter… Anything is possible, we are here to advise you.",
 cT:"A wooden chalet on three levels",cP:"3 double bedrooms for up to 6 guests, deep in the forest in Les Éboulements. Beds made on arrival, bathrobes and slippers.",l1s:"Main floor",l1T:"Living together",l1P:"Kitchen, dining room, games area, powder room and terrace access.",l2s:"Ground floor",l2T:"Two bedrooms",l2P:"Two double bedrooms, a shower room and a toilet.",l3s:"Mezzanine",l3T:"Under the beams",l3P:"Lounge with TV, a double bedroom and a bathroom.",
 iT:"You book your flight. We do the rest.",iP:"We pick you up at Québec City airport (not Montréal), stay at your disposal throughout your stay, then take you back.",i1T:"Included in the rate",i1:"Return transfers from Québec City airport",i2:"Private vehicle with driver, every day, in Charlevoix",i3:"The “discovery” activities",i4:"A Québec aperitif at the chalet",i5:"Breakfasts",i6:"Unlimited tea, coffee and soft drinks",i7:"Beds made, linen, bathrobes, slippers, welcome products",i8:"Daily fire, concierge, end-of-stay cleaning",i9:"Snowshoes and ice skates, trail and rink access",i2T:"À la carte, at extra cost",o1:"Snowmobile, skiing, toboggan, helicopter and more",o2:"Ski gear rental, ski passes delivered to the chalet",o3:"Babysitting",o4:"Meals at the chalet, private chef, brunches",oNote:"Subject to availability.",
-dT:"Winter 2026-2027: choose your 10 days",dP:"The chalet is rented as a whole, for up to 6 guests.",rateNote:"Rates exclude taxes and fees. 1 CAD = €0.62 as a guide, depending on the exchange rate.",fName:"Your name",fMail:"Your email",fPeople:"Number of guests",fSend:"Request these dates",
+r1T:"Québec City airport",r1:"We meet you at the doors on arrival.",r2T:"On the road to Charlevoix",r2:"Your private driver takes you to the chalet.",r3T:"The chalet, ready",r3:"Beds made, fire laid, Québec aperitif.",r4T:"10 days of winter",r4:"Activities included, driver every day.",pFrom:"From",pTo:"Les Éboulements",dT:"Winter 2026-2027: choose your 10 days",dP:"The chalet is rented as a whole, for up to 6 guests.",rateNote:"Rates exclude taxes and fees. 1 CAD = €0.62 as a guide, depending on the exchange rate.",fName:"Your name",fMail:"Your email",fPeople:"Number of guests",fSend:"Request these dates",
 sT:"Why go at that time",sP:"Three ways to live the Charlevoix winter, depending on the period.",s1T:"New Year",s1w:"December 28 to January 7",s1P:"Ring in the new year at the chalet, by the fire, after a day of dog sledding.",s2T:"The heart of winter",s2w:"January",s2P:"The snow at its best, the ice hotel open, and the season’s gentlest rate.",s3T:"The long days",s3w:"February and March",s3P:"Longer days for ice fishing and the Dufferin Terrace slide.",
 uT:"Mélanie and Florian",uP:"Both born in the Alps, we fell in love with Charlevoix and Québec in 2017.",uP2:"Lifelong winter sports lovers, working in tourism and hospitality for over 15 years, we can’t wait to show you this region and give you an unforgettable stay.",uBook:"Plan my stay",
 coT:"Find us",dAddr:"Address",dMail:"Email",dAir:"Airport",dAirV:"Québec City (YQB): we pick you up",dockBook:"Choose my dates",dockMail:"Write",invite:"Hello! Questions about dates, the airport or what’s included? I can help.",helpSub:"I’ll help you choose",chatSub:"Virtual assistant of Le Shack Charlevoix",chatPh:"Ask your question…",chatSend:"Send",
@@ -386,11 +453,22 @@ let LANG='fr',DAY=1,DATE=1;
 const tr=k=>LANG==='en'&&I18N.en[k]!==undefined?I18N.en[k]:FR[k];
 function renderDays(){const box=document.getElementById('days');box.innerHTML='';DAYS[LANG].forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.className='day'+(/libre|Free/.test(d[1])?' free':'');b.setAttribute('aria-pressed',i===DAY);b.innerHTML=`<b>${d[0]}</b><span>${d[1]}</span>`;b.onclick=()=>{DAY=i;renderDays();renderDay(true)};box.appendChild(b)})}
 function renderDay(a){const d=DAYS[LANG][DAY],el=document.getElementById('dayDetail');el.style.gridTemplateColumns=d[4]?'':'1fr';el.innerHTML=`${d[4]?`<img src="${G+d[4]}" alt="" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px">`:''}<div style="max-width:70ch"><h3>${d[2]}</h3><p>${d[3]}</p>${d[5]?`<small>${d[5]}</small>`:''}</div>`;if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
-function renderDates(){const g=document.getElementById('datesGrid');g.innerHTML='';DATES.forEach((d,i)=>{const l=document.createElement('label');l.className='date';l.innerHTML=`<input type="radio" name="d" value="${i}" ${i===DATE?'checked':''}><b>${LANG==='en'?d[3]:d[1]}</b><span>${LANG==='en'?d[2]:d[0]}</span><strong>${d[4]} $ CA</strong><em>${LANG==='en'?'about €'+d[5]:'environ '+d[5]+' €'}</em>`;l.querySelector('input').onchange=()=>DATE=i;g.appendChild(l)})}
+const DSTART=Date.UTC(2026,11,20),DEND=Date.UTC(2027,2,20),SPAN=DEND-DSTART;
+const ISO=[['2026-12-28','2027-01-07'],['2027-01-08','2027-01-18'],['2027-01-21','2027-01-31'],['2027-02-05','2027-02-15'],['2027-02-18','2027-02-28'],['2027-03-04','2027-03-14']];
+const pos=d=>((Date.parse(d+'T00:00:00Z')-DSTART)/SPAN*100);
+let PPL=4;
+function renderDates(){const M=LANG==='en'?['Dec.','Jan.','Feb.','Mar.']:['Déc.','Janv.','Févr.','Mars'];const ms=document.getElementById('months');ms.innerHTML='';[['2026-12-20',0],['2027-01-01',1],['2027-02-01',2],['2027-03-01',3]].forEach(([d,i])=>{const s=document.createElement('span');s.style.left=Math.max(0,pos(d))+'%';s.textContent=M[i];ms.appendChild(s)});
+ const ln=document.getElementById('lanes');ln.innerHTML='';DATES.forEach((d,i)=>{const b=document.createElement('button');b.type='button';const peak=d[4]==='14 395';b.className='slot '+(peak?'peak':'calm');const l=pos(ISO[i][0]),r=pos(ISO[i][1]);b.style.left=l+'%';b.style.width=(r-l)+'%';b.style.top=(i%2?80:6)+'px';b.style.transitionDelay=(i*.12)+'s';b.setAttribute('aria-pressed',i===DATE);b.innerHTML=`<b>${LANG==='en'?d[2]:d[0]}</b><span>${d[4]} $ CA</span>`;b.onclick=()=>{DATE=i;ln.querySelectorAll('.slot').forEach((x,k)=>x.setAttribute('aria-pressed',k===i));renderSum(true)};ln.appendChild(b)});
+ let lg=document.querySelector('.legend');if(!lg){lg=document.createElement('div');lg.className='legend';document.getElementById('calendar').appendChild(lg)}lg.innerHTML=LANG==='en'?'<span><i style="background:var(--red)"></i>Holidays and February</span><span><i style="background:#2b5a7a"></i>Gentlest rate</span>':'<span><i style="background:var(--red)"></i>Fêtes et février</span><span><i style="background:#2b5a7a"></i>Tarif le plus doux</span>';renderSum(false)}
+function renderSum(a){const d=DATES[DATE],el=document.getElementById('sum'),en=LANG==='en';el.innerHTML=`<small>${en?'Your stay':'Votre séjour'} · ${en?d[3]:d[1]}</small><h3>${en?d[2]:d[0]}</h3><div class="big">${d[4]} $ CA<em>${en?'about €'+d[5]:'environ '+d[5]+' €'}</em></div><p class="per">${en?'10 days · whole chalet · up to 6 guests':'10 jours · chalet entier · jusqu’à 6 personnes'}</p>`;if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
+document.getElementById('minus').onclick=()=>{PPL=Math.max(1,PPL-1);document.getElementById('ppl').textContent=PPL};
+document.getElementById('plus').onclick=()=>{PPL=Math.min(6,PPL+1);document.getElementById('ppl').textContent=PPL};
 function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderDays();renderDay(false);renderDates();resetChat()}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
-document.getElementById('pick').onsubmit=e=>{e.preventDefault();const f=e.target,d=DATES[DATE];location.href='mailto:info@shack-charlevoix.com?subject='+encodeURIComponent((LANG==='en'?'Booking request — ':'Demande de réservation — ')+(LANG==='en'?d[2]:d[0]))+'&body='+encodeURIComponent((LANG==='en'?'Dates: ':'Dates : ')+(LANG==='en'?d[2]:d[0])+'\n'+(LANG==='en'?'Guests: ':'Personnes : ')+f.p.value+'\n\n'+f.n.value+' · '+f.e.value)};
+document.getElementById('pick').onsubmit=e=>{e.preventDefault();const f=e.target,d=DATES[DATE];location.href='mailto:info@shack-charlevoix.com?subject='+encodeURIComponent((LANG==='en'?'Booking request — ':'Demande de réservation — ')+(LANG==='en'?d[2]:d[0]))+'&body='+encodeURIComponent((LANG==='en'?'Dates: ':'Dates : ')+(LANG==='en'?d[2]:d[0])+'\n'+(LANG==='en'?'Guests: ':'Personnes : ')+PPL+'\n\n'+f.n.value+' · '+f.e.value)};
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
+const go=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');go.unobserve(e.target)}}),{threshold:.3});['route','calendar'].forEach(id=>go.observe(document.getElementById(id)));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)['route','calendar'].forEach(id=>document.getElementById(id).classList.add('go'));
 const CH={fr:{hello:"Bonjour, je suis Shack Conseil, l’assistant virtuel du Shack Charlevoix. Que puis-je faire pour vous ?",chips:["Les dates et tarifs","Qu’est-ce qui est inclus ?","L’aéroport","Les activités","Combien de personnes ?","Avec des enfants"],
  a:{dates:"Six périodes de 10 jours cet hiver, de 11 995 $ CA (environ 7 445 €) à 14 395 $ CA (environ 8 935 €) pour le chalet entier, hors taxes et frais. <a href='#dates'>Voir les dates</a>.",incl:"Transferts aéroport, chauffeur privé chaque jour, activités « découverte », petits-déjeuners, apéritif québécois, linge, feu de foyer, ménage. <a href='#inclus'>Tout le détail</a>.",air:"Réservez votre vol pour l’aéroport de Québec (et non Montréal) : nous venons vous chercher aux portes de l’aéroport et vous y ramenons.",acts:"Chiens de traîneau, pêche blanche, Vieux-Québec avec brunch « cabane à sucre », hôtel de glace et luge sur la terrasse Dufferin sont inclus. <a href='#semaine'>Voir votre semaine</a>.",people:"Le chalet accueille 6 personnes au maximum, dans 3 chambres doubles.",kids:"La garde d’enfants est possible en supplément, sous réserve de disponibilité. Écrivez-nous pour en parler.",none:"Je n’ai pas la réponse. Écrivez à <a href='mailto:info@shack-charlevoix.com'>info@shack-charlevoix.com</a> : Mélanie et Florian vous répondront."}},
 en:{hello:"Hello, I’m Shack Conseil, the virtual assistant of Le Shack Charlevoix. How can I help?",chips:["Dates and rates","What’s included?","The airport","Activities","How many guests?","With children"],
