@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le Pimbina — Proposition Complet365</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--berry:#9b2242;--berry-d:#7a1832;--berry-soft:#f4dde3;--pine:#1f3029;--sage:#8a9a83;--birch:#f7f5f1;--line:#e4ded6;--ink:#211f1d;--muted:#5d5852;
+--serif:"Instrument Serif",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--wrap:min(1180px,calc(100% - 2.5rem));
+--dawn:#f3c9a8;--noon:#bcd7e6;--dusk:#2a2340}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{font:400 1.05rem/1.65 var(--sans);color:var(--ink);background:var(--birch);-webkit-font-smoothing:antialiased}
+::selection{background:var(--berry);color:#fff}
+:focus-visible{outline:2px solid var(--berry);outline-offset:3px}
+img{display:block;max-width:100%}
+a{color:inherit}
+a[href^="tel"]{white-space:nowrap}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.2vw,4.2rem)}
+h3{font-size:1.7rem}
+h2 em,h1 em{font-style:italic;color:var(--berry)}
+p{text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.lead{font-size:1.14rem;max-width:56ch;color:var(--muted)}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:.98rem;padding:.95rem 1.45rem;border-radius:999px;transition:background .2s,transform .2s}
+.btn-berry{background:var(--berry);color:#fff}.btn-berry:hover{background:var(--berry-d)}
+.btn-line{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+.prop{background:#000;color:#cfd8d4;font-size:.86rem;text-align:center;padding:.55rem 1rem}
+.prop strong{color:#fff}
+.prop button{background:none;border:0;color:#f3a9bb;font-weight:700;cursor:pointer;margin-left:.6rem;border-bottom:1px solid #f3a9bb}
+header{position:sticky;top:0;z-index:50;background:rgba(247,245,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.4rem;padding:.75rem 0}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1;flex-shrink:0;white-space:nowrap}
+.brand b{font:400 1.7rem var(--serif)}
+.brand b i{color:var(--berry)}
+.brand small{font-size:.74rem;color:var(--muted);margin-top:.25rem;font-weight:600}
+nav.menu{display:flex;gap:1.2rem;margin-left:auto}
+nav.menu a{text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.menu a:hover{border-color:var(--berry)}
+.tools{display:flex;align-items:center;gap:.7rem}
+.tools .tel{text-decoration:none;font-weight:700;font-size:.9rem}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;padding:.4rem .75rem;font-weight:700;font-size:.82rem;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+header .btn{padding:.65rem 1.1rem}
+@media (max-width:1240px){.bar{flex-wrap:wrap;row-gap:.4rem}nav.menu{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-bottom:.3rem}nav.menu::-webkit-scrollbar{display:none}.tools{margin-left:auto}}
+@media (max-width:600px){.brand small,.tools .tel{display:none}header .btn{padding:.55rem .85rem;font-size:.85rem}}
+
+/* Héros */
+.hero{padding:clamp(2.5rem,5vw,4rem) 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,4rem);align-items:end}
+.hero h1{font-size:clamp(3rem,7vw,6.2rem)}
+.hero p{margin-top:1.2rem;font-size:1.15rem;max-width:44ch;color:var(--muted)}
+.hero .acts{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
+.hero li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.88rem;font-weight:600}
+.hero-pics{position:relative;height:clamp(420px,52vw,640px)}
+.hero-pics img{position:absolute;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.hero-pics .p1{right:0;top:0;width:78%;height:78%}
+.hero-pics .p2{left:0;bottom:0;width:46%;height:56%;border:8px solid var(--birch)}
+.hero-pics .tagc{position:absolute;right:1rem;bottom:1rem;background:var(--berry);color:#fff;border-radius:999px;padding:.55rem 1rem;font-weight:700;font-size:.88rem}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-pics{height:420px}}
+
+/* Journée : geste signature */
+.day{position:relative;overflow:hidden;color:var(--ink);transition:background-color 1.2s ease,color 1.2s ease;background:var(--dawn)}
+.day[data-t2="0"]{background:var(--dawn)}
+.day[data-t2="1"]{background:var(--noon)}
+.day[data-t2="2"]{background:var(--dusk);color:#f1e9f5}
+.day[data-t2="2"] .lead{color:#c9bcd6}
+.day-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.sky{position:relative;height:140px;margin:2.5rem 0 1rem}
+.sky svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sky .arc{fill:none;stroke:currentColor;stroke-opacity:.25;stroke-width:2;stroke-dasharray:3 7}
+.sun{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6d8,#f5b94b 55%,#e48a2b);box-shadow:0 0 0 10px rgba(245,185,75,.18),0 0 60px rgba(245,185,75,.6);transition:left 1.1s cubic-bezier(.4,0,.2,1),top 1.1s cubic-bezier(.4,0,.2,1),background 1.1s}
+.day[data-t2="2"] .sun{background:radial-gradient(circle at 35% 35%,#fff,#d9d3f0 60%,#a99fd0);box-shadow:0 0 0 10px rgba(217,211,240,.15),0 0 60px rgba(217,211,240,.45)}
+.moments{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-bottom:1.5rem}
+.moments button{border:1.5px solid currentColor;border-color:rgba(0,0,0,.15);background:rgba(255,255,255,.45);border-radius:999px;padding:.75rem 1rem;font-weight:700;cursor:pointer;color:inherit;transition:background .3s}
+.day[data-t2="2"] .moments button{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.06)}
+.moments button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.day[data-t2="2"] .moments button[aria-pressed="true"]{background:#fff;color:var(--dusk)}
+.moment{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.moment img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+.moment h3{font-size:clamp(2rem,3.6vw,2.8rem)}
+.moment p{margin-top:.9rem;font-size:1.05rem}
+.moment ul{list-style:none;margin-top:1rem;display:grid;gap:.4rem}
+.moment li::before{content:"— "}
+.moment.swap{animation:swap .5s ease}
+@keyframes swap{from{opacity:0;transform:translateY(10px)}}
+@media (max-width:860px){.moment{grid-template-columns:1fr}.moments button{padding:.6rem .5rem;font-size:.88rem}}
+
+/* Chambres */
+.rooms-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:2.4rem}
+.rooms-tabs button{display:flex;align-items:baseline;gap:.5rem;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:.8rem 1.1rem;cursor:pointer;text-align:left;transition:border-color .2s,transform .2s}
+.rooms-tabs button:hover{transform:translateY(-2px)}
+.rooms-tabs b{font:400 2rem/1 var(--serif);color:var(--berry)}
+.rooms-tabs span{font-weight:700;font-size:.92rem}
+.rooms-tabs button[aria-pressed="true"]{border-color:var(--berry);box-shadow:0 0 0 3px var(--berry-soft)}
+.room{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.5rem,4vw,3rem);margin-top:1.4rem;background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(1rem,2.5vw,1.6rem);align-items:center}
+.room .pics{display:grid;grid-template-columns:2fr 1fr;gap:.6rem}
+.room .pics img{width:100%;height:100%;object-fit:cover;border-radius:16px;aspect-ratio:4/3}
+.room .pics img:nth-child(2){aspect-ratio:auto}
+.room h3{font-size:2.4rem}
+.room .tag{font-weight:700;color:var(--berry);margin:.3rem 0 .8rem}
+.room ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.45rem 1rem;margin:1.1rem 0 1.4rem;font-size:.93rem}
+.room li{display:flex;gap:.45rem}
+.room li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--berry);margin-top:.55rem}
+.room.swap{animation:swap .45s ease}
+.rooms-note{margin-top:1rem;font-size:.92rem;color:var(--muted)}
+@media (max-width:900px){.room{grid-template-columns:1fr}.room ul{grid-template-columns:1fr}}
+
+/* Distances */
+.near{background:var(--pine);color:#e7efea}
+.near .lead{color:#b4c4bb}
+.ruler{position:relative;margin-top:3rem;padding-top:4.5rem}
+.ruler-line{position:relative;height:4px;border-radius:4px;background:rgba(255,255,255,.15)}
+.ruler-line::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,#f3a9bb,var(--berry));transform:scaleX(0);transform-origin:left;transition:transform 2s cubic-bezier(.65,0,.35,1)}
+.ruler.go .ruler-line::after{transform:scaleX(1)}
+.home{position:absolute;left:0;top:3.2rem;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:#fff;border:5px solid var(--berry)}
+.stop{position:absolute;top:0;transform:translateX(-50%);text-align:center;width:140px;opacity:0;transition:opacity .6s ease}
+.ruler.go .stop{opacity:1}
+.stop b{display:block;font:400 2rem/1 var(--serif);color:#fff}
+.stop span{display:block;font-size:.82rem;color:#b4c4bb;line-height:1.3;margin-top:.2rem}
+.stop::after{content:"";position:absolute;left:50%;top:4.15rem;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#f3a9bb}
+.stop.down{top:6rem}
+.stop.down::after{top:-1.85rem}
+.ruler{height:12rem}
+.partners{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.partner{border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1.3rem}
+.partner h3{font-size:1.5rem;color:#fff}
+.partner p{color:#b4c4bb;font-size:.95rem;margin-top:.3rem}
+@media (max-width:860px){.ruler{overflow-x:auto;height:13rem}.ruler-line,.ruler .inner{min-width:760px}.partners{grid-template-columns:1fr}}
+
+/* Vélo */
+.bike{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.bike img{width:100%;border-radius:22px;aspect-ratio:4/3;object-fit:cover}
+.bike ul{list-style:none;margin-top:1.4rem;display:grid;gap:.9rem}
+.bike li{display:grid;grid-template-columns:2.6rem 1fr;gap:.8rem;align-items:start}
+.bike li i{width:2.6rem;height:2.6rem;border-radius:50%;background:var(--berry-soft);color:var(--berry);display:grid;place-items:center;font:400 1.3rem var(--serif);font-style:normal}
+@media (max-width:860px){.bike{grid-template-columns:1fr}}
+
+/* Saisons */
+.seasons{background:var(--berry-soft)}
+.season-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.season{background:var(--birch);border-radius:20px;padding:1.5rem}
+.season .when{font-weight:700;color:var(--berry);font-size:.9rem;margin:.2rem 0 .6rem}
+.season p{font-size:.95rem;color:var(--muted)}
+@media (max-width:900px){.season-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.season-grid{grid-template-columns:1fr}}
+
+/* Hôtes et contact */
+.hosts{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.host-card{background:var(--ink);color:#f1ece6;border-radius:26px;padding:clamp(1.6rem,4vw,2.6rem);display:flex;flex-direction:column}
+.host-card h2{color:#fff}
+.host-card p{color:#c9c2b9;margin-top:1rem}
+.host-card .sign{font:italic 400 2.2rem var(--serif);color:#f3a9bb;margin-top:1.5rem}
+.host-card dl{margin-top:auto;padding-top:2rem;display:grid;gap:.9rem}
+.host-card dt{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#9b948b}
+.host-card dd a{color:#fff;font-weight:700}
+.big-tel{font:400 clamp(2rem,4vw,2.8rem) var(--serif);color:#fff;text-decoration:none}
+.bus{display:inline-flex;gap:.5rem;margin-top:1.2rem;background:rgba(255,255,255,.08);border-radius:999px;padding:.45rem .9rem;font-size:.86rem}
+.mapwrap{position:relative;border-radius:26px;overflow:hidden;min-height:420px}
+.map{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-card{position:absolute;left:1rem;right:1rem;bottom:1rem;background:#fff;border-radius:18px;padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;box-shadow:0 14px 30px -12px rgba(0,0,0,.35)}
+.map-card b{font:400 1.4rem var(--serif)}
+.map-card span{display:block;font-size:.88rem;color:var(--muted)}
+@media (max-width:900px){.hosts{grid-template-columns:1fr}}
+footer{background:var(--ink);color:#bdb5ab;padding:2.5rem 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
+footer b{font:400 1.5rem var(--serif);color:#fff}
+.social{display:flex;gap:.6rem}
+.social a{width:42px;height:42px;border:1px solid rgba(255,255,255,.3);border-radius:50%;display:grid;place-items:center}
+.social svg{width:18px;height:18px;fill:#fff}
+.dock{display:none}
+@media (max-width:760px){.dock{position:fixed;inset:auto 0 0;z-index:65;display:grid;grid-template-columns:1fr 1fr;background:var(--ink)}.dock a{padding:.95rem .5rem;text-align:center;color:#fff;font-weight:700;text-decoration:none}.dock a:first-child{background:var(--berry)}footer{padding-bottom:6rem}}
+
+.helper{position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:.7rem}
+.helper-btn{display:flex;align-items:center;gap:.7rem;background:var(--ink);color:#fff;border:0;border-radius:40px;padding:.5rem 1.1rem .5rem .5rem;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.helper-btn i{width:38px;height:38px;border-radius:50%;background:var(--berry);display:grid;place-items:center;font:400 1.3rem var(--serif);font-style:normal}
+.helper-btn span{display:flex;flex-direction:column;text-align:left;line-height:1.2}
+.helper-btn b{font-size:.95rem}.helper-btn small{font-size:.78rem;color:#bdb5ab}
+.invite{background:#fff;padding:1rem 2.4rem 1rem 1.1rem;border-radius:16px;max-width:280px;font-size:.92rem;box-shadow:0 12px 30px rgba(0,0,0,.18);position:relative;display:none}
+.invite.on{display:block;animation:swap .4s ease-out}
+.invite button{position:absolute;top:.4rem;right:.5rem;border:0;background:none;cursor:pointer;font-size:1.1rem;color:var(--muted)}
+.chat{position:fixed;right:1.2rem;bottom:5.6rem;z-index:71;width:min(380px,calc(100% - 2rem));height:min(540px,calc(100svh - 8rem));background:var(--birch);border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+.chat.on{display:flex}
+.chat-h{background:var(--ink);color:#fff;padding:1rem 1.1rem;display:flex;justify-content:space-between;align-items:center}
+.chat-h b{font:400 1.3rem var(--serif)}.chat-h small{display:block;font-size:.78rem;color:#bdb5ab}
+.chat-h button{background:none;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
+.chat-log{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.msg{max-width:88%;padding:.7rem .9rem;border-radius:14px;font-size:.93rem;line-height:1.5}
+.msg.bot{background:#fff;border:1px solid var(--line)}
+.msg.me{background:var(--ink);color:#fff;align-self:flex-end}
+.msg a{color:var(--berry);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .7rem}
+.chips button{border:1.5px solid var(--ink);background:#fff;border-radius:30px;padding:.35rem .75rem;font-size:.84rem;cursor:pointer;font-weight:600}
+.chips button:hover{background:var(--ink);color:#fff}
+.chat form{display:flex;border-top:1px solid var(--line)}
+.chat form input{flex:1;border:0;padding:.9rem 1rem;background:#fff}
+.chat form button{border:0;background:var(--berry);color:#fff;font-weight:700;padding:0 1.1rem;cursor:pointer}
+@media (max-width:760px){body .helper{bottom:4.6rem}body .chat{bottom:8.6rem;height:min(500px,calc(100svh - 11rem))}}
+.nvp{position:fixed;top:0;right:0;bottom:0;z-index:90;width:min(420px,100%);background:var(--birch);box-shadow:-20px 0 60px rgba(0,0,0,.3);transform:translateX(105%);transition:transform .35s ease;display:flex;flex-direction:column;visibility:hidden}
+.nvp.on{transform:none;visibility:visible}
+.nvp-h{background:var(--ink);color:#fff;padding:1.3rem 1.4rem;display:flex;justify-content:space-between;align-items:start;gap:1rem}
+.nvp-h b{font:400 1.5rem/1.15 var(--serif)}.nvp-h small{display:block;color:#bdb5ab;font-size:.85rem;margin-top:.3rem}
+.nvp-h button{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
+.nvp ol{list-style:none;overflow:auto;padding:.6rem 1.4rem 1.4rem;counter-reset:n}
+.nvp li{padding:1rem 0;border-bottom:1px solid var(--line);counter-increment:n;display:grid;grid-template-columns:2rem 1fr;gap:.2rem .6rem}
+.nvp li::before{content:counter(n);font:400 1.5rem var(--serif);color:var(--berry);grid-row:span 3}
+.nvp li b{font-weight:700}.nvp li span{font-size:.92rem;color:var(--muted)}
+.nvp li a{font-size:.88rem;font-weight:700;color:var(--berry);justify-self:start}
+.nvp-bg{position:fixed;inset:0;z-index:89;background:rgba(33,31,29,.45);display:none}.nvp-bg.on{display:block}
+.js .rise{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}
+.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rise{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="prop">Proposition de nouveau site pour <strong>Le Pimbina</strong>, préparée par Complet365 · contenu repris de votre site actuel <button type="button" id="nvToggle">Voir ce qui change</button></div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><b>Le <i>Pimbina</i></b><small data-t="brandSub">Gîte du passant · Mont-Tremblant</small></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#journee" data-t="mDay">Une journée ici</a>
+      <a href="#chambres" data-t="mRooms">Les chambres</a>
+      <a href="#autour" data-t="mNear">Autour de nous</a>
+      <a href="#velo" data-t="mBike">À vélo</a>
+      <a href="#contact" data-t="mContact">Nous joindre</a>
+      <a href="#" class="openHelper" data-t="mHelper">Pimbina Conseil</a>
+    </nav>
+    <div class="tools">
+      <a class="tel" href="tel:+18196810746">819 681-0746</a>
+      <div class="lang" role="group" aria-label="Langue"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-berry book" href="#" data-t="hdrBook">Réserver</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="rise">
+      <h1 data-t="h1">Ralentir, <em>respirer</em>, décrocher.</h1>
+      <p data-t="heroP">Un gîte de charme de cinq chambres à Mont-Tremblant : déjeuner maison le matin, spa extérieur quatre saisons le soir, et le coin du feu entre les deux.</p>
+      <div class="acts"><a class="btn btn-berry book" href="#" data-t="heroBook">Voir les disponibilités</a><a class="btn btn-line" href="#journee" data-t="heroDay">Une journée au Pimbina</a></div>
+      <ul><li data-t="c1">Déjeuner maison inclus</li><li data-t="c2">Spa extérieur 4 saisons</li><li data-t="c3">P’tit Train du Nord à 800 m</li><li data-t="c4">Stationnement gratuit</li></ul>
+    </div>
+    <div class="hero-pics rise">
+      <img class="p1" src="https://static.wixstatic.com/media/ad45e7_88a174e2f7724f3ea823b204a08482c8~mv2.jpg/v1/fit/w_1400,h_1400,q_82/salon.jpg" alt="Le salon et son foyer de pierre" data-ta="altSalon" fetchpriority="high">
+      <img class="p2" src="https://static.wixstatic.com/media/8ad3c2_bf52a0cd08f14d1fae4bfbb64250e9da~mv2.png/v1/fit/w_900,h_900,q_82/maison.jpg" alt="La maison du Pimbina" data-ta="altHouse">
+      <span class="tagc" data-t="tagc">Village de Tremblant à 9 km</span>
+    </div>
+  </div>
+</section>
+
+<section id="journee" class="day" data-t2="0" style="margin-top:clamp(3rem,6vw,5rem)">
+  <div class="wrap">
+    <div class="day-head rise"><div><h2 data-t="dT">Une journée au Pimbina</h2><p class="lead" style="margin-top:.8rem" data-t="dP">Du premier café au dernier bain sous les étoiles : touchez un moment de la journée.</p></div></div>
+    <div class="sky" aria-hidden="true"><svg viewBox="0 0 1000 140" preserveAspectRatio="none"><path class="arc" d="M20 130 Q500 -110 980 130"/></svg><span class="sun" id="sun"></span></div>
+    <div class="moments" role="group" aria-label="Moments" id="moments">
+      <button type="button" data-m="0" aria-pressed="true" data-t="m0">Le matin</button>
+      <button type="button" data-m="1" aria-pressed="false" data-t="m1">La journée</button>
+      <button type="button" data-m="2" aria-pressed="false" data-t="m2">Le soir</button>
+    </div>
+    <article class="moment" id="moment" aria-live="polite"></article>
+  </div>
+</section>
+
+<section id="chambres">
+  <div class="wrap">
+    <div class="rise" style="max-width:780px"><h2 data-t="rT">Cinq chambres, <em>cinq cocons</em></h2><p class="lead" style="margin-top:.8rem" data-t="rP">Chacune avec sa salle de bain privée, la climatisation et le chauffage individuels, et les produits de bain Oneka, fabriqués au Québec. Le déjeuner maison est inclus.</p></div>
+    <div class="rooms-tabs" role="group" aria-label="Chambres" id="roomTabs"></div>
+    <article class="room" id="room" aria-live="polite"></article>
+    <p class="rooms-note" data-t="rNote">Les chambres accueillent les adultes et les enfants de 12 ans et plus.</p>
+  </div>
+</section>
+
+<section id="autour" class="near">
+  <div class="wrap">
+    <div class="rise" style="max-width:780px"><h2 data-t="nT">Tout est à <em style="color:#f3a9bb">deux pas</em></h2><p class="lead" style="margin-top:.8rem" data-t="nP">Le point de départ idéal pour les Laurentides, en toute saison. Et la navette gratuite de Mont-Tremblant s’arrête juste devant la maison.</p></div>
+    <div class="ruler" id="ruler">
+      <div class="inner" style="position:relative">
+        <div class="ruler-line"></div>
+        <span class="home" title="Le Pimbina"></span>
+      </div>
+    </div>
+    <div class="partners rise">
+      <div class="partner"><h3>Scandinave Spa</h3><p data-t="pa1">À 5 km. Tarifs préférentiels sur les expériences thermales et les massages à certaines périodes, en réservant par nous.</p></div>
+      <div class="partner"><h3>D-Tour Tremblant</h3><p data-t="pa2">Motoneige, traîneau à chiens et activités de plein air.</p></div>
+      <div class="partner"><h3>Héli-Tremblant</h3><p data-t="pa3">Des vols panoramiques en hélicoptère au-dessus des Laurentides.</p></div>
+      <div class="partner"><h3>Sentier des cimes</h3><p data-t="pa4">Un parcours panoramique au cœur de la nature.</p></div>
+      <div class="partner"><h3 data-t="pa5T">Glissades sur tube</h3><p data-t="pa5">Le plaisir de l’hiver, à Tremblant.</p></div>
+      <div class="partner"><h3 data-t="pa6T">Festivals</h3><p data-t="pa6">Musique, spectacles et événements toute l’année au village piétonnier.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="velo">
+  <div class="wrap bike">
+    <img loading="lazy" src="https://static.wixstatic.com/media/8ad3c2_af3924af9bcf45bda2b51eee84c6c69b~mv2.jpg/v1/fit/w_1200,h_1200,q_80/region.jpg" alt="Mont-Tremblant, le village et le P’tit Train du Nord" data-ta="altRegion">
+    <div class="rise">
+      <h2 data-t="bT">Les cyclistes sont <em>chez eux</em></h2>
+      <p class="lead" style="margin-top:.8rem" data-t="bP">À 800 mètres du P’tit Train du Nord : à vélo l’été, en ski de fond l’hiver.</p>
+      <ul>
+        <li><i>1</i><span data-t="b1">Un garage fermé et verrouillé pour vos vélos pendant tout le séjour.</span></li>
+        <li><i>2</i><span data-t="b2">Une pompe et quelques outils de réparation fournis par Vélo Québec.</span></li>
+        <li><i>3</i><span data-t="b3">Pour vos bagages, nous recommandons Autobus Le Petit Train du Nord, qui les transporte d’un hébergement à l’autre.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="saisons" class="seasons">
+  <div class="wrap">
+    <div class="rise" style="max-width:760px"><h2 data-t="sT">Le Pimbina, <em>saison après saison</em></h2></div>
+    <div class="season-grid rise">
+      <article class="season"><h3 data-t="s1T">L’hiver</h3><p class="when" data-t="s1w">Décembre à mars</p><p data-t="s1P">Ski, raquette, traîneau à chiens, motoneige, puis le spa extérieur sous la neige.</p></article>
+      <article class="season"><h3 data-t="s2T">Le printemps</h3><p class="when" data-t="s2w">Avril et mai</p><p data-t="s2P">Randonnée au Domaine Saint-Bernard, à 7 km, et la nature qui se réveille.</p></article>
+      <article class="season"><h3 data-t="s3T">L’été</h3><p class="when" data-t="s3w">Juin à août</p><p data-t="s3P">Le P’tit Train du Nord à vélo, le Sentier des cimes et les festivals du village.</p></article>
+      <article class="season"><h3 data-t="s4T">L’automne</h3><p class="when" data-t="s4w">Septembre et octobre</p><p data-t="s4P">Les couleurs du parc national du Mont-Tremblant, puis le coin du feu.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap hosts">
+    <div class="host-card rise">
+      <h2 data-t="hT">Au plaisir de vous accueillir</h2>
+      <p data-t="hP">Une question, un conseil sur le choix de votre chambre ou une activité à réserver avec nos partenaires : écrivez-nous ou appelez-nous, nous vous aidons à préparer votre séjour.</p>
+      <p class="sign">Roxanne &amp; Patrick</p>
+      <dl>
+        <div><dt data-t="dTel">Téléphone</dt><dd><a class="big-tel" href="tel:+18196810746">819 681-0746</a></dd></div>
+        <div><dt data-t="dMail">Courriel</dt><dd><a href="mailto:info@pimbina.com">info@pimbina.com</a></dd></div>
+        <div><dt data-t="dAddr">Adresse</dt><dd>1239 rue Labelle, Mont-Tremblant (Québec) J8E 2N5</dd></div>
+      </dl>
+      <span class="bus" data-t="bus">Stationnement gratuit · arrêt de la navette gratuite devant la maison · n° d’enregistrement 180482</span>
+    </div>
+    <div class="mapwrap rise">
+      <iframe class="map" loading="lazy" title="Plan d'accès" src="https://www.google.com/maps?q=1239+rue+Labelle,+Mont-Tremblant,+QC+J8E+2N5&output=embed"></iframe>
+      <div class="map-card"><div><b>Le Pimbina</b><span data-t="mapTxt">9 km du village piétonnier de Tremblant</span></div><a class="btn btn-berry" href="https://www.google.com/maps/dir/?api=1&destination=1239+rue+Labelle+Mont-Tremblant+QC+J8E+2N5" target="_blank" rel="noopener" data-t="mapGo">Itinéraire</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div><b>Le Pimbina</b><br><span data-t="ftSub">Gîte de charme · Mont-Tremblant, Laurentides</span></div><div class="social">
+<a href="https://www.facebook.com/Pimbina" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.4H7.6V14h2.7v8h3.2z"/></svg></a>
+<a href="https://www.instagram.com/lepimbina/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2.2c-2.7 0-3 0-4 .1-4 .2-5.7 2-5.8 5.8-.1 1-.1 1.3-.1 3.9s0 3 .1 4c.2 3.9 1.9 5.6 5.8 5.8 1 .1 1.3.1 4 .1s3 0 4-.1c3.9-.2 5.7-1.9 5.8-5.8.1-1 .1-1.3.1-4s0-3-.1-3.9c-.2-3.9-1.9-5.7-5.8-5.8-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 3.9.1 2.7.1 3.9 1.4 4 4 .1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.6-1.3 3.9-4 4-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.7-.1-3.9-1.4-4-4C4 14.9 4 14.6 4 12s0-2.9.1-3.9c.1-2.6 1.3-3.9 4-4 1-.1 1.3-.1 3.9-.1z"/></svg></a>
+<a href="https://www.tiktok.com/@le.pimbina" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.1 1.7 3.5 3.9 3.7v3a7 7 0 0 1-3.9-1.2v6.3A5.8 5.8 0 1 1 10.8 9v3.1a2.8 2.8 0 1 0 2 2.7V3h3.8z"/></svg></a></div></div></footer>
+<nav class="dock" aria-label="Réserver"><a href="#" class="book" data-t="dockBook">Réserver</a><a href="tel:+18196810746" data-t="dockTel">Appeler</a></nav>
+
+<div class="nvp-bg" id="nvpBg"></div>
+<aside class="nvp" id="nvp" aria-label="Ce qui change">
+  <div class="nvp-h"><div><b>Ce qui change par rapport à votre site actuel</b><small>Tout le contenu vient de votre site ; voici ce que nous ajoutons.</small></div><button type="button" id="nvpX" aria-label="Fermer">×</button></div>
+  <ol>
+    <li><b>« Une journée au Pimbina »</b><span>Votre promesse (déjeuner maison, plein air, spa et coin du feu) devient un moment à vivre : le soleil traverse le ciel et la page passe du matin au soir.</span><a href="#journee" data-go>Voir</a></li>
+    <li><b>Vos cinq chambres sur une seule page</b><span>Un onglet par chambre, avec ses photos et son confort, et la réservation directe juste à côté.</span><a href="#chambres" data-go>Voir</a></li>
+    <li><b>Vos distances, d’un coup d’œil</b><span>P’tit Train du Nord, Scandinave, Domaine Saint-Bernard, village, parc national : sur une règle animée au lieu d’être cachées dans la FAQ.</span><a href="#autour" data-go>Voir</a></li>
+    <li><b>Les cyclistes mis en avant</b><span>Garage verrouillé, outils Vélo Québec, transport des bagages : un vrai argument, aujourd’hui caché dans la FAQ.</span><a href="#velo" data-go>Voir</a></li>
+    <li><b>Un site en français et en anglais</b><span>Pour la clientèle internationale de Tremblant.</span><a href="#" data-lang="en">Voir en anglais</a></li>
+    <li><b>Un conseiller virtuel jour et nuit</b><span>« Pimbina Conseil » répond avec vos vraies informations.</span><a href="#" data-chat>L’essayer</a></li>
+    <li><b>Une raison de venir à chaque saison</b><span>Avec Complet365, ce bloc est tenu à jour, et des publications sont préparées pour remplir les périodes que vous choisissez.</span><a href="#saisons" data-go>Voir</a></li>
+    <li><b>Vos avis clients</b><span>Les avis de votre fiche Google seront repris juste avant la réservation.</span></li>
+  </ol>
+</aside>
+<div class="helper">
+  <div class="invite" id="invite"><button type="button" id="inviteX" aria-label="Fermer">×</button><span data-t="invite">Bonjour ! Une chambre, une activité à Tremblant, une question sur le spa ? Je peux vous aider.</span></div>
+  <button class="helper-btn openHelper" type="button"><i>P</i><span><b>Pimbina Conseil</b><small data-t="helpSub">Je vous aide à choisir</small></span></button>
+</div>
+<div class="chat" id="chat" role="dialog" aria-label="Pimbina Conseil">
+  <div class="chat-h"><div><b>Pimbina Conseil</b><small data-t="chatSub">Assistant virtuel du Pimbina</small></div><button type="button" id="chatX" aria-label="Fermer">×</button></div>
+  <div class="chat-log" id="log"></div><div class="chips" id="chips"></div>
+  <form id="chatForm"><input id="chatIn" autocomplete="off" data-tp="chatPh" placeholder="Posez votre question…"><button type="submit" data-t="chatSend">Envoyer</button></form>
+</div>
+<script>
+const W=(id,w)=>`https://static.wixstatic.com/media/${id}/v1/fit/w_${w||1200},h_${w||1200},q_80/p.jpg`;
+const BOOK='https://secure.reservit.com/fo/booking/58/203889/dates?specialMode=default&partid=0&custid=58&hotelid=203889&m=booking&langcode=';
+const MOM={fr:[['Le matin','Le déjeuner maison','Chaque matin, deux propositions qui changent au fil des jours : l’une sucrée, l’autre salée, préparées avec des produits frais et servies dans une ambiance lumineuse.',['Inclus avec les séjours en chambre','Avant le ski, la randonnée ou le vélo'],'ad45e7_13acf36063d5457f9b7adcf4abae4b80~mv2.jpg'],
+['La journée','Les Laurentides à portée','Le P’tit Train du Nord à 800 m, le Domaine Saint-Bernard à 7 km, le village de Tremblant à 9 km, le parc national à 27 km. Et la navette gratuite s’arrête devant la maison.',['Ski, raquette, ski de fond, vélo','Partenaires : Scandinave Spa, D-Tour Tremblant, Héli-Tremblant'],'8ad3c2_af3924af9bcf45bda2b51eee84c6c69b~mv2.jpg'],
+['Le soir','Le spa, puis le coin du feu','Après la journée, le spa extérieur, ouvert toute l’année, puis une soirée au salon, devant le grand foyer de pierre.',['Spa extérieur quatre saisons','Idéal pour une escapade à deux'],'ad45e7_88a174e2f7724f3ea823b204a08482c8~mv2.jpg']],
+en:[['Morning','Homemade breakfast','Every morning, two dishes that change from day to day, one sweet and one savoury, made with fresh produce and served in a bright, friendly room.',['Included with room stays','Before skiing, hiking or cycling'],'ad45e7_13acf36063d5457f9b7adcf4abae4b80~mv2.jpg'],
+['Daytime','The Laurentians at your door','The P’tit Train du Nord 800 m away, Domaine Saint-Bernard 7 km, Tremblant village 9 km, the national park 27 km. And the free shuttle stops right outside.',['Skiing, snowshoeing, cross-country, cycling','Partners: Scandinave Spa, D-Tour Tremblant, Héli-Tremblant'],'8ad3c2_af3924af9bcf45bda2b51eee84c6c69b~mv2.jpg'],
+['Evening','The spa, then the fireside','After your day, the outdoor spa, open all year, then an evening in the lounge by the big stone fireplace.',['Four-season outdoor spa','Perfect for a getaway for two'],'ad45e7_88a174e2f7724f3ea823b204a08482c8~mv2.jpg']]};
+const EQ={fr:['Salle de bain privée avec douche','Télévision avec Chromecast et Fire TV Stick','Climatisation et chauffage individuels','Produits de bain Oneka, fabriqués au Québec','Sèche-cheveux','Déjeuner maison inclus'],en:['Private bathroom with shower','TV with Chromecast and Fire TV Stick','Individual air conditioning and heating','Oneka bath products, made in Québec','Hairdryer','Homemade breakfast included']};
+const ROOMS=[{n:'1',name:'King',img:['8ad3c2_e44d9f399a6a4e61a43c331e31adf077~mv2.jpg','ad45e7_e6a3838ef5d741e1a2919391a04d549b~mv2.jpg'],fr:{t:'Spacieuse et chaleureuse',p:'Un lit King, du charme et du confort : idéale pour une escapade à deux.',b:'Lit King · 2 personnes'},en:{t:'Spacious and warm',p:'A king bed, charm and comfort: perfect for a getaway for two.',b:'King bed · 2 guests'}},
+{n:'2',name:'Queen',img:['8ad3c2_a6af2c7c56424de485c18a2c2dc40a8f~mv2.jpg','ad45e7_dca3b61eb9664a9fa92ed68aa8eb0c14~mv2.jpg'],fr:{t:'Intime et douillette',p:'Plus modeste par la taille, soigneusement aménagée : un vrai petit cocon pour deux.',b:'Lit Queen · 2 personnes'},en:{t:'Intimate and cosy',p:'Smaller in size, carefully furnished: a true little cocoon for two.',b:'Queen bed · 2 guests'}},
+{n:'3',name:'Queen',img:['8ad3c2_82e0915897fc464182b5748f95226fe8~mv2.jpg','ad45e7_d1d6f75e432b4adf95f90326e6c1d997~mv2.jpg'],fr:{t:'Mobilier d’époque',p:'Le charme du mobilier d’époque et le confort d’aujourd’hui, dans une ambiance apaisante.',b:'Lit Queen · 2 personnes'},en:{t:'Period furniture',p:'The charm of period furniture with today’s comfort, in a soothing atmosphere.',b:'Queen bed · 2 guests'}},
+{n:'4',name:'Suite',img:['ad45e7_cb8f4dc516b94966a97ff3b0bc6f6914~mv2.jpg','ad45e7_87e29d2c8b724b6aaf53a05165fe1953~mv2.jpg'],fr:{t:'La plus spacieuse, avec coin salon',p:'Un coin salon privé avec sofa, et au choix un lit King ou deux lits simples.',b:'King ou 2 lits simples · 2 personnes'},en:{t:'The most spacious, with a sitting area',p:'A private sitting area with sofa, and a king bed or two singles, as you prefer.',b:'King or 2 singles · 2 guests'}},
+{n:'5',name:'Queen RDC',img:['8ad3c2_3b8ab327773744dea0559f40e4b4e711~mv2.jpg','ad45e7_03c24175cc7b4189adfa8acc45a9a81f~mv2.jpg'],fr:{t:'Au rez-de-chaussée, sans escalier',p:'La plus grande de nos chambres Queen, appréciée de ceux qui préfèrent éviter les escaliers.',b:'Lit Queen · 2 personnes'},en:{t:'Ground floor, no stairs',p:'Our largest Queen room, loved by guests who prefer to avoid stairs.',b:'Queen bed · 2 guests'}}];
+const STOPS=[[800,'800 m','P’tit Train du Nord','P’tit Train du Nord'],[5000,'5 km','Scandinave Spa','Scandinave Spa'],[7000,'7 km','Domaine Saint-Bernard','Domaine Saint-Bernard'],[9000,'9 km','Village de Tremblant','Tremblant village'],[27000,'27 km','Parc national du Mont-Tremblant','Mont-Tremblant National Park']];
+const I18N={en:{brandSub:"Country B&B · Mont-Tremblant",mDay:"A day here",mRooms:"Rooms",mNear:"Around us",mBike:"By bike",mContact:"Contact",mHelper:"Pimbina Conseil",hdrBook:"Book",h1:"Slow down, <em>breathe</em>, unplug.",heroP:"A charming five-room B&B in Mont-Tremblant: homemade breakfast in the morning, a four-season outdoor spa in the evening, and the fireside in between.",heroBook:"Check availability",heroDay:"A day at Le Pimbina",c1:"Homemade breakfast included",c2:"Four-season outdoor spa",c3:"P’tit Train du Nord 800 m away",c4:"Free parking",tagc:"Tremblant village 9 km away",
+dT:"A day at Le Pimbina",dP:"From the first coffee to the last soak under the stars: tap a moment of the day.",m0:"Morning",m1:"Daytime",m2:"Evening",rT:"Five rooms, <em>five cocoons</em>",rP:"Each with a private bathroom, individual air conditioning and heating, and Oneka bath products made in Québec. Homemade breakfast included.",rNote:"Rooms welcome adults and children aged 12 and over.",
+nT:"Everything is <em style=\"color:#f3a9bb\">close by</em>",nP:"The perfect base for the Laurentians, in every season. And Mont-Tremblant’s free shuttle stops right outside the house.",pa1:"5 km away. Preferential rates on thermal experiences and massages at certain times of year, when booked through us.",pa2:"Snowmobiling, dog sledding and outdoor activities.",pa3:"Panoramic helicopter flights over the Laurentians.",pa4:"A panoramic trail in the heart of nature.",pa5T:"Snow tubing",pa5:"Winter fun at Tremblant.",pa6T:"Festivals",pa6:"Music, shows and events all year in the pedestrian village.",
+bT:"Cyclists are <em>at home here</em>",bP:"800 metres from the P’tit Train du Nord: cycling in summer, cross-country skiing in winter.",b1:"A closed, locked garage for your bikes throughout your stay.",b2:"A pump and some repair tools supplied by Vélo Québec.",b3:"For your luggage, we recommend Autobus Le Petit Train du Nord, which carries it from one inn to the next.",
+sT:"Le Pimbina, <em>season after season</em>",s1T:"Winter",s1w:"December to March",s1P:"Skiing, snowshoeing, dog sledding, snowmobiling, then the outdoor spa in the snow.",s2T:"Spring",s2w:"April and May",s2P:"Hiking at Domaine Saint-Bernard, 7 km away, as nature wakes up.",s3T:"Summer",s3w:"June to August",s3P:"The P’tit Train du Nord by bike, the treetop trail and the village festivals.",s4T:"Autumn",s4w:"September and October",s4P:"The colours of Mont-Tremblant National Park, then the fireside.",
+hT:"We look forward to welcoming you",hP:"A question, advice on choosing your room or an activity to book with our partners: write or call us, we’ll help you plan your stay.",dTel:"Phone",dMail:"Email",dAddr:"Address",bus:"Free parking · free shuttle stop outside the house · registration no. 180482",mapTxt:"9 km from Tremblant’s pedestrian village",mapGo:"Directions",ftSub:"Charming B&B · Mont-Tremblant, Laurentians",dockBook:"Book",dockTel:"Call",
+invite:"Hello! A room, an activity in Tremblant, a question about the spa? I can help.",helpSub:"I’ll help you choose",chatSub:"Virtual assistant of Le Pimbina",chatPh:"Ask your question…",chatSend:"Send",altSalon:"The lounge and its stone fireplace",altHouse:"The Pimbina house",altRegion:"Mont-Tremblant, the village and the P’tit Train du Nord"}};
+const FR={};document.querySelectorAll('[data-t]').forEach(e=>FR[e.dataset.t]=e.innerHTML);document.querySelectorAll('[data-ta]').forEach(e=>FR[e.dataset.ta]=e.alt);document.querySelectorAll('[data-tp]').forEach(e=>FR[e.dataset.tp]=e.placeholder);
+let LANG='fr',MO=0,RO=0;
+const tr=k=>LANG==='en'&&I18N.en[k]!==undefined?I18N.en[k]:FR[k];
+const SUNPOS=[[12,78],[50,8],[88,78]];
+function renderMoment(a){const m=MOM[LANG][MO],el=document.getElementById('moment'),sec=document.getElementById('journee');sec.dataset.t2=MO;const s=document.getElementById('sun');s.style.left=SUNPOS[MO][0]+'%';s.style.top=SUNPOS[MO][1]+'%';
+ el.innerHTML=`<img src="${W(m[4],1400)}" alt=""><div><h3>${m[1]}</h3><p>${m[2]}</p><ul>${m[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+ document.querySelectorAll('#moments button').forEach((b,i)=>b.setAttribute('aria-pressed',i===MO));if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
+document.querySelectorAll('#moments button').forEach(b=>b.onclick=()=>{MO=+b.dataset.m;renderMoment(true)});
+function renderRooms(a){const tabs=document.getElementById('roomTabs');tabs.innerHTML='';ROOMS.forEach((r,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===RO);b.innerHTML=`<b>#${r.n}</b><span>${r.name}</span>`;b.onclick=()=>{RO=i;renderRooms(true)};tabs.appendChild(b)});
+ const r=ROOMS[RO],t=r[LANG],el=document.getElementById('room');el.innerHTML=`<div class="pics"><img src="${W(r.img[0],1200)}" alt=""><img src="${W(r.img[1],700)}" alt=""></div><div><h3>${r.name} #${r.n}</h3><p class="tag">${t.t}</p><p>${t.p}</p><p style="margin-top:.6rem;font-weight:700">${t.b}</p><ul>${EQ[LANG].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn btn-berry book" href="${BOOK}${LANG.toUpperCase()}" target="_blank" rel="noopener">${LANG==='en'?'Rates and availability':'Voir les tarifs et disponibilités'}</a></div>`;if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
+function renderRuler(){const inner=document.querySelector('#ruler .inner');inner.querySelectorAll('.stop').forEach(s=>s.remove());const sc=d=>Math.log10(d/400)/Math.log10(30000/400)*100;STOPS.forEach((s,i)=>{const e=document.createElement('div');e.className='stop'+(i%2?' down':'');e.style.left=sc(s[0])+'%';e.style.transitionDelay=(.35+i*.35)+'s';e.innerHTML=`<b>${s[1]}</b><span>${LANG==='en'?s[3]:s[2]}</span>`;inner.appendChild(e)})}
+function setLang(l){LANG=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=tr(e.dataset.t));document.querySelectorAll('[data-ta]').forEach(e=>e.alt=tr(e.dataset.ta));document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));renderMoment(false);renderRooms(false);renderRuler();resetChat()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+document.addEventListener('click',e=>{const a=e.target.closest('.book');if(a&&!a.target){e.preventDefault();window.open(BOOK+LANG.toUpperCase(),'_blank','noopener')}});
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
+const go=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');go.unobserve(e.target)}}),{threshold:.3});go.observe(document.getElementById('ruler'));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.getElementById('ruler').classList.add('go');
+const CH={fr:{hello:"Bonjour, je suis Pimbina Conseil, l’assistant virtuel du Pimbina. Que puis-je faire pour vous ?",chips:["Réserver une chambre","Le déjeuner","Le spa","Avec des enfants","À vélo","Que faire à Tremblant ?"],
+ a:{book:"Nous avons 5 chambres avec salle de bain privée, déjeuner maison inclus. <a href='#chambres'>Voir les chambres</a> ou réservez directement depuis le bouton « Réserver ».",bf:"Le déjeuner maison est inclus avec les séjours en chambre : chaque jour, une proposition sucrée et une salée, avec des produits frais.",spa:"Notre spa extérieur est ouvert toute l’année. Et grâce à notre partenariat avec le Scandinave Spa Mont-Tremblant, à 5 km, des tarifs préférentiels sont possibles à certaines périodes, en réservant par nous.",kids:"Nos chambres accueillent les adultes et les enfants de 12 ans et plus.",bike:"Le P’tit Train du Nord est à 800 m. Nous avons un garage fermé et verrouillé pour les vélos, une pompe et des outils fournis par Vélo Québec.",visit:"Le village de Tremblant à 9 km, le Domaine Saint-Bernard à 7 km, le parc national à 27 km, et nos partenaires : D-Tour Tremblant, Héli-Tremblant, Sentier des cimes. <a href='#autour'>Voir autour de nous</a>.",park:"Le stationnement est gratuit, et la navette gratuite de Mont-Tremblant s’arrête devant la maison.",none:"Je n’ai pas la réponse. Appelez Roxanne et Patrick au <a href='tel:+18196810746'>819 681-0746</a> ou écrivez à <a href='mailto:info@pimbina.com'>info@pimbina.com</a>."}},
+en:{hello:"Hello, I’m Pimbina Conseil, the virtual assistant of Le Pimbina. How can I help?",chips:["Book a room","Breakfast","The spa","With children","By bike","Things to do in Tremblant"],
+ a:{book:"We have 5 rooms with private bathrooms, homemade breakfast included. <a href='#chambres'>See the rooms</a> or book directly with the “Book” button.",bf:"Homemade breakfast is included with room stays: every day, one sweet and one savoury dish, made with fresh produce.",spa:"Our outdoor spa is open all year. And thanks to our partnership with Scandinave Spa Mont-Tremblant, 5 km away, preferential rates are possible at certain times when booked through us.",kids:"Our rooms welcome adults and children aged 12 and over.",bike:"The P’tit Train du Nord is 800 m away. We have a closed, locked garage for bikes, plus a pump and tools supplied by Vélo Québec.",visit:"Tremblant village 9 km away, Domaine Saint-Bernard 7 km, the national park 27 km, and our partners: D-Tour Tremblant, Héli-Tremblant, the treetop trail. <a href='#autour'>See around us</a>.",park:"Parking is free, and Mont-Tremblant’s free shuttle stops right outside.",none:"I don’t have the answer. Call Roxanne and Patrick at <a href='tel:+18196810746'>819 681-0746</a> or email <a href='mailto:info@pimbina.com'>info@pimbina.com</a>."}}};
+const KEYS=['book','bf','spa','kids','bike','visit'];
+const RX=[['kids',/enfant|child|kid|famil/i],['bike',/v[ée]lo|bike|cycl|ptit train|p'tit train|train/i],['spa',/spa|scandinave|massage/i],['bf',/d[ée]jeuner|breakfast/i],['park',/stationn|parking|navette|shuttle|bus/i],['visit',/visit|faire|activit|things|ski|village|parc|park|motoneige|hélico|helicop/i],['book',/chambre|room|r[ée]serv|book|prix|tarif|price|rate|disponib/i]];
+const log=document.getElementById('log'),chips=document.getElementById('chips'),chat=document.getElementById('chat');
+function say(t,w){const d=document.createElement('div');d.className='msg '+w;d.innerHTML=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function resetChat(){log.innerHTML='';const c=CH[LANG];say(c.hello,'bot');chips.innerHTML='';c.chips.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{say(t,'me');setTimeout(()=>say(c.a[KEYS[i]],'bot'),300)};chips.appendChild(b)})}
+document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatIn'),q=i.value.trim();if(!q)return;say(q.replace(/</g,'&lt;'),'me');i.value='';const hit=RX.find(([k,r])=>r.test(q));setTimeout(()=>say(CH[LANG].a[hit?hit[0]:'none'],'bot'),350)};
+function openChat(e){if(e)e.preventDefault();chat.classList.add('on');document.getElementById('invite').classList.remove('on')}
+document.querySelectorAll('.openHelper').forEach(b=>b.onclick=openChat);
+document.getElementById('chatX').onclick=()=>chat.classList.remove('on');
+document.getElementById('inviteX').onclick=()=>document.getElementById('invite').classList.remove('on');
+setTimeout(()=>{let s=false;try{s=sessionStorage.getItem('pb-inv')}catch(e){}if(!s&&!chat.classList.contains('on')){document.getElementById('invite').classList.add('on');try{sessionStorage.setItem('pb-inv','1')}catch(e){}}},4000);
+const nvp=document.getElementById('nvp'),nvpBg=document.getElementById('nvpBg');
+function nvpClose(){nvp.classList.remove('on');nvpBg.classList.remove('on')}
+document.getElementById('nvToggle').onclick=()=>{nvp.classList.add('on');nvpBg.classList.add('on')};
+document.getElementById('nvpX').onclick=nvpClose;nvpBg.onclick=nvpClose;
+nvp.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',nvpClose));
+nvp.querySelector('[data-lang]').onclick=e=>{e.preventDefault();setLang('en');nvpClose();scrollTo({top:0,behavior:'smooth'})};
+nvp.querySelector('[data-chat]').onclick=e=>{nvpClose();openChat(e)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')nvpClose()});
+setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':'fr');
+</script>
+</body>
+</html>
