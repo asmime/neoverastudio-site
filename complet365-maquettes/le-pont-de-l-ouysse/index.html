@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script>document.documentElement.classList.add('js')</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Le Pont de l'Ouysse — Proposition Complet365</title>
+<title>Le Pont de l’Ouysse — Proposition Complet365</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -60,22 +61,25 @@ nav.menu a:hover{border-color:var(--lamp)}
 .lang{appearance:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:var(--on-dark);padding:.5rem 2rem .5rem .8rem;border-radius:2px;font-size:.88rem;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 14px) 52%,calc(100% - 9px) 52%;background-size:5px 5px;background-repeat:no-repeat}
 .lang option{color:#000}
 header .btn{padding:.7rem 1.1rem}
-@media (max-width:1520px){
+@media (max-width:1180px){
   .bar{flex-wrap:wrap;row-gap:.4rem}
   nav.menu{order:3;width:100%;margin:0;overflow-x:auto;gap:1.3rem;padding-bottom:.35rem;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
   nav.menu::-webkit-scrollbar{display:none}
   .tools{margin-left:auto}
 }
-@media (max-width:560px){.brand b{font-size:1.2rem}.brand small{display:none}header .btn{display:none}}
+@media (max-width:560px){.brand b{font-size:1.2rem}.brand small{display:none}header .btn{padding:.6rem .8rem;font-size:.88rem}.tools .tel{display:none}}
+.dock{display:none}
+@media (max-width:760px){.dock{position:fixed;inset:auto 0 0;z-index:65;display:grid;grid-template-columns:1fr 1fr;background:var(--river);border-top:1px solid rgba(255,255,255,.12)}.dock a{padding:.95rem .5rem;text-align:center;color:#fff;font-weight:600;text-decoration:none;font-size:.95rem;white-space:nowrap}.dock a:first-child{background:var(--lamp);color:var(--river)}.helper{bottom:4.6rem}.chat{bottom:8.6rem;height:min(520px,calc(100svh - 11rem))}footer{padding-bottom:6rem}}
+a[href^="tel"]{white-space:nowrap}
+.tools .tel{color:var(--on-dark);text-decoration:none;font-size:.9rem;font-weight:600}
 
 /* Héros */
 .hero{position:relative;min-height:min(calc(100svh - 150px),820px);display:grid;align-items:end;color:#fff;overflow:hidden;padding:0}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:drift 26s ease-out both}
 @keyframes drift{from{transform:scale(1.09)}to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,21,.25) 0%,rgba(8,24,21,.1) 35%,rgba(8,24,21,.82) 100%)}
-.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:3rem;align-items:end;padding:4rem 0 3rem}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:3rem;align-items:end;padding:4rem 0 6rem}
 .hero h1{font-size:clamp(2.6rem,5.4vw,4.6rem);font-weight:500;max-width:14ch}
-.hero h1 em{font-style:italic;color:#f3d79c}
 .hero p{margin-top:1.3rem;font-size:1.15rem;max-width:46ch;color:#e5ece8}
 .book{background:var(--paper);color:var(--ink);padding:1.6rem;border-radius:3px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
 .book h2{font-size:1.5rem;margin-bottom:1rem}
@@ -156,11 +160,12 @@ header .btn{padding:.7rem 1.1rem}
 .cross .then{filter:sepia(.25) contrast(1.05);clip-path:inset(0 calc(100% - var(--x)) 0 0)}
 .cross .rail{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:var(--lamp);transform:translateX(-1px);pointer-events:none}
 .cross .knob{position:absolute;top:50%;left:var(--x);transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--lamp);color:var(--river);display:grid;place-items:center;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.35);pointer-events:none}
-.cross input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cross input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.cross:focus-within .knob{outline:2px solid #fff;outline-offset:3px}
 .cross .tag{position:absolute;bottom:1rem;background:rgba(14,42,37,.85);color:#fff;font-size:.85rem;padding:.45rem .8rem;border-radius:2px;pointer-events:none}
 .cross .tag.l{left:1rem}.cross .tag.r{right:1rem}
 .cross-hint{margin-top:.8rem;font-size:.9rem;color:var(--muted)}
-@media (max-width:640px){.cross{aspect-ratio:4/5}}
+@media (max-width:640px){.cross{aspect-ratio:4/5}.cross .tag{bottom:auto;top:1rem}}
 .years{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem 3rem;margin-top:4rem;counter-reset:none}
 .years li{border-top:1px solid var(--ink);padding-top:1rem}
 .years b{font:500 2.2rem var(--serif);display:block;margin-bottom:.4rem;color:var(--emerald)}
@@ -187,8 +192,8 @@ header .btn{padding:.7rem 1.1rem}
 .seasons{background:var(--emerald)}
 .season-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.15);margin-top:3rem}
 .season{background:var(--emerald);padding:1.8rem 1.4rem 2rem}
-.season small{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#f3d79c}
-.season h3{margin:.6rem 0 .7rem;color:#fff}
+.season .when{font-weight:600;color:#f3d79c;margin-bottom:.6rem}
+.season h3{margin:0 0 .3rem;color:#fff}
 .season p{font-size:.95rem;color:var(--on-dark-muted)}
 .season a{display:inline-block;margin-top:1rem}
 @media (max-width:900px){.season-grid{grid-template-columns:1fr 1fr}}
@@ -285,30 +290,28 @@ dialog.carte::backdrop{background:rgba(8,24,21,.7)}
 body.show-nv .nv{display:inline-flex;align-items:center;gap:.4rem;background:#fff3d6;color:#5a3d00;border:1px dashed var(--lamp-deep);font:600 .78rem/1.3 var(--sans);padding:.35rem .6rem;border-radius:2px;margin:.4rem 0;max-width:46ch;text-align:left}
 body.show-nv .nv::before{content:"+";font-weight:800}
 
-.rise{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
-.rise.in{opacity:1;transform:none}
+.js .rise{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.js .rise.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rise{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<div class="prop">Proposition de nouveau site pour <strong>Le Pont de l'Ouysse</strong>, préparée par Complet365 · contenu repris de votre site actuel <button type="button" id="nvToggle">Voir ce qui change</button></div>
+<div class="prop">Proposition de nouveau site pour <strong>Le Pont de l’Ouysse</strong>, préparée par Complet365 · contenu repris de votre site actuel <button type="button" id="nvToggle">Voir ce qui change</button></div>
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><b>Le Pont de l'Ouysse</b><small data-t="brandSub">Hôtel ★★★★ · Restaurant étoilé · Lacave</small></a>
+    <a class="brand" href="#top"><b>Le Pont de l’Ouysse</b><small data-t="brandSub">Hôtel 4 étoiles · Restaurant étoilé · Lacave</small></a>
     <nav class="menu" aria-label="Menu">
       <a href="#chambres" data-t="mRooms">Chambres</a>
       <a href="#table" data-t="mTable">Restaurant</a>
       <a href="#histoire" data-t="mStory">Histoire</a>
       <a href="#piscine" data-t="mPool">Piscine &amp; jardin</a>
-      <a href="#saisons" data-t="mSeasons">Saisons</a>
-      <a href="#alentours" data-t="mAround">Alentours</a>
-      <a href="#lieux" data-t="mPlaces">Nos autres lieux</a>
       <a href="#contact" data-t="mContact">Accès &amp; contact</a>
       <a href="#" class="openHelper" data-t="mHelper">Ouysse Conseil</a>
     </nav>
     <div class="tools">
+      <a class="tel" href="tel:+33565378704" data-t="hdrTel">Table : 05 65 37 87 04</a>
       <select class="lang" id="lang" aria-label="Langue">
         <option value="fr">Français</option><option value="en">English</option><option value="de">Deutsch</option><option value="nl">Nederlands</option>
       </select>
@@ -322,8 +325,9 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   <img src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/pontdelouysse-pont.jpg" alt="La rivière Ouysse au pied du château de Belcastel" data-ta="altHero" fetchpriority="high">
   <div class="wrap hero-in">
     <div>
-      <h1 data-t="h1">Au bord de la rivière <em>émeraude</em>, depuis 1884.</h1>
+      <h1 data-t="h1">Au bord de la rivière émeraude, depuis 1884.</h1>
       <p data-t="heroP">Un hôtel 4 étoiles et un restaurant étoilé au pied du château de Belcastel, dans la vallée de la Dordogne. Cinq générations de la même famille vous y attendent.</p>
+      <p style="margin-top:1.6rem"><a class="btn btn-line" href="tel:+33565378704" data-t="heroTable">Réserver une table : 05 65 37 87 04</a></p>
     </div>
     <form class="book" id="reserver" autocomplete="off">
       <h2 data-t="bookT">Votre séjour</h2>
@@ -332,43 +336,35 @@ body.show-nv .nv::before{content:"+";font-weight:800}
         <label><span data-t="fOut">Départ</span><input type="date" id="dOut" required></label>
         <label class="full"><span data-t="fAd">Adultes</span><select id="nAd"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
       </div>
-      <button class="btn btn-lamp" type="submit"><span data-t="bookBtn">Voir les chambres libres</span> <span class="arrow">→</span></button>
-      <span class="nv" data-t="nvBook">Réservation directe mise en avant dès l'arrivée : pas de commission de plateforme</span>
-      <div class="sub"><span data-t="bookOpen">Ouvert d'avril à début novembre</span><a href="tel:+33565378704"><span data-t="bookTable">Une table ?</span> 05 65 37 87 04</a></div>
+      <button class="btn btn-lamp" type="submit"><span data-t="bookBtn">Voir les disponibilités</span> <span class="arrow">→</span></button>
+      <span class="nv" data-t="nvBook">Réservation directe mise en avant dès l’arrivée : pas de commission de plateforme</span>
+      <div class="sub"><span data-t="bookOpen">Ouvert d’avril à début novembre</span></div>
     </form>
   </div>
 </section>
-
-<div class="proofs">
-  <ul class="wrap">
-    <li><b>1884</b><span data-t="p1">fondé par la famille Maury</span></li>
-    <li><b>1905</b><span data-t="p2">déjà au Guide Michelin</span></li>
-    <li><b>1989</b><span data-t="p3">première étoile</span></li>
-    <li><b>12 + 2</b><span data-t="p4">chambres et suites familiales</span></li>
-  </ul>
-</div>
 
 <section id="chambres">
   <div class="wrap">
     <div class="split rise">
       <div>
         <h2 data-t="roomsT">Dormir dans la maison du passeur</h2>
-        <p class="lead" data-t="roomsP">L'ancienne maison du passeur du bac est devenue un hôtel de charme. Parquets cirés, lumière douce, fraîcheur des arbres centenaires de la terrasse. Chaque chambre porte le nom d'un lieu-dit du village ou d'un moulin de l'Ouysse.</p>
+        <p class="lead" data-t="roomsP">L’ancienne maison du passeur du bac est devenue un hôtel de charme. Parquets cirés, lumière douce, fraîcheur des arbres centenaires de la terrasse. Chaque chambre porte le nom d’un lieu-dit du village ou d’un moulin de l’Ouysse.</p>
         <p style="margin-top:1.6rem"><a class="btn btn-lamp" href="#reserver" data-t="roomsBtn">Choisir mes dates</a></p>
       </div>
       <div>
         <ul class="equip">
+          <li data-t="e0"><b>12 chambres doubles et 2 suites familiales</b></li>
           <li data-t="e1">Lit queen size ou deux lits simples</li>
           <li data-t="e2">Baignoire ou douche, WC séparés</li>
           <li data-t="e3">Climatisation individuelle</li>
           <li data-t="e4">Wifi gratuit, TV satellite</li>
           <li data-t="e5">Minibar, coffre-fort, sèche-cheveux</li>
-          <li data-t="e6">Peignoirs, chaussons, produits d'accueil</li>
+          <li data-t="e6">Peignoirs, chaussons, produits d’accueil</li>
         </ul>
-        <p class="facts" data-t="roomsFacts">Petit-déjeuner continental en chambre ou au bar, 17&nbsp;€ par personne hors tarifs l'incluant · Taxe de séjour 1,73&nbsp;€ par personne et par nuit · Parking privé gratuit · Animaux bienvenus · Chambres non accessibles aux personnes à mobilité réduite.</p>
+        <p class="facts" data-t="roomsFacts">Petit-déjeuner continental en chambre ou au bar, 17&nbsp;€ par personne hors tarifs l’incluant · Taxe de séjour 1,73&nbsp;€ par personne et par nuit · Parking privé gratuit · Animaux bienvenus · Chambres non accessibles aux personnes à mobilité réduite.</p>
       </div>
     </div>
-    <div class="gallery rise">
+    <div class="gallery">
       <img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2024/04/chambre-pont-de-l-ouysse-2024-01.jpg" alt="Chambre aux parquets cirés" data-ta="altR1">
       <img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2024/04/chambre-pont-de-l-ouysse-2024-03.jpg" alt="Chambre lumineuse" data-ta="altR2">
       <img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2024/04/petit-dejeuner-pont-de-l-ouysse-2024.jpg" alt="Petit-déjeuner" data-ta="altR3">
@@ -383,21 +379,21 @@ body.show-nv .nv::before{content:"+";font-weight:800}
     <div class="table-top rise">
       <div>
         <h2 data-t="tableT">À table, entre causse et rivière</h2>
-        <p class="lead" data-t="tableP">En cuisine, Stéphane Chambon marie les produits du Quercy, en circuit court, à ce qu'il a appris à Londres, Manille, Bangkok, Amman et Dubaï. En salle, son frère Mathieu, passé par le Raffles de Singapour, vous reçoit et vous conseille le vin.</p>
+        <p class="lead" data-t="tableP">En cuisine, Stéphane Chambon marie les produits du Quercy, en circuit court, à ce qu’il a appris à Londres, Manille, Bangkok, Amman et Dubaï. En salle, son frère Mathieu, passé par le Raffles de Singapour, vous reçoit et vous conseille le vin.</p>
         <div class="hours">
           <div><b data-t="lunch">Déjeuner</b><span data-t="lunchH">Du jeudi au dimanche, 12 h 30 – 13 h 30</span></div>
           <div><b data-t="dinner">Dîner</b><span data-t="dinnerH">Du mardi au dimanche, 19 h 30 – 20 h 30</span></div>
         </div>
-        <p style="color:var(--on-dark-muted);font-size:.95rem" data-t="tablePlace">Dans la salle panoramique ouverte sur la nature, ou sur la grande terrasse à l'ombre des arbres centenaires. Accès aménagé pour les personnes à mobilité réduite.</p>
+        <p style="color:var(--on-dark-muted);font-size:.95rem" data-t="tablePlace">Dans la salle panoramique ouverte sur la nature, ou sur la grande terrasse à l’ombre des arbres centenaires. Accès aménagé pour les personnes à mobilité réduite.</p>
       </div>
       <img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/plat-restaurant02.jpg" alt="Assiette du restaurant" data-ta="altPlate">
     </div>
 
-    <div class="menus rise">
+    <div class="menus">
       <article><div class="price">58&nbsp;€</div><h3 data-t="m1T">Menu du Vieux Pont</h3><p data-t="m1P">Entrée, plat, dessert. Le midi, sauf dimanche et jours fériés.</p></article>
-      <article><div class="price">85&nbsp;€</div><h3 data-t="m2T">Carte des Sources de l'Ouysse</h3><p data-t="m2P">Entrée, plat, dessert, au choix dans la carte.</p></article>
+      <article><div class="price">85&nbsp;€</div><h3 data-t="m2T">Carte des Sources de l’Ouysse</h3><p data-t="m2P">Entrée, plat, dessert, au choix dans la carte.</p></article>
       <article><div class="price">120&nbsp;€</div><h3 data-t="m3T">Menu Belcastel</h3><p data-t="m3P">Le grand menu, pour tous les convives de la table.</p></article>
-      <article><div class="price">18&nbsp;€</div><h3 data-t="m4T">Menu enfant</h3><p data-t="m4P">Un plat, un dessert, jusqu'à 10 ans.</p></article>
+      <article><div class="price">18&nbsp;€</div><h3 data-t="m4T">Menu enfant</h3><p data-t="m4P">Un plat, un dessert, jusqu’à 10 ans.</p></article>
     </div>
     <div class="table-act">
       <a class="btn btn-lamp" href="tel:+33565378704"><span data-t="callTable">Réserver une table · 05 65 37 87 04</span></a>
@@ -405,13 +401,13 @@ body.show-nv .nv::before{content:"+";font-weight:800}
     </div>
 
     <div class="events">
-      <div><h3 data-t="evT">Mariages et repas de famille</h3><p data-t="evP">Anniversaire, baptême, communion, réunion de travail : la maison vous accueille. Pour un mariage, l'hôtel et le restaurant peuvent être entièrement privatisés.</p><p><a class="link" href="#contact" data-t="evL">Demander un devis</a></p></div>
-      <div><h3 data-t="giftT">Offrir le Pont de l'Ouysse</h3><p data-t="giftP">Un dîner, une nuit, un séjour : nos coffrets cadeaux s'offrent toute l'année, même quand la maison est fermée.</p><p><a class="link" href="https://lepontdelouysse.secretbox.fr/" target="_blank" rel="noopener" data-t="giftL">Voir les coffrets cadeaux</a></p></div>
+      <div><h3 data-t="evT">Mariages et repas de famille</h3><p data-t="evP">Anniversaire, baptême, communion, réunion de travail : la maison vous accueille. Pour un mariage, l’hôtel et le restaurant peuvent être entièrement privatisés.</p><p><a class="link" href="#contact" data-t="evL">Demander un devis</a></p></div>
+      <div><h3 data-t="giftT">Offrir le Pont de l’Ouysse</h3><p data-t="giftP">Un dîner, une nuit, un séjour : nos coffrets cadeaux s’offrent toute l’année, même quand la maison est fermée.</p><p><a class="link" href="https://lepontdelouysse.secretbox.fr/" target="_blank" rel="noopener" data-t="giftL">Voir les coffrets cadeaux</a></p></div>
     </div>
 
     <div class="film rise" id="film">
       <img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/restaurant-slide.jpg" alt="">
-      <button type="button" id="playFilm"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span data-t="film">Le Pont de l'Ouysse en vidéo</span></span></button>
+      <button type="button" id="playFilm"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span data-t="film">Le Pont de l’Ouysse en vidéo</span></span></button>
     </div>
   </div>
 </section>
@@ -419,15 +415,15 @@ body.show-nv .nv::before{content:"+";font-weight:800}
 <section class="reviews">
   <div class="wrap">
     <div class="rv-head rise">
-      <div><h2 data-t="rvT">Ils en parlent mieux que nous</h2><span class="nv" data-t="nvRv">Vos avis clients repris et mis en valeur</span></div>
+      <div><h2 data-t="rvT">Ce qu’en disent nos clients</h2><span class="nv" data-t="nvRv">Vos avis clients repris et mis en valeur</span></div>
       <div class="rv-nav"><button type="button" id="rvPrev" aria-label="Avis précédent">←</button><button type="button" id="rvNext" aria-label="Avis suivant">→</button></div>
     </div>
     <div class="rv-track" id="rvTrack">
-      <figure class="rv"><p>« Le cadre est magnifique. Les mets raffinés. Le vin recommandé par le sommelier est extra. Le personnel est très stylé sans être coincé ! C'est une vraie belle adresse où tout est fait pour satisfaire le client. »</p><cite>Christine Gouyet</cite></figure>
-      <figure class="rv"><p>« Excellent dîner sur une superbe terrasse. Accueil et service très agréable et attentionné. La qualité de la cuisine et des mets sont au rendez-vous et depuis des années ! »</p><cite>Hadrien Vermes</cite></figure>
-      <figure class="rv"><p>« Nous avons passé une excellente soirée. Le lieu est très agréable, le personnel est professionnel et sympathique. Et surtout les plats sont excellents, mettant en valeur les produits locaux. »</p><cite>Philippe Pr.</cite></figure>
-      <figure class="rv"><p>« Menu découverte très savoureux composé de produits locaux. Un service agréable et convivial. Le tout couronné d'une superbe vue ! »</p><cite>Alexandre Herbert</cite></figure>
-      <figure class="rv"><p>« Très bel établissement, calme et reposant. Cuisine excellente. Accueil formidable et personnel très sympathique, à recommander sans hésitation… »</p><cite>Philippe Legrand</cite></figure>
+      <figure class="rv"><p>« Le cadre est magnifique. Les mets raffinés. Le vin recommandé par le sommelier est extra. Le personnel est très stylé sans être coincé ! C’est une vraie belle adresse où tout est fait pour satisfaire le client. »</p><cite>Christine G.</cite></figure>
+      <figure class="rv"><p>« Excellent dîner sur une superbe terrasse. Accueil et service très agréable et attentionné. La qualité de la cuisine et des mets sont au rendez-vous et depuis des années ! »</p><cite>Hadrien V.</cite></figure>
+      <figure class="rv"><p>« Nous avons passé une excellente soirée. Le lieu est très agréable, le personnel est professionnel et sympathique. Et surtout les plats sont excellents, mettant en valeur les produits locaux. »</p><cite>Philippe P.</cite></figure>
+      <figure class="rv"><p>« Menu découverte très savoureux composé de produits locaux. Un service agréable et convivial. Le tout couronné d’une superbe vue ! »</p><cite>Alexandre H.</cite></figure>
+      <figure class="rv"><p>« Très bel établissement, calme et reposant. Cuisine excellente. Accueil formidable et personnel très sympathique, à recommander sans hésitation… »</p><cite>Philippe L.</cite></figure>
     </div>
   </div>
 </section>
@@ -435,45 +431,43 @@ body.show-nv .nv::before{content:"+";font-weight:800}
 <section id="histoire">
   <div class="wrap">
     <div class="rise" style="max-width:760px">
-      <h2 data-t="stT">Traversez 140 ans en un geste</h2>
-      <p class="lead" style="margin-top:1rem" data-t="stP">Tout commence avec un pont. En 1884, Baptiste Maury, passeur du bac, va perdre son travail : on construit un pont de pierre sur l'Ouysse. Avec Antoinette, il se met à cuisiner pour les ouvriers du chantier. L'auberge était née.</p>
+      <h2 data-t="stT">Chez Maury, hier et aujourd’hui</h2>
+      <p class="lead" style="margin-top:1rem" data-t="stP">Tout commence avec un pont. En 1884, Baptiste Maury, passeur du bac, va perdre son travail : on construit un pont de pierre sur l’Ouysse. Avec Antoinette, il se met à cuisiner pour les ouvriers du chantier. L’auberge était née.</p>
     </div>
     <div class="cross rise" id="cross">
-      <img src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/terrasse-lepontdelouysse.jpg" alt="La terrasse aujourd'hui" data-ta="altNow">
-      <img class="then" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/histoire10.jpg" alt="L'Hôtel Café du Pont de l'Ouysse, chez Maury" data-ta="altThen">
-      <span class="tag l" data-t="tagThen">Chez Maury, hier</span><span class="tag r" data-t="tagNow">La terrasse, aujourd'hui</span>
+      <img src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/terrasse-lepontdelouysse.jpg" alt="La terrasse aujourd’hui" data-ta="altNow">
+      <img class="then" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/histoire10.jpg" alt="L’Hôtel Café du Pont de l’Ouysse, chez Maury" data-ta="altThen">
+      <span class="tag l" data-t="tagThen">Chez Maury, hier</span><span class="tag r" data-t="tagNow">La terrasse, aujourd’hui</span>
       <div class="rail"></div><div class="knob">⇆</div>
-      <input type="range" min="0" max="100" value="50" id="crossRange" aria-label="Comparer hier et aujourd'hui">
+      <input type="range" min="0" max="100" value="50" id="crossRange" aria-label="Comparer hier et aujourd’hui">
     </div>
-    <p class="cross-hint" data-t="crossHint">Faites glisser pour passer d'une époque à l'autre.</p>
+    <p class="cross-hint" data-t="crossHint">Faites glisser pour passer d’une époque à l’autre.</p>
     <ol class="years rise">
       <li><b>1884</b><p data-t="y1">Antoinette et Baptiste Maury nourrissent les ouvriers qui bâtissent le pont.</p></li>
-      <li><b>1905</b><p data-t="y2">L'auberge de Paul et Irma, et ses 4 chambres, figure au Guide Michelin. On vient pour la friture de goujons et l'anguille sauce poulette.</p></li>
+      <li><b>1905</b><p data-t="y2">L’auberge de Paul et Irma, et ses 4 chambres, figure au Guide Michelin. On vient pour la friture de goujons et l’anguille sauce poulette.</p></li>
       <li><b data-t="y3T">Années 60</b><p data-t="y3">Paulette et Louis Goursat en font un hôtel-restaurant. Des familles reviennent chaque été.</p></li>
-      <li><b data-t="y4T">Années 70</b><p data-t="y4">Marinette et Daniel Chambon agrandissent : chambres, cuisine, salles, piscine.</p></li>
+      <li><b data-t="y4T">Années 70</b><p data-t="y4">Marinette et Daniel Chambon agrandissent : chambres, cuisine, salles, piscine.</p></li>
       <li><b>1989</b><p data-t="y5">La maison reçoit une étoile au Guide Michelin.</p></li>
-      <li><b>2007</b><p data-t="y6">Stéphane en cuisine, Mathieu en salle : la cinquième génération prend la barre.</p></li>
+      <li><b>2007</b><p data-t="y6">Stéphane en cuisine, Mathieu en salle : la cinquième génération prend la barre.</p></li>
     </ol>
-    <p style="margin-top:2.5rem"><a class="link" href="https://www.lepontdelouysse.com/notre-histoire/" target="_blank" rel="noopener" data-t="book">Lire toute l'histoire et nos recettes dans le livre de la maison</a></p>
+    <p style="margin-top:2.5rem"><a class="link" href="https://www.lepontdelouysse.com/notre-histoire/" target="_blank" rel="noopener" data-t="book">Lire toute l’histoire et nos recettes dans le livre de la maison</a></p>
   </div>
 </section>
 
 <section id="piscine" style="background:var(--stone)">
   <div class="wrap">
     <div class="rise" style="max-width:760px">
-      <h2 data-t="poolT">L'été au pied du château</h2>
-      <p class="lead" style="margin-top:1rem" data-t="poolP">Suivez la promenade des ruines du vieux pont jusqu'au nouveau, le long des fleurs et du jardin d'aromatiques du chef. Puis la piscine chauffée, le jacuzzi, et un verre en terrasse quand le soleil descend.</p>
+      <h2 data-t="poolT">L’été au pied du château</h2>
+      <p class="lead" style="margin-top:1rem" data-t="poolP">Suivez la promenade des ruines du vieux pont jusqu’au nouveau, le long des fleurs et du jardin d’aromatiques du chef. Puis la piscine chauffée, le jacuzzi, et un verre en terrasse quand le soleil descend.</p>
     </div>
-    <div class="summer rise">
-      <figure class="a"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/piscine-lepontdelouysse.jpg" alt="Piscine extérieure chauffée" data-ta="altPool"><figcaption><b data-t="c1T">Piscine chauffée</b><span data-t="c1">Ouverte d'avril à octobre, avec jacuzzi</span></figcaption></figure>
+    <div class="summer">
+      <figure class="a"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/piscine-lepontdelouysse.jpg" alt="Piscine extérieure chauffée" data-ta="altPool"><figcaption><b data-t="c1T">Piscine chauffée</b><span data-t="c1">Ouverte d’avril à octobre, avec jacuzzi</span></figcaption></figure>
       <figure class="b"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/pontdelouysse-couchesoleil-slide.jpg" alt="Coucher de soleil sur la vallée" data-ta="altSun"><figcaption><b data-t="c2T">Le soir</b><span data-t="c2">Un verre en terrasse, face à la vallée</span></figcaption></figure>
       <figure class="c"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/pontdelouysse-jardins.jpg" alt="Les jardins" data-ta="altGarden"><figcaption><b data-t="c3T">Le jardin</b><span data-t="c3">Les aromatiques de la cuisine</span></figcaption></figure>
-      <figure class="d"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/parc-lepontdelouysse.jpg" alt="Le parc" data-ta="altPark"><figcaption><b data-t="c4T">Le parc</b><span data-t="c4">Au calme, à l'ombre</span></figcaption></figure>
-      <figure class="e"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/pontdelouysse-nuit-slide.jpg" alt="La maison illuminée la nuit" data-ta="altNight"><figcaption><b data-t="c5T">La nuit</b><span data-t="c5">La falaise s'allume</span></figcaption></figure>
+      <figure class="d"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/parc-lepontdelouysse.jpg" alt="Le parc" data-ta="altPark"><figcaption><b data-t="c4T">Le parc</b><span data-t="c4">Au calme, à l’ombre</span></figcaption></figure>
+      <figure class="e"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/pontdelouysse-nuit-slide.jpg" alt="La maison illuminée la nuit" data-ta="altNight"><figcaption><b data-t="c5T">La nuit</b><span data-t="c5">La falaise s’allume</span></figcaption></figure>
     </div>
-    <div class="amen">
-      <span data-t="a1">Wifi offert</span><span data-t="a2">Climatisation</span><span data-t="a3">Piscine &amp; jacuzzi</span><span data-t="a4">Bar-salon ouvert toute la journée</span><span data-t="a5">Parking privé gratuit</span><span data-t="a6">Animaux bienvenus</span>
-    </div>
+    <p class="lead" style="margin-top:2rem;font-size:1rem" data-t="poolMore">Le bar-salon vous accueille à toute heure pour lire, prendre un café ou un rafraîchissement.</p>
   </div>
 </section>
 
@@ -481,14 +475,14 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   <div class="wrap">
     <div class="rise" style="max-width:760px">
       <h2 data-t="seaT">Chaque saison a son Ouysse</h2>
-      <p class="lead" style="margin-top:1rem" data-t="seaP">La maison vit d'avril à début novembre, et chaque moment a ses raisons de venir.</p>
-      <span class="nv" data-t="nvSea">Bloc tenu à jour chaque mois par Complet365 : offres de saison et publications pour remplir les périodes que vous choisissez</span>
+      <p class="lead" style="margin-top:1rem" data-t="seaP">La maison vit d’avril à début novembre, et chaque moment a ses raisons de venir.</p>
+      <span class="nv" data-t="nvSea">Bloc tenu à jour chaque mois par Complet365 : offres de saison et publications pour remplir les périodes que vous choisissez</span>
     </div>
     <div class="season-grid rise">
-      <article class="season"><small data-t="s1s">Avril – juin</small><h3 data-t="s1T">Le printemps</h3><p data-t="s1P">La maison rouvre en avril, la piscine chauffée aussi. Les premières tables en terrasse, sous les arbres centenaires.</p><a class="link" href="#reserver" data-t="s1L">Réserver le printemps</a></article>
-      <article class="season"><small data-t="s2s">Juillet – août</small><h3 data-t="s2T">L'été</h3><p data-t="s2P">Baignade, dîner en terrasse, canoë sur la Dordogne et grottes de Lacave à 8 minutes à pied.</p><a class="link" href="#reserver" data-t="s2L">Voir les chambres libres</a></article>
-      <article class="season"><small data-t="s3s">Septembre – début novembre</small><h3 data-t="s3T">L'automne</h3><p data-t="s3P">La carte d'automne : terrine de cèpes, col-vert en salmis, figues rôties au Sweet Malbec. Piscine jusqu'en octobre.</p><a class="link" href="#reserver" data-t="s3L">Réserver l'automne</a></article>
-      <article class="season"><small data-t="s4s">Novembre – mars</small><h3 data-t="s4T">L'hiver</h3><p data-t="s4P">La maison se repose. C'est le moment d'offrir un coffret cadeau pour la saison prochaine.</p><a class="link" href="https://lepontdelouysse.secretbox.fr/" target="_blank" rel="noopener" data-t="s4L">Offrir un coffret</a></article>
+      <article class="season"><h3 data-t="s1T">Le printemps</h3><p class="when" data-t="s1s">Avril – juin</p><p data-t="s1P">La maison rouvre en avril, la piscine chauffée aussi. Les premières tables en terrasse, sous les arbres centenaires.</p><a class="link" href="#reserver" data-t="s1L">Réserver le printemps</a></article>
+      <article class="season"><h3 data-t="s2T">L’été</h3><p class="when" data-t="s2s">Juillet – août</p><p data-t="s2P">Baignade, dîner en terrasse, canoë sur la Dordogne et grottes de Lacave à 8 minutes à pied.</p><a class="link" href="#reserver" data-t="s2L">Voir les chambres libres</a></article>
+      <article class="season"><h3 data-t="s3T">L’automne</h3><p class="when" data-t="s3s">Septembre – début novembre</p><p data-t="s3P">La carte d’automne : terrine de cèpes, col-vert en salmis, figues rôties au Sweet Malbec. Piscine jusqu’en octobre.</p><a class="link" href="#reserver" data-t="s3L">Réserver l’automne</a></article>
+      <article class="season"><h3 data-t="s4T">L’hiver</h3><p class="when" data-t="s4s">Novembre – mars</p><p data-t="s4P">La maison se repose. C’est le moment d’offrir un coffret cadeau pour la saison prochaine.</p><a class="link" href="https://lepontdelouysse.secretbox.fr/" target="_blank" rel="noopener" data-t="s4L">Offrir un coffret</a></article>
     </div>
   </div>
 </section>
@@ -499,7 +493,7 @@ body.show-nv .nv::before{content:"+";font-weight:800}
       <h2 data-t="arT">Notre carnet de voyage</h2>
       <p class="lead" style="margin-top:1rem" data-t="arP">Entre Lot et Dordogne, les plus beaux sites sont à deux pas. Voici ceux que nous conseillons à nos hôtes.</p>
     </div>
-    <div class="trip rise">
+    <div class="trip">
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/grottes-lacave.jpg" alt="Grottes de Lacave"><h3>Grottes de Lacave</h3><span data-t="t1">8 min à pied</span></article>
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/moulin-cougnaguet.jpg" alt="Moulin de Cougnaguet"><h3>Moulin de Cougnaguet</h3><span data-t="t2">XIIIe siècle, tout près</span></article>
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/region-rocamadour.jpg" alt="Rocamadour"><h3>Rocamadour</h3><span data-t="t3">15 min en voiture</span></article>
@@ -507,11 +501,11 @@ body.show-nv .nv::before{content:"+";font-weight:800}
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/gouffre-padirac.jpg" alt="Gouffre de Padirac"><h3>Gouffre de Padirac</h3><span data-t="t5">Moins de 30 min</span></article>
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/loubressac.jpg" alt="Loubressac"><h3>Loubressac</h3><span data-t="t6">35 min, vue sur trois vallées</span></article>
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/saint-cere.jpg" alt="Saint-Céré"><h3>Saint-Céré</h3><span data-t="t7">45 min, et le château de Montal</span></article>
-      <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/region-lascaux.jpg" alt="Lascaux IV"><h3>Lascaux IV</h3><span data-t="t8">1 h, à réserver à l'avance</span></article>
+      <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/region-lascaux.jpg" alt="Lascaux IV"><h3>Lascaux IV</h3><span data-t="t8">1 h, à réserver à l’avance</span></article>
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/02/saint-cirq-lapopie.jpg" alt="Saint-Cirq-Lapopie"><h3>Saint-Cirq-Lapopie</h3><span data-t="t9">1 h 10, entre rivière et falaise</span></article>
       <article><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2020/04/canoe.jpg" alt="Canoë sur la Dordogne"><h3 data-t="t10T">Canoë</h3><span data-t="t10">Sur la Dordogne</span></article>
     </div>
-    <p style="margin-top:2rem"><a class="link" href="https://www.lepontdelouysse.com/environnement-region/" target="_blank" rel="noopener" data-t="arL">Tout le carnet : Sarlat, Eyrignac, Préhistodino Parc…</a></p>
+    <p style="margin-top:2rem"><a class="link" href="https://www.lepontdelouysse.com/environnement-region/" target="_blank" rel="noopener" data-t="arL">Tout le carnet : Sarlat, Eyrignac, Préhistodino Parc…</a></p>
   </div>
 </section>
 
@@ -519,7 +513,7 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   <div class="wrap">
     <h2 class="rise" data-t="plT">Nos autres lieux</h2>
     <div class="places rise">
-      <article class="place"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/piscine-hauts.jpg" alt="Piscine des Hauts de l'Ouysse" data-ta="altHauts"><h3>Les Hauts de l'Ouysse</h3><p data-t="plH">À une centaine de mètres de l'hôtel, une maison de charme entièrement rénovée, avec piscine, jardin et vue sur Belcastel. À la semaine de juin à septembre, le week-end le reste de l'année. Les plats du restaurant peuvent vous y être livrés.</p><p style="margin-top:1rem"><a class="link" href="https://www.lepontdelouysse.com/gite-les-hauts-de-louysse/" target="_blank" rel="noopener" data-t="plHL">Découvrir la maison</a></p></article>
+      <article class="place"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/2021/08/piscine-hauts.jpg" alt="Piscine des Hauts de l’Ouysse" data-ta="altHauts"><h3>Les Hauts de l’Ouysse</h3><p data-t="plH">À une centaine de mètres de l’hôtel, une maison de charme entièrement rénovée, avec piscine, jardin et vue sur Belcastel. À la semaine de juin à septembre, le week-end le reste de l’année. Les plats du restaurant peuvent vous y être livrés.</p><p style="margin-top:1rem"><a class="link" href="https://www.lepontdelouysse.com/gite-les-hauts-de-louysse/" target="_blank" rel="noopener" data-t="plHL">Découvrir la maison</a></p></article>
       <article class="place"><img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderbistrot/bistrot01.jpg" alt="Le Bistrot Chambon" data-ta="altBistrot"><h3>Le Bistrot Chambon</h3><p data-t="plB">Le second restaurant de la famille, à Brive, en Corrèze.</p><p style="margin-top:1rem"><a class="link" href="https://www.lepontdelouysse.com/le-bistrot-chambon/" target="_blank" rel="noopener" data-t="plBL">Découvrir le bistrot</a></p></article>
     </div>
   </div>
@@ -529,7 +523,7 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   <img loading="lazy" src="https://www.lepontdelouysse.com/pontdelouysse2020/wp-content/uploads/revslider/sliderhome/pontdelouysse-nuit-slide.jpg" alt="">
   <div class="wrap">
     <div>
-      <h2 data-t="coT">Venir au Pont de l'Ouysse</h2>
+      <h2 data-t="coT">Venir au Pont de l’Ouysse</h2>
       <dl>
         <dt data-t="dAddr">Adresse</dt><dd>560 route du Vieux Pont, Belcastel<br>46200 Lacave, France</dd>
         <dt data-t="dTel">Téléphone</dt><dd><a href="tel:+33565378704">+33 (0)5 65 37 87 04</a></dd>
@@ -538,7 +532,7 @@ body.show-nv .nv::before{content:"+";font-weight:800}
       </dl>
     </div>
     <form class="ask" id="ask">
-      <h3 data-t="fT">Une table, une question ?</h3>
+      <h3 data-t="fT">Une table, une question ?</h3>
       <label><span data-t="fName">Votre nom</span><input required name="n"></label>
       <label><span data-t="fMail">Votre e-mail</span><input required type="email" name="e"></label>
       <label><span data-t="fMsg">Votre message</span><textarea rows="4" name="m"></textarea></label>
@@ -546,19 +540,23 @@ body.show-nv .nv::before{content:"+";font-weight:800}
       <small data-t="fRgpd">Vos informations servent uniquement à répondre à votre demande.</small>
     </form>
     <div class="how">
-      <div><h3 data-t="hCar">En voiture</h3><p data-t="hCarP">A20 sortie 55 (Souillac), puis D15 et D23 sur 17 km. Parking privé gratuit au bout de l'impasse.</p></div>
+      <div><h3 data-t="hCar">En voiture</h3><p data-t="hCarP">A20 sortie 55 (Souillac), puis D15 et D23 sur 17 km. Parking privé gratuit au bout de l’impasse.</p></div>
       <div><h3 data-t="hTrain">En train</h3><p data-t="hTrainP">Gares de Souillac (15 min) et de Rocamadour (19 min). Brive, avec location de voitures, à 50 min.</p></div>
       <div><h3 data-t="hPlane">En avion</h3><p data-t="hPlaneP">Brive Vallée de la Dordogne à 35 min. Bergerac et Toulouse-Blagnac à 2 h.</p></div>
     </div>
-    <iframe class="map" loading="lazy" title="Plan d'accès" src="https://www.google.com/maps?q=Le+Pont+de+l%27Ouysse,+560+route+du+Vieux+Pont,+46200+Lacave&output=embed"></iframe>
+    <iframe class="map" loading="lazy" title="Plan d’accès" src="https://www.google.com/maps?q=Le+Pont+de+l%27Ouysse,+560+route+du+Vieux+Pont,+46200+Lacave&output=embed"></iframe>
   </div>
 </section>
 </main>
+<nav class="dock" aria-label="Réserver"><a href="#reserver" data-t="dockRoom">Réserver une chambre</a><a href="tel:+33565378704" data-t="dockTable">Table : 05 65 37 87 04</a></nav>
 
 <footer>
   <div class="wrap">
-    <div><b style="font:500 1.25rem var(--serif);color:#fff">Le Pont de l'Ouysse</b><br><span data-t="ftSub">Hôtel ★★★★ et restaurant · Lacave, Lot</span></div>
+    <div><b style="font:500 1.25rem var(--serif);color:#fff">Le Pont de l’Ouysse</b><br><span data-t="ftSub">Hôtel ★★★★ et restaurant · Lacave, Lot</span></div>
     <nav>
+      <a href="#saisons" data-t="mSeasons">Saisons</a>
+      <a href="#alentours" data-t="mAround">Alentours</a>
+      <a href="#lieux" data-t="mPlaces">Nos autres lieux</a>
       <a href="https://www.lepontdelouysse.com/mentions-legales/" target="_blank" rel="noopener" data-t="ftLegal">Mentions légales</a>
       <a href="https://www.lepontdelouysse.com/politique-de-confidentialite-2/" target="_blank" rel="noopener" data-t="ftPriv">Confidentialité</a>
       <a href="https://lepontdelouysse.secretbox.fr/" target="_blank" rel="noopener" data-t="ftGift">Coffrets cadeaux</a>
@@ -574,25 +572,25 @@ body.show-nv .nv::before{content:"+";font-weight:800}
   <div class="carte-in">
     <button class="x" type="button" id="closeCarte" aria-label="Fermer">×</button>
     <h2 data-t="cT">La carte</h2>
-    <p class="note" data-t="cNote">Les menus changent avec les saisons et le marché : les plats ci-dessous sont donnés à titre indicatif. Toutes nos viandes sont d'origine française.</p>
+    <p class="note" data-t="cNote">Les menus changent avec les saisons et le marché : les plats ci-dessous sont donnés à titre indicatif. Toutes nos viandes sont d’origine française.</p>
     <h3 data-t="cE">Les entrées</h3>
     <ul>
-      <li><span>Grand carpaccio de canard<i>Vinaigrette à l'huile de noix, sauce du grand-père Maury</i></span><b>28&nbsp;€</b></li>
-      <li><span>Terrine de cèpes à l'ail et au persil plat<i>Velouté de champignons</i></span><b>28&nbsp;€</b></li>
+      <li><span>Grand carpaccio de canard<i>Vinaigrette à l’huile de noix, sauce du grand-père Maury</i></span><b>28&nbsp;€</b></li>
+      <li><span>Terrine de cèpes à l’ail et au persil plat<i>Velouté de champignons</i></span><b>28&nbsp;€</b></li>
       <li><span>Coquilles Saint-Jacques poêlées<i>Mousseline de céleri au miso, pomme Granny Smith, jus mousseux de barbes, pickles de légumes</i></span><b>28&nbsp;€</b></li>
     </ul>
     <h3 data-t="cP">Les plats</h3>
     <ul>
       <li><span>Goujonnette de sandre de la Dordogne<i>Feuille de chou tatsoi, marmelade de champignons aux noisettes du pays, sauce au verjus</i></span><b>35&nbsp;€</b></li>
-      <li><span>Col-vert : filet rôti, cuisse et aileron en salmis<i>Purée de panais, légumes racines, coings et pommes confites</i></span><b>35&nbsp;€</b></li>
+      <li><span>Col-vert : filet rôti, cuisse et aileron en salmis<i>Purée de panais, légumes racines, coings et pommes confites</i></span><b>35&nbsp;€</b></li>
       <li><span>Quasi de veau de la Corrèze doré au beurre mousseux<i>Carottes fanes glacées, mousseline de carottes des sables, jus de veau corsé, pomme dauphine</i></span><b>35&nbsp;€</b></li>
     </ul>
     <h3 data-t="cD">Les desserts</h3>
     <ul>
       <li><span>Sphère chocolat, crémeux caramel<i>Biscuit streusel, pommes flambées au calvados, coing confit, glace pop-corn, sauce chocolat Caraïbe</i></span><b>22&nbsp;€</b></li>
-      <li><span>Figues rôties au « Sweet Malbec »<i>Sur leur carpaccio, crémeux sarrasin, glace feuille de figuier</i></span><b>22&nbsp;€</b></li>
-      <li><span>Feuille à feuille d'automne<i>Crème de marron, sorbet orange sanguine</i></span><b>22&nbsp;€</b></li>
-      <li><span>Crêpe soufflée à la poire et à l'orange<i>Beurre façon Suzette</i></span><b>22&nbsp;€</b></li>
+      <li><span>Figues rôties au « Sweet Malbec »<i>Sur leur carpaccio, crémeux sarrasin, glace feuille de figuier</i></span><b>22&nbsp;€</b></li>
+      <li><span>Feuille à feuille d’automne<i>Crème de marron, sorbet orange sanguine</i></span><b>22&nbsp;€</b></li>
+      <li><span>Crêpe soufflée à la poire et à l’orange<i>Beurre façon Suzette</i></span><b>22&nbsp;€</b></li>
     </ul>
     <h3 data-t="cS">Les spécialités de Stéphane Chambon</h3>
     <ul>
@@ -610,22 +608,22 @@ body.show-nv .nv::before{content:"+";font-weight:800}
     </ul>
     <h3 data-t="cM">Les menus</h3>
     <ul>
-      <li><span>Menu Belcastel<i>Carpaccio de canard · Escalope de foie gras poêlée, variation autour du melon · Rouget rôti à l'oignon, haricots de Paimpol · Dos de cerf rôti, sauce grand veneur · Cocotte de Rocamadour à la truffe · Dessert au choix. Pour toute la table.</i></span><b>120&nbsp;€</b></li>
-      <li><span>Menu du Vieux Pont<i>Foie gras de canard au naturel, chutney de pomme · Filet de canette aux épices, étuvée de légumes d'été · Dessert au choix. Le midi, sauf dimanche et jours fériés.</i></span><b>58&nbsp;€</b></li>
-      <li><span>Carte des Sources de l'Ouysse<i>Entrée, plat et dessert au choix dans la carte</i></span><b>85&nbsp;€</b></li>
-      <li><span>Menu enfant<i>Un plat, un dessert, jusqu'à 10 ans</i></span><b>18&nbsp;€</b></li>
+      <li><span>Menu Belcastel<i>Carpaccio de canard · Escalope de foie gras poêlée, variation autour du melon · Rouget rôti à l’oignon, haricots de Paimpol · Dos de cerf rôti, sauce grand veneur · Cocotte de Rocamadour à la truffe · Dessert au choix. Pour toute la table.</i></span><b>120&nbsp;€</b></li>
+      <li><span>Menu du Vieux Pont<i>Foie gras de canard au naturel, chutney de pomme · Filet de canette aux épices, étuvée de légumes d’été · Dessert au choix. Le midi, sauf dimanche et jours fériés.</i></span><b>58&nbsp;€</b></li>
+      <li><span>Carte des Sources de l’Ouysse<i>Entrée, plat et dessert au choix dans la carte</i></span><b>85&nbsp;€</b></li>
+      <li><span>Menu enfant<i>Un plat, un dessert, jusqu’à 10 ans</i></span><b>18&nbsp;€</b></li>
     </ul>
     <p style="margin-top:1.8rem"><a class="btn btn-lamp" href="tel:+33565378704" data-t="callTable2">Réserver une table · 05 65 37 87 04</a></p>
   </div>
 </dialog>
 
 <div class="helper">
-  <div class="invite" id="invite"><button type="button" id="inviteX" aria-label="Fermer">×</button><span data-t="invite">Bonjour ! Une chambre, une table, une question sur la région ? Je peux vous aider.</span></div>
+  <div class="invite" id="invite"><button type="button" id="inviteX" aria-label="Fermer">×</button><span data-t="invite">Bonjour ! Une chambre, une table, une question sur la région ? Je peux vous aider.</span></div>
   <span class="nv" data-t="nvHelp">Conseiller disponible jour et nuit, en 4 langues</span>
   <button class="helper-btn openHelper" type="button"><i>O</i><span><b>Ouysse Conseil</b><small data-t="helpSub">Je vous aide à choisir</small></span></button>
 </div>
 <div class="chat" id="chat" role="dialog" aria-label="Ouysse Conseil">
-  <div class="chat-h"><div><b>Ouysse Conseil</b><small data-t="chatSub">Assistant virtuel du Pont de l'Ouysse</small></div><button type="button" id="chatX" aria-label="Fermer">×</button></div>
+  <div class="chat-h"><div><b>Ouysse Conseil</b><small data-t="chatSub">Assistant virtuel du Pont de l’Ouysse</small></div><button type="button" id="chatX" aria-label="Fermer">×</button></div>
   <div class="chat-log" id="log"></div>
   <div class="chips" id="chips"></div>
   <form id="chatForm"><input id="chatIn" autocomplete="off" data-tp="chatPh" placeholder="Posez votre question…"><button type="submit" data-t="chatSend">Envoyer</button></form>
@@ -633,57 +631,57 @@ body.show-nv .nv::before{content:"+";font-weight:800}
 
 <script>
 const I18N={
-en:{brandSub:"4★ hotel · Michelin-starred restaurant · Lacave",mRooms:"Rooms",mTable:"Restaurant",mStory:"Our story",mPool:"Pool &amp; garden",mSeasons:"Seasons",mAround:"Around us",mPlaces:"Our other places",mContact:"Getting here",mHelper:"Ouysse Conseil",hdrBook:"Book",
-h1:"On the banks of the <em>emerald</em> river, since 1884.",heroP:"A 4-star hotel and a Michelin-starred restaurant below Belcastel castle, in the Dordogne valley. Five generations of the same family look forward to welcoming you.",bookT:"Your stay",fIn:"Arrival",fOut:"Departure",fAd:"Adults",bookBtn:"See available rooms",nvBook:"",bookOpen:"Open from April to early November",bookTable:"A table?",
+en:{h1:"On the banks of the emerald river, since 1884.",rvT:"What our guests say",poolMore:"The bar-lounge welcomes you at any time to read, have a coffee or a cool drink.",heroTable:"Book a table: +33 5 65 37 87 04",hdrTel:"Table: +33 5 65 37 87 04",dockTable:"Table: +33 5 65 37 87 04",dockRoom:"Book a room",e0:"<b>12 double rooms and 2 family suites</b>",brandSub:"4-star hotel · Michelin-starred restaurant · Lacave",mRooms:"Rooms",mTable:"Restaurant",mStory:"Our story",mPool:"Pool &amp; garden",mSeasons:"Seasons",mAround:"Around us",mPlaces:"Our other places",mContact:"Getting here",mHelper:"Ouysse Conseil",hdrBook:"Book",
+h1:"On the banks of the <em>emerald</em> river, since 1884.",heroP:"A 4-star hotel and a Michelin-starred restaurant below Belcastel castle, in the Dordogne valley. Five generations of the same family look forward to welcoming you.",bookT:"Your stay",fIn:"Arrival",fOut:"Departure",fAd:"Adults",bookBtn:"Check availability",nvBook:"",bookOpen:"Open from April to early November",bookTable:"A table?",
 p1:"founded by the Maury family",p2:"already in the Michelin Guide",p3:"first Michelin star",p4:"rooms and family suites",
-roomsT:"Sleep in the ferryman's house",roomsP:"The old house of the river ferryman has become a charming hotel. Waxed floorboards, soft light, the coolness of the hundred-year-old trees on the terrace. Each room is named after a hamlet of the village or a mill on the Ouysse.",roomsBtn:"Choose my dates",e1:"Queen-size bed or two single beds",e2:"Bath or shower, separate toilet",e3:"Individual air conditioning",e4:"Free wifi, satellite TV",e5:"Minibar, safe, hairdryer",e6:"Bathrobes, slippers, toiletries",roomsFacts:"Continental breakfast in your room or at the bar, €17 per person when not included in the rate · Tourist tax €1.73 per person per night · Free private parking · Pets welcome · Rooms not accessible to guests with reduced mobility.",
+roomsT:"Sleep in the ferryman’s house",roomsP:"The old house of the river ferryman has become a charming hotel. Waxed floorboards, soft light, the coolness of the hundred-year-old trees on the terrace. Each room is named after a hamlet of the village or a mill on the Ouysse.",roomsBtn:"Choose my dates",e1:"Queen-size bed or two single beds",e2:"Bath or shower, separate toilet",e3:"Individual air conditioning",e4:"Free wifi, satellite TV",e5:"Minibar, safe, hairdryer",e6:"Bathrobes, slippers, toiletries",roomsFacts:"Continental breakfast in your room or at the bar, €17 per person when not included in the rate · Tourist tax €1.73 per person per night · Free private parking · Pets welcome · Rooms not accessible to guests with reduced mobility.",
 tableT:"At the table, between limestone and river",tableP:"In the kitchen, Stéphane Chambon pairs local Quercy produce with what he learned in London, Manila, Bangkok, Amman and Dubai. In the dining room, his brother Mathieu, trained at the Raffles in Singapore, welcomes you and suggests the wine.",lunch:"Lunch",lunchH:"Thursday to Sunday, 12:30 – 1:30 pm",dinner:"Dinner",dinnerH:"Tuesday to Sunday, 7:30 – 8:30 pm",tablePlace:"In the panoramic dining room open to nature, or on the large terrace in the shade of century-old trees. Step-free access for guests with reduced mobility.",
-m1T:"Menu du Vieux Pont",m1P:"Starter, main, dessert. Lunch only, except Sundays and public holidays.",m2T:"Carte des Sources de l'Ouysse",m2P:"Starter, main and dessert of your choice from the à la carte menu.",m3T:"Menu Belcastel",m3P:"The tasting menu, for the whole table.",m4T:"Children's menu",m4P:"A main and a dessert, up to 10 years old.",callTable:"Book a table · +33 5 65 37 87 04",callTable2:"Book a table · +33 5 65 37 87 04",readCarte:"Read the full menu",
-evT:"Weddings and family meals",evP:"Birthdays, christenings, communions, business meetings: we will host you. For a wedding, the hotel and restaurant can be booked exclusively.",evL:"Ask for a quote",giftT:"Give the Pont de l'Ouysse",giftP:"A dinner, a night, a stay: our gift boxes can be offered all year round, even while we are closed.",giftL:"See the gift boxes",film:"The Pont de l'Ouysse on film",
-rvT:"Our guests say it best",nvRv:"",stT:"Cross 140 years in one gesture",stP:"It all starts with a bridge. In 1884, Baptiste Maury, the ferryman, is about to lose his job: a stone bridge is being built over the Ouysse. With Antoinette, he starts cooking for the builders. The inn was born.",tagThen:"Chez Maury, then",tagNow:"The terrace, today",crossHint:"Slide to move from one era to the other.",
-y1:"Antoinette and Baptiste Maury feed the workers building the bridge.",y2:"Paul and Irma's inn, with its 4 rooms, appears in the Michelin Guide. People come for fried gudgeon and eel in poulette sauce.",y3T:"1960s",y3:"Paulette and Louis Goursat turn it into a hotel-restaurant. Families come back every summer.",y4T:"1970s",y4:"Marinette and Daniel Chambon expand: rooms, kitchen, dining rooms, pool.",y5:"The house earns a Michelin star.",y6:"Stéphane in the kitchen, Mathieu in the dining room: the fifth generation takes the helm.",book:"Read the full story and our recipes in the house book",
-poolT:"Summer below the castle",poolP:"Follow the path from the ruins of the old bridge to the new one, past the flowers and the chef's herb garden. Then the heated pool, the jacuzzi, and a drink on the terrace as the sun goes down.",c1T:"Heated pool",c1:"Open April to October, with jacuzzi",c2T:"Evenings",c2:"A drink on the terrace, facing the valley",c3T:"The garden",c3:"The kitchen's herbs",c4T:"The park",c4:"Quiet and shady",c5T:"Night",c5:"The cliff lights up",a1:"Free wifi",a2:"Air conditioning",a3:"Pool &amp; jacuzzi",a4:"Bar-lounge open all day",a5:"Free private parking",a6:"Pets welcome",
+m1T:"Menu du Vieux Pont",m1P:"Starter, main, dessert. Lunch only, except Sundays and public holidays.",m2T:"Carte des Sources de l’Ouysse",m2P:"Starter, main and dessert of your choice from the à la carte menu.",m3T:"Menu Belcastel",m3P:"The tasting menu, for the whole table.",m4T:"Children’s menu",m4P:"A main and a dessert, up to 10 years old.",callTable:"Book a table · +33 5 65 37 87 04",callTable2:"Book a table · +33 5 65 37 87 04",readCarte:"Read the full menu",
+evT:"Weddings and family meals",evP:"Birthdays, christenings, communions, business meetings: we will host you. For a wedding, the hotel and restaurant can be booked exclusively.",evL:"Ask for a quote",giftT:"Give the Pont de l’Ouysse",giftP:"A dinner, a night, a stay: our gift boxes can be offered all year round, even while we are closed.",giftL:"See the gift boxes",film:"The Pont de l’Ouysse on film",
+rvT:"Our guests say it best",nvRv:"",stT:"Chez Maury, then and now",stP:"It all starts with a bridge. In 1884, Baptiste Maury, the ferryman, is about to lose his job: a stone bridge is being built over the Ouysse. With Antoinette, he starts cooking for the builders. The inn was born.",tagThen:"Chez Maury, then",tagNow:"The terrace, today",crossHint:"Slide to move from one era to the other.",
+y1:"Antoinette and Baptiste Maury feed the workers building the bridge.",y2:"Paul and Irma’s inn, with its 4 rooms, appears in the Michelin Guide. People come for fried gudgeon and eel in poulette sauce.",y3T:"1960s",y3:"Paulette and Louis Goursat turn it into a hotel-restaurant. Families come back every summer.",y4T:"1970s",y4:"Marinette and Daniel Chambon expand: rooms, kitchen, dining rooms, pool.",y5:"The house earns a Michelin star.",y6:"Stéphane in the kitchen, Mathieu in the dining room: the fifth generation takes the helm.",book:"Read the full story and our recipes in the house book",
+poolT:"Summer below the castle",poolP:"Follow the path from the ruins of the old bridge to the new one, past the flowers and the chef’s herb garden. Then the heated pool, the jacuzzi, and a drink on the terrace as the sun goes down.",c1T:"Heated pool",c1:"Open April to October, with jacuzzi",c2T:"Evenings",c2:"A drink on the terrace, facing the valley",c3T:"The garden",c3:"The kitchen’s herbs",c4T:"The park",c4:"Quiet and shady",c5T:"Night",c5:"The cliff lights up",a1:"Free wifi",a2:"Air conditioning",a3:"Pool &amp; jacuzzi",a4:"Bar-lounge open all day",a5:"Free private parking",a6:"Pets welcome",
 seaT:"Every season has its Ouysse",seaP:"The house is open from April to early November, and every moment has its reasons to come.",nvSea:"",s1s:"April – June",s1T:"Spring",s1P:"The house reopens in April, and so does the heated pool. The first tables on the terrace, under the century-old trees.",s1L:"Book spring",s2s:"July – August",s2T:"Summer",s2P:"Swimming, dinner on the terrace, canoeing on the Dordogne and the Lacave caves an 8-minute walk away.",s2L:"See available rooms",s3s:"September – early November",s3T:"Autumn",s3P:"The autumn menu: cep terrine, mallard salmis, figs roasted in Sweet Malbec. Pool open until October.",s3L:"Book autumn",s4s:"November – March",s4T:"Winter",s4P:"The house rests. The perfect time to give a gift box for next season.",s4L:"Give a gift box",
 arT:"Our travel notebook",arP:"Between the Lot and the Dordogne, the finest sites are close by. These are the ones we recommend to our guests.",t1:"8 min on foot",t2:"13th century, very close",t3:"15 min by car",t4:"25 min, the town of seven towers",t5:"Under 30 min",t6:"35 min, view over three valleys",t7:"45 min, and Montal castle",t8:"1 hr, book ahead",t9:"1 hr 10, between river and cliff",t10T:"Canoeing",t10:"On the Dordogne",arL:"The whole notebook: Sarlat, Eyrignac, Préhistodino Parc…",
-plT:"Our other places",plH:"About a hundred metres from the hotel, a fully renovated charming house with pool, garden and a view of Belcastel. Weekly from June to September, weekends the rest of the year. Dishes from the restaurant can be delivered to you.",plHL:"Discover the house",plB:"The family's second restaurant, in Brive, Corrèze.",plBL:"Discover the bistro",
-coT:"Getting to the Pont de l'Ouysse",dAddr:"Address",dTel:"Phone",dMail:"Email",dOpen:"Open",dOpenV:"Early April to early November, Tuesday evening to Sunday evening.",fT:"A table, a question?",fName:"Your name",fMail:"Your email",fMsg:"Your message",fSend:"Send",fRgpd:"Your details are only used to answer your request.",hCar:"By car",hCarP:"A20 exit 55 (Souillac), then D15 and D23 for 17 km. Free private parking at the end of the lane.",hTrain:"By train",hTrainP:"Souillac (15 min) and Rocamadour (19 min) stations. Brive, with car hire, 50 min away.",hPlane:"By plane",hPlaneP:"Brive Vallée de la Dordogne 35 min away. Bergerac and Toulouse-Blagnac 2 hrs.",
-ftSub:"4★ hotel and restaurant · Lacave, Lot",ftLegal:"Legal notice",ftPriv:"Privacy",ftGift:"Gift boxes",cT:"The menu",cNote:"Menus change with the seasons and the market: dishes below are for guidance. All our meat is from France. Dish names are kept in French.",cE:"Starters",cP:"Mains",cD:"Desserts",cS:"Stéphane Chambon's specialities",cF:"Cheese",cM:"Set menus",
-invite:"Hello! A room, a table, a question about the area? I can help.",nvHelp:"",helpSub:"I'll help you choose",chatSub:"Virtual assistant of the Pont de l'Ouysse",chatPh:"Ask your question…",chatSend:"Send",
-altHero:"The Ouysse river below Belcastel castle",altR1:"Room with waxed floorboards",altR2:"Bright room",altR3:"Breakfast",altR4:"Room",altR5:"Bathroom",altPlate:"A dish from the restaurant",altNow:"The terrace today",altThen:"The Hôtel Café du Pont de l'Ouysse, chez Maury",altPool:"Heated outdoor pool",altSun:"Sunset over the valley",altGarden:"The gardens",altPark:"The park",altNight:"The house lit up at night",altHauts:"Pool at Les Hauts de l'Ouysse",altBistrot:"Le Bistrot Chambon"},
-de:{brandSub:"4★ Hotel · Sternerestaurant · Lacave",mRooms:"Zimmer",mTable:"Restaurant",mStory:"Geschichte",mPool:"Pool &amp; Garten",mSeasons:"Jahreszeiten",mAround:"Umgebung",mPlaces:"Unsere anderen Orte",mContact:"Anreise &amp; Kontakt",mHelper:"Ouysse Conseil",hdrBook:"Buchen",
-h1:"Am Ufer des <em>smaragdgrünen</em> Flusses, seit 1884.",heroP:"Ein 4-Sterne-Hotel und ein Sternerestaurant unterhalb der Burg Belcastel, im Tal der Dordogne. Fünf Generationen derselben Familie freuen sich auf Sie.",bookT:"Ihr Aufenthalt",fIn:"Anreise",fOut:"Abreise",fAd:"Erwachsene",bookBtn:"Freie Zimmer ansehen",nvBook:"",bookOpen:"Geöffnet von April bis Anfang November",bookTable:"Ein Tisch?",
+plT:"Our other places",plH:"About a hundred metres from the hotel, a fully renovated charming house with pool, garden and a view of Belcastel. Weekly from June to September, weekends the rest of the year. Dishes from the restaurant can be delivered to you.",plHL:"Discover the house",plB:"The family’s second restaurant, in Brive, Corrèze.",plBL:"Discover the bistro",
+coT:"Getting to the Pont de l’Ouysse",dAddr:"Address",dTel:"Phone",dMail:"Email",dOpen:"Open",dOpenV:"Early April to early November, Tuesday evening to Sunday evening.",fT:"A table, a question?",fName:"Your name",fMail:"Your email",fMsg:"Your message",fSend:"Send",fRgpd:"Your details are only used to answer your request.",hCar:"By car",hCarP:"A20 exit 55 (Souillac), then D15 and D23 for 17 km. Free private parking at the end of the lane.",hTrain:"By train",hTrainP:"Souillac (15 min) and Rocamadour (19 min) stations. Brive, with car hire, 50 min away.",hPlane:"By plane",hPlaneP:"Brive Vallée de la Dordogne 35 min away. Bergerac and Toulouse-Blagnac 2 hrs.",
+ftSub:"4★ hotel and restaurant · Lacave, Lot",ftLegal:"Legal notice",ftPriv:"Privacy",ftGift:"Gift boxes",cT:"The menu",cNote:"Menus change with the seasons and the market: dishes below are for guidance. All our meat is from France. Dish names are kept in French.",cE:"Starters",cP:"Mains",cD:"Desserts",cS:"Stéphane Chambon’s specialities",cF:"Cheese",cM:"Set menus",
+invite:"Hello! A room, a table, a question about the area? I can help.",nvHelp:"",helpSub:"I’ll help you choose",chatSub:"Virtual assistant of the Pont de l’Ouysse",chatPh:"Ask your question…",chatSend:"Send",
+altHero:"The Ouysse river below Belcastel castle",altR1:"Room with waxed floorboards",altR2:"Bright room",altR3:"Breakfast",altR4:"Room",altR5:"Bathroom",altPlate:"A dish from the restaurant",altNow:"The terrace today",altThen:"The Hôtel Café du Pont de l’Ouysse, chez Maury",altPool:"Heated outdoor pool",altSun:"Sunset over the valley",altGarden:"The gardens",altPark:"The park",altNight:"The house lit up at night",altHauts:"Pool at Les Hauts de l’Ouysse",altBistrot:"Le Bistrot Chambon"},
+de:{h1:"Am Ufer des smaragdgrünen Flusses, seit 1884.",rvT:"Was unsere Gäste sagen",poolMore:"Der Bar-Salon empfängt Sie jederzeit zum Lesen, auf einen Kaffee oder eine Erfrischung.",heroTable:"Tisch reservieren: +33 5 65 37 87 04",hdrTel:"Tisch: +33 5 65 37 87 04",dockTable:"Tisch: +33 5 65 37 87 04",dockRoom:"Zimmer buchen",e0:"<b>12 Doppelzimmer und 2 Familiensuiten</b>",brandSub:"4-Sterne-Hotel · Sternerestaurant · Lacave",mRooms:"Zimmer",mTable:"Restaurant",mStory:"Geschichte",mPool:"Pool &amp; Garten",mSeasons:"Jahreszeiten",mAround:"Umgebung",mPlaces:"Unsere anderen Orte",mContact:"Anreise &amp; Kontakt",mHelper:"Ouysse Conseil",hdrBook:"Buchen",
+h1:"Am Ufer des <em>smaragdgrünen</em> Flusses, seit 1884.",heroP:"Ein 4-Sterne-Hotel und ein Sternerestaurant unterhalb der Burg Belcastel, im Tal der Dordogne. Fünf Generationen derselben Familie freuen sich auf Sie.",bookT:"Ihr Aufenthalt",fIn:"Anreise",fOut:"Abreise",fAd:"Erwachsene",bookBtn:"Verfügbarkeit prüfen",nvBook:"",bookOpen:"Geöffnet von April bis Anfang November",bookTable:"Ein Tisch?",
 p1:"gegründet von der Familie Maury",p2:"schon im Guide Michelin",p3:"erster Michelin-Stern",p4:"Zimmer und Familiensuiten",
 roomsT:"Wohnen im Haus des Fährmanns",roomsP:"Das alte Haus des Fährmanns ist heute ein charmantes Hotel. Gewachste Dielen, sanftes Licht, die Kühle der hundertjährigen Bäume auf der Terrasse. Jedes Zimmer trägt den Namen eines Weilers oder einer Mühle an der Ouysse.",roomsBtn:"Termine wählen",e1:"Queensize-Bett oder zwei Einzelbetten",e2:"Badewanne oder Dusche, separates WC",e3:"Individuelle Klimaanlage",e4:"Kostenloses WLAN, Sat-TV",e5:"Minibar, Safe, Föhn",e6:"Bademäntel, Hausschuhe, Pflegeprodukte",roomsFacts:"Kontinentales Frühstück im Zimmer oder an der Bar, 17 € pro Person, wenn nicht im Preis enthalten · Kurtaxe 1,73 € pro Person und Nacht · Kostenloser Privatparkplatz · Haustiere willkommen · Zimmer nicht barrierefrei.",
 tableT:"Zu Tisch, zwischen Kalkplateau und Fluss",tableP:"In der Küche verbindet Stéphane Chambon Produkte aus dem Quercy mit dem, was er in London, Manila, Bangkok, Amman und Dubai gelernt hat. Im Speisesaal empfängt Sie sein Bruder Mathieu, der im Raffles in Singapur gearbeitet hat, und berät Sie beim Wein.",lunch:"Mittagessen",lunchH:"Donnerstag bis Sonntag, 12:30 – 13:30 Uhr",dinner:"Abendessen",dinnerH:"Dienstag bis Sonntag, 19:30 – 20:30 Uhr",tablePlace:"Im Panoramasaal mit Blick ins Grüne oder auf der großen Terrasse im Schatten jahrhundertealter Bäume. Barrierefreier Zugang zum Restaurant.",
-m1T:"Menu du Vieux Pont",m1P:"Vorspeise, Hauptgang, Dessert. Nur mittags, außer sonn- und feiertags.",m2T:"Carte des Sources de l'Ouysse",m2P:"Vorspeise, Hauptgang und Dessert nach Wahl von der Karte.",m3T:"Menu Belcastel",m3P:"Das große Menü, für den ganzen Tisch.",m4T:"Kindermenü",m4P:"Ein Hauptgang, ein Dessert, bis 10 Jahre.",callTable:"Tisch reservieren · +33 5 65 37 87 04",callTable2:"Tisch reservieren · +33 5 65 37 87 04",readCarte:"Die ganze Karte lesen",
-evT:"Hochzeiten und Familienfeiern",evP:"Geburtstag, Taufe, Kommunion, Geschäftsessen: wir empfangen Sie gern. Für eine Hochzeit können Hotel und Restaurant exklusiv gemietet werden.",evL:"Angebot anfragen",giftT:"Den Pont de l'Ouysse verschenken",giftP:"Ein Abendessen, eine Nacht, ein Aufenthalt: unsere Geschenkboxen gibt es das ganze Jahr, auch wenn das Haus geschlossen ist.",giftL:"Geschenkboxen ansehen",film:"Der Pont de l'Ouysse im Film",
-rvT:"Unsere Gäste sagen es am besten",nvRv:"",stT:"140 Jahre mit einer Geste durchqueren",stP:"Alles beginnt mit einer Brücke. 1884 droht Baptiste Maury, der Fährmann, seine Arbeit zu verlieren: über die Ouysse wird eine Steinbrücke gebaut. Mit Antoinette kocht er für die Bauarbeiter. Das Gasthaus war geboren.",tagThen:"Chez Maury, damals",tagNow:"Die Terrasse, heute",crossHint:"Schieben Sie, um von einer Epoche zur anderen zu wechseln.",
+m1T:"Menu du Vieux Pont",m1P:"Vorspeise, Hauptgang, Dessert. Nur mittags, außer sonn- und feiertags.",m2T:"Carte des Sources de l’Ouysse",m2P:"Vorspeise, Hauptgang und Dessert nach Wahl von der Karte.",m3T:"Menu Belcastel",m3P:"Das große Menü, für den ganzen Tisch.",m4T:"Kindermenü",m4P:"Ein Hauptgang, ein Dessert, bis 10 Jahre.",callTable:"Tisch reservieren · +33 5 65 37 87 04",callTable2:"Tisch reservieren · +33 5 65 37 87 04",readCarte:"Die ganze Karte lesen",
+evT:"Hochzeiten und Familienfeiern",evP:"Geburtstag, Taufe, Kommunion, Geschäftsessen: wir empfangen Sie gern. Für eine Hochzeit können Hotel und Restaurant exklusiv gemietet werden.",evL:"Angebot anfragen",giftT:"Den Pont de l’Ouysse verschenken",giftP:"Ein Abendessen, eine Nacht, ein Aufenthalt: unsere Geschenkboxen gibt es das ganze Jahr, auch wenn das Haus geschlossen ist.",giftL:"Geschenkboxen ansehen",film:"Der Pont de l’Ouysse im Film",
+rvT:"Unsere Gäste sagen es am besten",nvRv:"",stT:"Chez Maury, damals und heute",stP:"Alles beginnt mit einer Brücke. 1884 droht Baptiste Maury, der Fährmann, seine Arbeit zu verlieren: über die Ouysse wird eine Steinbrücke gebaut. Mit Antoinette kocht er für die Bauarbeiter. Das Gasthaus war geboren.",tagThen:"Chez Maury, damals",tagNow:"Die Terrasse, heute",crossHint:"Schieben Sie, um von einer Epoche zur anderen zu wechseln.",
 y1:"Antoinette und Baptiste Maury verpflegen die Arbeiter, die die Brücke bauen.",y2:"Das Gasthaus von Paul und Irma mit seinen 4 Zimmern steht im Guide Michelin. Man kommt für frittierte Gründlinge und Aal in Sauce poulette.",y3T:"1960er",y3:"Paulette und Louis Goursat machen daraus ein Hotel-Restaurant. Familien kommen jeden Sommer wieder.",y4T:"1970er",y4:"Marinette und Daniel Chambon bauen aus: Zimmer, Küche, Säle, Pool.",y5:"Das Haus erhält einen Michelin-Stern.",y6:"Stéphane in der Küche, Mathieu im Saal: die fünfte Generation übernimmt.",book:"Die ganze Geschichte und unsere Rezepte im Buch des Hauses",
 poolT:"Sommer unterhalb der Burg",poolP:"Folgen Sie dem Weg von den Ruinen der alten Brücke zur neuen, vorbei an Blumen und dem Kräutergarten des Küchenchefs. Dann der beheizte Pool, der Whirlpool und ein Glas auf der Terrasse, wenn die Sonne sinkt.",c1T:"Beheizter Pool",c1:"Von April bis Oktober, mit Whirlpool",c2T:"Am Abend",c2:"Ein Glas auf der Terrasse, mit Blick ins Tal",c3T:"Der Garten",c3:"Die Kräuter der Küche",c4T:"Der Park",c4:"Ruhig und schattig",c5T:"Bei Nacht",c5:"Die Felswand leuchtet",a1:"Kostenloses WLAN",a2:"Klimaanlage",a3:"Pool &amp; Whirlpool",a4:"Bar-Salon den ganzen Tag geöffnet",a5:"Kostenloser Privatparkplatz",a6:"Haustiere willkommen",
 seaT:"Jede Jahreszeit hat ihre Ouysse",seaP:"Das Haus ist von April bis Anfang November geöffnet, und jede Zeit hat ihre Gründe für einen Besuch.",nvSea:"",s1s:"April – Juni",s1T:"Frühling",s1P:"Im April öffnet das Haus wieder, der beheizte Pool ebenso. Die ersten Tische auf der Terrasse, unter den alten Bäumen.",s1L:"Frühling buchen",s2s:"Juli – August",s2T:"Sommer",s2P:"Baden, Abendessen auf der Terrasse, Kanu auf der Dordogne und die Höhlen von Lacave, 8 Minuten zu Fuß.",s2L:"Freie Zimmer ansehen",s3s:"September – Anfang November",s3T:"Herbst",s3P:"Die Herbstkarte: Steinpilzterrine, Stockente als Salmis, in Sweet Malbec geröstete Feigen. Pool bis Oktober.",s3L:"Herbst buchen",s4s:"November – März",s4T:"Winter",s4P:"Das Haus ruht. Die beste Zeit, eine Geschenkbox für die nächste Saison zu verschenken.",s4L:"Geschenkbox verschenken",
 arT:"Unser Reisetagebuch",arP:"Zwischen Lot und Dordogne liegen die schönsten Orte ganz nah. Diese empfehlen wir unseren Gästen.",t1:"8 Min. zu Fuß",t2:"13. Jahrhundert, ganz nah",t3:"15 Min. mit dem Auto",t4:"25 Min., die Stadt der sieben Türme",t5:"Unter 30 Min.",t6:"35 Min., Blick über drei Täler",t7:"45 Min., dazu Schloss Montal",t8:"1 Std., vorab reservieren",t9:"1 Std. 10, zwischen Fluss und Fels",t10T:"Kanu",t10:"Auf der Dordogne",arL:"Das ganze Reisetagebuch: Sarlat, Eyrignac, Préhistodino Parc…",
 plT:"Unsere anderen Orte",plH:"Rund hundert Meter vom Hotel entfernt: ein komplett renoviertes Haus mit Charme, Pool, Garten und Blick auf Belcastel. Wochenweise von Juni bis September, am Wochenende im übrigen Jahr. Gerichte aus dem Restaurant können geliefert werden.",plHL:"Das Haus entdecken",plB:"Das zweite Restaurant der Familie, in Brive, Corrèze.",plBL:"Das Bistro entdecken",
-coT:"Anreise zum Pont de l'Ouysse",dAddr:"Adresse",dTel:"Telefon",dMail:"E-Mail",dOpen:"Öffnungszeiten",dOpenV:"Anfang April bis Anfang November, Dienstagabend bis Sonntagabend.",fT:"Ein Tisch, eine Frage?",fName:"Ihr Name",fMail:"Ihre E-Mail",fMsg:"Ihre Nachricht",fSend:"Senden",fRgpd:"Ihre Angaben dienen nur zur Beantwortung Ihrer Anfrage.",hCar:"Mit dem Auto",hCarP:"A20 Ausfahrt 55 (Souillac), dann 17 km über D15 und D23. Kostenloser Privatparkplatz am Ende der Sackgasse.",hTrain:"Mit dem Zug",hTrainP:"Bahnhöfe Souillac (15 Min.) und Rocamadour (19 Min.). Brive mit Mietwagen in 50 Min.",hPlane:"Mit dem Flugzeug",hPlaneP:"Brive Vallée de la Dordogne in 35 Min. Bergerac und Toulouse-Blagnac in 2 Std.",
+coT:"Anreise zum Pont de l’Ouysse",dAddr:"Adresse",dTel:"Telefon",dMail:"E-Mail",dOpen:"Öffnungszeiten",dOpenV:"Anfang April bis Anfang November, Dienstagabend bis Sonntagabend.",fT:"Ein Tisch, eine Frage?",fName:"Ihr Name",fMail:"Ihre E-Mail",fMsg:"Ihre Nachricht",fSend:"Senden",fRgpd:"Ihre Angaben dienen nur zur Beantwortung Ihrer Anfrage.",hCar:"Mit dem Auto",hCarP:"A20 Ausfahrt 55 (Souillac), dann 17 km über D15 und D23. Kostenloser Privatparkplatz am Ende der Sackgasse.",hTrain:"Mit dem Zug",hTrainP:"Bahnhöfe Souillac (15 Min.) und Rocamadour (19 Min.). Brive mit Mietwagen in 50 Min.",hPlane:"Mit dem Flugzeug",hPlaneP:"Brive Vallée de la Dordogne in 35 Min. Bergerac und Toulouse-Blagnac in 2 Std.",
 ftSub:"4★ Hotel und Restaurant · Lacave, Lot",ftLegal:"Impressum",ftPriv:"Datenschutz",ftGift:"Geschenkboxen",cT:"Die Karte",cNote:"Die Menüs wechseln mit Jahreszeit und Markt: die Gerichte sind Beispiele. Unser Fleisch stammt aus Frankreich. Die Gerichte stehen auf Französisch.",cE:"Vorspeisen",cP:"Hauptgerichte",cD:"Desserts",cS:"Spezialitäten von Stéphane Chambon",cF:"Käse",cM:"Menüs",
-invite:"Guten Tag! Ein Zimmer, ein Tisch, eine Frage zur Gegend? Ich helfe Ihnen gern.",nvHelp:"",helpSub:"Ich helfe Ihnen bei der Wahl",chatSub:"Virtueller Assistent des Pont de l'Ouysse",chatPh:"Ihre Frage…",chatSend:"Senden",
-altHero:"Die Ouysse unterhalb der Burg Belcastel",altR1:"Zimmer mit gewachsten Dielen",altR2:"Helles Zimmer",altR3:"Frühstück",altR4:"Zimmer",altR5:"Badezimmer",altPlate:"Ein Gericht des Restaurants",altNow:"Die Terrasse heute",altThen:"Das Hôtel Café du Pont de l'Ouysse, chez Maury",altPool:"Beheizter Außenpool",altSun:"Sonnenuntergang über dem Tal",altGarden:"Die Gärten",altPark:"Der Park",altNight:"Das beleuchtete Haus bei Nacht",altHauts:"Pool von Les Hauts de l'Ouysse",altBistrot:"Le Bistrot Chambon"},
-nl:{brandSub:"4★ hotel · sterrenrestaurant · Lacave",mRooms:"Kamers",mTable:"Restaurant",mStory:"Ons verhaal",mPool:"Zwembad &amp; tuin",mSeasons:"Seizoenen",mAround:"Omgeving",mPlaces:"Onze andere plekken",mContact:"Route &amp; contact",mHelper:"Ouysse Conseil",hdrBook:"Boeken",
-h1:"Aan de oever van de <em>smaragdgroene</em> rivier, sinds 1884.",heroP:"Een 4-sterrenhotel en een sterrenrestaurant aan de voet van kasteel Belcastel, in het Dordognedal. Vijf generaties van dezelfde familie ontvangen u graag.",bookT:"Uw verblijf",fIn:"Aankomst",fOut:"Vertrek",fAd:"Volwassenen",bookBtn:"Beschikbare kamers bekijken",nvBook:"",bookOpen:"Open van april tot begin november",bookTable:"Een tafel?",
+invite:"Guten Tag! Ein Zimmer, ein Tisch, eine Frage zur Gegend? Ich helfe Ihnen gern.",nvHelp:"",helpSub:"Ich helfe Ihnen bei der Wahl",chatSub:"Virtueller Assistent des Pont de l’Ouysse",chatPh:"Ihre Frage…",chatSend:"Senden",
+altHero:"Die Ouysse unterhalb der Burg Belcastel",altR1:"Zimmer mit gewachsten Dielen",altR2:"Helles Zimmer",altR3:"Frühstück",altR4:"Zimmer",altR5:"Badezimmer",altPlate:"Ein Gericht des Restaurants",altNow:"Die Terrasse heute",altThen:"Das Hôtel Café du Pont de l’Ouysse, chez Maury",altPool:"Beheizter Außenpool",altSun:"Sonnenuntergang über dem Tal",altGarden:"Die Gärten",altPark:"Der Park",altNight:"Das beleuchtete Haus bei Nacht",altHauts:"Pool von Les Hauts de l’Ouysse",altBistrot:"Le Bistrot Chambon"},
+nl:{h1:"Aan de oever van de smaragdgroene rivier, sinds 1884.",rvT:"Wat onze gasten zeggen",poolMore:"De bar-salon ontvangt u op elk moment om te lezen, een koffie of een verfrissing te drinken.",heroTable:"Tafel reserveren: +33 5 65 37 87 04",hdrTel:"Tafel: +33 5 65 37 87 04",dockTable:"Tafel: +33 5 65 37 87 04",dockRoom:"Kamer boeken",e0:"<b>12 tweepersoonskamers en 2 familiesuites</b>",brandSub:"4-sterrenhotel · sterrenrestaurant · Lacave",mRooms:"Kamers",mTable:"Restaurant",mStory:"Ons verhaal",mPool:"Zwembad &amp; tuin",mSeasons:"Seizoenen",mAround:"Omgeving",mPlaces:"Onze andere plekken",mContact:"Route &amp; contact",mHelper:"Ouysse Conseil",hdrBook:"Boeken",
+h1:"Aan de oever van de <em>smaragdgroene</em> rivier, sinds 1884.",heroP:"Een 4-sterrenhotel en een sterrenrestaurant aan de voet van kasteel Belcastel, in het Dordognedal. Vijf generaties van dezelfde familie ontvangen u graag.",bookT:"Uw verblijf",fIn:"Aankomst",fOut:"Vertrek",fAd:"Volwassenen",bookBtn:"Beschikbaarheid bekijken",nvBook:"",bookOpen:"Open van april tot begin november",bookTable:"Een tafel?",
 p1:"opgericht door de familie Maury",p2:"al in de Michelingids",p3:"eerste Michelinster",p4:"kamers en familiesuites",
 roomsT:"Slapen in het huis van de veerman",roomsP:"Het oude huis van de veerman is een charmant hotel geworden. Geboende houten vloeren, zacht licht, de koelte van de eeuwenoude bomen op het terras. Elke kamer draagt de naam van een gehucht of een molen aan de Ouysse.",roomsBtn:"Mijn data kiezen",e1:"Queensize bed of twee eenpersoonsbedden",e2:"Bad of douche, apart toilet",e3:"Eigen airconditioning",e4:"Gratis wifi, satelliet-tv",e5:"Minibar, kluis, föhn",e6:"Badjassen, slippers, verzorgingsproducten",roomsFacts:"Continentaal ontbijt op de kamer of aan de bar, € 17 per persoon als het niet in de prijs zit · Toeristenbelasting € 1,73 per persoon per nacht · Gratis privéparking · Huisdieren welkom · Kamers niet toegankelijk voor mindervaliden.",
 tableT:"Aan tafel, tussen kalkplateau en rivier",tableP:"In de keuken combineert Stéphane Chambon streekproducten uit de Quercy met wat hij leerde in Londen, Manilla, Bangkok, Amman en Dubai. In de zaal ontvangt zijn broer Mathieu u, die in het Raffles in Singapore werkte, en adviseert hij u over de wijn.",lunch:"Lunch",lunchH:"Donderdag tot zondag, 12.30 – 13.30 uur",dinner:"Diner",dinnerH:"Dinsdag tot zondag, 19.30 – 20.30 uur",tablePlace:"In de panoramische zaal met uitzicht op het groen, of op het grote terras in de schaduw van eeuwenoude bomen. Restaurant toegankelijk voor mindervaliden.",
-m1T:"Menu du Vieux Pont",m1P:"Voorgerecht, hoofdgerecht, dessert. Alleen 's middags, behalve op zon- en feestdagen.",m2T:"Carte des Sources de l'Ouysse",m2P:"Voorgerecht, hoofdgerecht en dessert naar keuze van de kaart.",m3T:"Menu Belcastel",m3P:"Het grote menu, voor de hele tafel.",m4T:"Kindermenu",m4P:"Een hoofdgerecht en een dessert, tot 10 jaar.",callTable:"Tafel reserveren · +33 5 65 37 87 04",callTable2:"Tafel reserveren · +33 5 65 37 87 04",readCarte:"De hele kaart lezen",
-evT:"Bruiloften en familiediners",evP:"Verjaardag, doop, communie, zakendiner: u bent welkom. Voor een bruiloft kunnen hotel en restaurant volledig worden afgehuurd.",evL:"Offerte aanvragen",giftT:"De Pont de l'Ouysse cadeau doen",giftP:"Een diner, een nacht, een verblijf: onze cadeauboxen zijn het hele jaar te koop, ook als het huis gesloten is.",giftL:"Cadeauboxen bekijken",film:"De Pont de l'Ouysse in beeld",
-rvT:"Onze gasten zeggen het het best",nvRv:"",stT:"Steek 140 jaar over met één gebaar",stP:"Alles begint met een brug. In 1884 dreigt Baptiste Maury, de veerman, zijn werk te verliezen: er komt een stenen brug over de Ouysse. Samen met Antoinette gaat hij koken voor de bouwvakkers. De herberg was geboren.",tagThen:"Chez Maury, toen",tagNow:"Het terras, nu",crossHint:"Schuif om van het ene tijdperk naar het andere te gaan.",
+m1T:"Menu du Vieux Pont",m1P:"Voorgerecht, hoofdgerecht, dessert. Alleen 's middags, behalve op zon- en feestdagen.",m2T:"Carte des Sources de l’Ouysse",m2P:"Voorgerecht, hoofdgerecht en dessert naar keuze van de kaart.",m3T:"Menu Belcastel",m3P:"Het grote menu, voor de hele tafel.",m4T:"Kindermenu",m4P:"Een hoofdgerecht en een dessert, tot 10 jaar.",callTable:"Tafel reserveren · +33 5 65 37 87 04",callTable2:"Tafel reserveren · +33 5 65 37 87 04",readCarte:"De hele kaart lezen",
+evT:"Bruiloften en familiediners",evP:"Verjaardag, doop, communie, zakendiner: u bent welkom. Voor een bruiloft kunnen hotel en restaurant volledig worden afgehuurd.",evL:"Offerte aanvragen",giftT:"De Pont de l’Ouysse cadeau doen",giftP:"Een diner, een nacht, een verblijf: onze cadeauboxen zijn het hele jaar te koop, ook als het huis gesloten is.",giftL:"Cadeauboxen bekijken",film:"De Pont de l’Ouysse in beeld",
+rvT:"Onze gasten zeggen het het best",nvRv:"",stT:"Chez Maury, toen en nu",stP:"Alles begint met een brug. In 1884 dreigt Baptiste Maury, de veerman, zijn werk te verliezen: er komt een stenen brug over de Ouysse. Samen met Antoinette gaat hij koken voor de bouwvakkers. De herberg was geboren.",tagThen:"Chez Maury, toen",tagNow:"Het terras, nu",crossHint:"Schuif om van het ene tijdperk naar het andere te gaan.",
 y1:"Antoinette en Baptiste Maury koken voor de arbeiders die de brug bouwen.",y2:"De herberg van Paul en Irma, met 4 kamers, staat in de Michelingids. Men komt voor gefrituurde grondels en paling in saus poulette.",y3T:"Jaren 60",y3:"Paulette en Louis Goursat maken er een hotel-restaurant van. Families komen elke zomer terug.",y4T:"Jaren 70",y4:"Marinette en Daniel Chambon breiden uit: kamers, keuken, zalen, zwembad.",y5:"Het huis krijgt een Michelinster.",y6:"Stéphane in de keuken, Mathieu in de zaal: de vijfde generatie neemt het roer over.",book:"Het hele verhaal en onze recepten in het boek van het huis",
 poolT:"Zomer aan de voet van het kasteel",poolP:"Volg het pad van de ruïne van de oude brug naar de nieuwe, langs de bloemen en de kruidentuin van de chef. Dan het verwarmde zwembad, de jacuzzi en een drankje op het terras als de zon ondergaat.",c1T:"Verwarmd zwembad",c1:"Open van april tot oktober, met jacuzzi",c2T:"'s Avonds",c2:"Een drankje op het terras, met zicht op het dal",c3T:"De tuin",c3:"De kruiden van de keuken",c4T:"Het park",c4:"Rustig en schaduwrijk",c5T:"'s Nachts",c5:"De rotswand licht op",a1:"Gratis wifi",a2:"Airconditioning",a3:"Zwembad &amp; jacuzzi",a4:"Bar-salon de hele dag open",a5:"Gratis privéparking",a6:"Huisdieren welkom",
 seaT:"Elk seizoen heeft zijn Ouysse",seaP:"Het huis is open van april tot begin november, en elk moment heeft zijn eigen reden om te komen.",nvSea:"",s1s:"April – juni",s1T:"Lente",s1P:"In april gaat het huis weer open, en het verwarmde zwembad ook. De eerste tafels op het terras, onder de eeuwenoude bomen.",s1L:"Lente boeken",s2s:"Juli – augustus",s2T:"Zomer",s2P:"Zwemmen, dineren op het terras, kanoën op de Dordogne en de grotten van Lacave op 8 minuten lopen.",s2L:"Beschikbare kamers bekijken",s3s:"September – begin november",s3T:"Herfst",s3P:"De herfstkaart: terrine van eekhoorntjesbrood, wilde eend als salmis, vijgen geroosterd in Sweet Malbec. Zwembad open tot oktober.",s3L:"Herfst boeken",s4s:"November – maart",s4T:"Winter",s4P:"Het huis rust. Het ideale moment om een cadeaubox voor volgend seizoen te geven.",s4L:"Een cadeaubox geven",
 arT:"Ons reisboekje",arP:"Tussen de Lot en de Dordogne liggen de mooiste plekken vlakbij. Deze raden we onze gasten aan.",t1:"8 min lopen",t2:"13e eeuw, vlakbij",t3:"15 min met de auto",t4:"25 min, de stad van de zeven torens",t5:"Minder dan 30 min",t6:"35 min, uitzicht over drie dalen",t7:"45 min, en kasteel Montal",t8:"1 uur, vooraf reserveren",t9:"1 uur 10, tussen rivier en rots",t10T:"Kano",t10:"Op de Dordogne",arL:"Het hele reisboekje: Sarlat, Eyrignac, Préhistodino Parc…",
-plT:"Onze andere plekken",plH:"Op zo'n honderd meter van het hotel: een volledig gerenoveerd charmant huis met zwembad, tuin en uitzicht op Belcastel. Per week van juni tot september, in het weekend de rest van het jaar. Gerechten van het restaurant kunnen worden bezorgd.",plHL:"Het huis ontdekken",plB:"Het tweede restaurant van de familie, in Brive, Corrèze.",plBL:"De bistro ontdekken",
-coT:"Naar de Pont de l'Ouysse",dAddr:"Adres",dTel:"Telefoon",dMail:"E-mail",dOpen:"Geopend",dOpenV:"Begin april tot begin november, dinsdagavond tot zondagavond.",fT:"Een tafel, een vraag?",fName:"Uw naam",fMail:"Uw e-mail",fMsg:"Uw bericht",fSend:"Versturen",fRgpd:"Uw gegevens worden alleen gebruikt om uw vraag te beantwoorden.",hCar:"Met de auto",hCarP:"A20 afrit 55 (Souillac), dan 17 km via de D15 en D23. Gratis privéparking aan het einde van de doodlopende weg.",hTrain:"Met de trein",hTrainP:"Stations Souillac (15 min) en Rocamadour (19 min). Brive, met autoverhuur, op 50 min.",hPlane:"Met het vliegtuig",hPlaneP:"Brive Vallée de la Dordogne op 35 min. Bergerac en Toulouse-Blagnac op 2 uur.",
-ftSub:"4★ hotel en restaurant · Lacave, Lot",ftLegal:"Juridische informatie",ftPriv:"Privacy",ftGift:"Cadeauboxen",cT:"De kaart",cNote:"De menu's wisselen met de seizoenen en de markt: de gerechten zijn ter indicatie. Al ons vlees komt uit Frankrijk. De namen van de gerechten staan in het Frans.",cE:"Voorgerechten",cP:"Hoofdgerechten",cD:"Desserts",cS:"Specialiteiten van Stéphane Chambon",cF:"Kaas",cM:"Menu's",
-invite:"Goedendag! Een kamer, een tafel, een vraag over de streek? Ik help u graag.",nvHelp:"",helpSub:"Ik help u kiezen",chatSub:"Virtuele assistent van de Pont de l'Ouysse",chatPh:"Stel uw vraag…",chatSend:"Versturen",
-altHero:"De Ouysse aan de voet van kasteel Belcastel",altR1:"Kamer met geboende vloer",altR2:"Lichte kamer",altR3:"Ontbijt",altR4:"Kamer",altR5:"Badkamer",altPlate:"Een gerecht van het restaurant",altNow:"Het terras nu",altThen:"Het Hôtel Café du Pont de l'Ouysse, chez Maury",altPool:"Verwarmd buitenzwembad",altSun:"Zonsondergang boven het dal",altGarden:"De tuinen",altPark:"Het park",altNight:"Het verlichte huis 's nachts",altHauts:"Zwembad van Les Hauts de l'Ouysse",altBistrot:"Le Bistrot Chambon"}
+plT:"Onze andere plekken",plH:"Op zo’n honderd meter van het hotel: een volledig gerenoveerd charmant huis met zwembad, tuin en uitzicht op Belcastel. Per week van juni tot september, in het weekend de rest van het jaar. Gerechten van het restaurant kunnen worden bezorgd.",plHL:"Het huis ontdekken",plB:"Het tweede restaurant van de familie, in Brive, Corrèze.",plBL:"De bistro ontdekken",
+coT:"Naar de Pont de l’Ouysse",dAddr:"Adres",dTel:"Telefoon",dMail:"E-mail",dOpen:"Geopend",dOpenV:"Begin april tot begin november, dinsdagavond tot zondagavond.",fT:"Een tafel, een vraag?",fName:"Uw naam",fMail:"Uw e-mail",fMsg:"Uw bericht",fSend:"Versturen",fRgpd:"Uw gegevens worden alleen gebruikt om uw vraag te beantwoorden.",hCar:"Met de auto",hCarP:"A20 afrit 55 (Souillac), dan 17 km via de D15 en D23. Gratis privéparking aan het einde van de doodlopende weg.",hTrain:"Met de trein",hTrainP:"Stations Souillac (15 min) en Rocamadour (19 min). Brive, met autoverhuur, op 50 min.",hPlane:"Met het vliegtuig",hPlaneP:"Brive Vallée de la Dordogne op 35 min. Bergerac en Toulouse-Blagnac op 2 uur.",
+ftSub:"4★ hotel en restaurant · Lacave, Lot",ftLegal:"Juridische informatie",ftPriv:"Privacy",ftGift:"Cadeauboxen",cT:"De kaart",cNote:"De menu’s wisselen met de seizoenen en de markt: de gerechten zijn ter indicatie. Al ons vlees komt uit Frankrijk. De namen van de gerechten staan in het Frans.",cE:"Voorgerechten",cP:"Hoofdgerechten",cD:"Desserts",cS:"Specialiteiten van Stéphane Chambon",cF:"Kaas",cM:"Menu’s",
+invite:"Goedendag! Een kamer, een tafel, een vraag over de streek? Ik help u graag.",nvHelp:"",helpSub:"Ik help u kiezen",chatSub:"Virtuele assistent van de Pont de l’Ouysse",chatPh:"Stel uw vraag…",chatSend:"Versturen",
+altHero:"De Ouysse aan de voet van kasteel Belcastel",altR1:"Kamer met geboende vloer",altR2:"Lichte kamer",altR3:"Ontbijt",altR4:"Kamer",altR5:"Badkamer",altPlate:"Een gerecht van het restaurant",altNow:"Het terras nu",altThen:"Het Hôtel Café du Pont de l’Ouysse, chez Maury",altPool:"Verwarmd buitenzwembad",altSun:"Zonsondergang boven het dal",altGarden:"De tuinen",altPark:"Het park",altNight:"Het verlichte huis 's nachts",altHauts:"Zwembad van Les Hauts de l’Ouysse",altBistrot:"Le Bistrot Chambon"}
 };
 const FR={};document.querySelectorAll('[data-t]').forEach(e=>FR[e.dataset.t]=e.innerHTML);document.querySelectorAll('[data-ta]').forEach(e=>FR[e.dataset.ta]=e.alt);document.querySelectorAll('[data-tp]').forEach(e=>FR[e.dataset.tp]=e.placeholder);
 let LANG='fr';
@@ -696,13 +694,13 @@ function setLang(l){LANG=l;document.documentElement.lang=l;
   resetChat();}
 const sel=document.getElementById('lang');sel.onchange=()=>setLang(sel.value);
 
-/* Vue « ce qui change » */
+/* Vue « ce qui change » */
 document.getElementById('nvToggle').onclick=function(){const on=document.body.classList.toggle('show-nv');this.textContent=on?'Masquer les nouveautés':'Voir ce qui change'};
 
-/* Réservation : moteur de réservation actuel de l'hôtel */
+/* Réservation : moteur de réservation actuel de l’hôtel */
 const dIn=document.getElementById('dIn'),dOut=document.getElementById('dOut');
-(function(){const now=new Date();let y=now.getFullYear();let a=new Date(y,3,10);if(now>new Date(y,9,25))a=new Date(y+1,3,10);else if(now>a)a=new Date(now.getTime()+7*864e5);const b=new Date(a.getTime()+2*864e5);const f=d=>d.toISOString().slice(0,10);dIn.value=f(a);dOut.value=f(b);dIn.min=f(now)})();
-dIn.onchange=()=>{if(dOut.value<=dIn.value){const d=new Date(dIn.value);d.setDate(d.getDate()+1);dOut.value=d.toISOString().slice(0,10)}};
+(function(){const now=new Date();let y=now.getFullYear();let a=new Date(y,3,10);if(now>new Date(y,9,25))a=new Date(y+1,3,10);else if(now>a)a=new Date(now.getTime()+7*864e5);const b=new Date(a.getTime()+2*864e5);const f=d=>d.toLocaleDateString('sv-SE');dIn.value=f(a);dOut.value=f(b);dIn.min=f(now)})();
+dIn.onchange=()=>{if(dOut.value<=dIn.value){const d=new Date(dIn.value+'T12:00');d.setDate(d.getDate()+1);dOut.value=d.toLocaleDateString('sv-SE')}};
 document.getElementById('reserver').onsubmit=e=>{e.preventDefault();const p=s=>s.split('-').reverse().join('-');
   window.open("https://app.thebookingbutton.com/properties/lepontdel'ouyssedirect?check_in_date="+p(dIn.value)+"&check_out_date="+p(dOut.value)+"&number_adults="+document.getElementById('nAd').value,'_blank','noopener')};
 
@@ -718,33 +716,33 @@ document.getElementById('playFilm').onclick=function(){const v=document.createEl
 /* Avis */
 const track=document.getElementById('rvTrack');document.getElementById('rvNext').onclick=()=>track.scrollBy({left:track.clientWidth*.8,behavior:'smooth'});document.getElementById('rvPrev').onclick=()=>track.scrollBy({left:-track.clientWidth*.8,behavior:'smooth'});
 
-/* Hier / aujourd'hui */
+/* Hier / aujourd’hui */
 const cross=document.getElementById('cross'),range=document.getElementById('crossRange');range.oninput=()=>cross.style.setProperty('--x',range.value+'%');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){let v=88;const t=setInterval(()=>{v-=1.2;range.value=v;range.oninput();if(v<=50)clearInterval(t)},16);io.disconnect()}})},{threshold:.5});io.observe(cross);range.value=88;range.oninput()}
 
 /* Apparitions */
-const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rise').forEach(e=>ro.observe(e));
 
 /* Ouysse Conseil */
 const CH={
-fr:{hello:"Bonjour, je suis Ouysse Conseil, l'assistant virtuel du Pont de l'Ouysse. Que puis-je faire pour vous ?",chips:["Réserver une chambre","Réserver une table","Menus et prix","Venir avec mon chien","La piscine","Que visiter ?"],
- a:{room:"Nous avons 12 chambres doubles et 2 suites familiales, ouvertes d'avril à début novembre. Choisissez vos dates <a href='#reserver'>dans le module de réservation</a> pour voir les chambres libres et réserver en direct.",
- table:"Le déjeuner est servi du jeudi au dimanche (12 h 30 – 13 h 30), le dîner du mardi au dimanche (19 h 30 – 20 h 30). Pour réserver : <a href='tel:+33565378704'>05 65 37 87 04</a>.",
- menu:"Menu du Vieux Pont 58 € (le midi, sauf dimanche et fériés), carte des Sources de l'Ouysse 85 €, menu Belcastel 120 €, menu enfant 18 €. <a href='#table'>Voir les menus</a>.",
- dog:"Oui, les animaux de compagnie sont les bienvenus, à l'hôtel comme au restaurant.",
- pool:"La piscine extérieure est chauffée et ouverte d'avril à octobre. Il y a aussi un jacuzzi.",
+fr:{hello:"Bonjour, je suis Ouysse Conseil, l’assistant virtuel du Pont de l’Ouysse. Que puis-je faire pour vous ?",chips:["Réserver une chambre","Réserver une table","Menus et prix","Venir avec mon chien","La piscine","Que visiter ?"],
+ a:{room:"Nous avons 12 chambres doubles et 2 suites familiales, ouvertes d’avril à début novembre. Choisissez vos dates <a href='#reserver'>dans le module de réservation</a> pour voir les chambres libres et réserver en direct.",
+ table:"Le déjeuner est servi du jeudi au dimanche (12 h 30 – 13 h 30), le dîner du mardi au dimanche (19 h 30 – 20 h 30). Pour réserver : <a href='tel:+33565378704'>05 65 37 87 04</a>.",
+ menu:"Menu du Vieux Pont 58 € (le midi, sauf dimanche et fériés), carte des Sources de l’Ouysse 85 €, menu Belcastel 120 €, menu enfant 18 €. <a href='#table'>Voir les menus</a>.",
+ dog:"Oui, les animaux de compagnie sont les bienvenus, à l’hôtel comme au restaurant.",
+ pool:"La piscine extérieure est chauffée et ouverte d’avril à octobre. Il y a aussi un jacuzzi.",
  visit:"Les grottes de Lacave sont à 8 minutes à pied, Rocamadour à 15 minutes, le gouffre de Padirac à moins de 30 minutes. <a href='#alentours'>Voir notre carnet de voyage</a>.",
  pmr:"Le restaurant a un accès aménagé, mais nos chambres ne sont malheureusement pas accessibles aux personnes à mobilité réduite.",
- park:"Le parking privé est gratuit pendant tout votre séjour, au bout de l'impasse.",
- breakfast:"Le petit-déjeuner continental est servi en chambre ou côté bar, 17 € par personne hors tarifs l'incluant.",
- gift:"Nos coffrets cadeaux s'achètent toute l'année : <a href='https://lepontdelouysse.secretbox.fr/' target='_blank' rel='noopener'>voir les coffrets</a>.",
- wed:"Pour un mariage, l'hôtel et le restaurant peuvent être privatisés. Écrivez-nous via <a href='#contact'>le formulaire</a> pour un devis.",
+ park:"Le parking privé est gratuit pendant tout votre séjour, au bout de l’impasse.",
+ breakfast:"Le petit-déjeuner continental est servi en chambre ou côté bar, 17 € par personne hors tarifs l’incluant.",
+ gift:"Nos coffrets cadeaux s’achètent toute l’année : <a href='https://lepontdelouysse.secretbox.fr/' target='_blank' rel='noopener'>voir les coffrets</a>.",
+ wed:"Pour un mariage, l’hôtel et le restaurant peuvent être privatisés. Écrivez-nous via <a href='#contact'>le formulaire</a> pour un devis.",
  open:"La maison est ouverte de début avril à début novembre, du mardi soir au dimanche soir.",
- none:"Je n'ai pas la réponse à cette question. Le mieux est d'appeler Mathieu et l'équipe au <a href='tel:+33565378704'>05 65 37 87 04</a> ou d'écrire à <a href='mailto:contact@lepontdelouysse.com'>contact@lepontdelouysse.com</a>."}},
-en:{hello:"Hello, I'm Ouysse Conseil, the virtual assistant of the Pont de l'Ouysse. How can I help?",chips:["Book a room","Book a table","Menus and prices","Coming with my dog","The pool","What to visit?"],
+ none:"Je n’ai pas la réponse à cette question. Le mieux est d’appeler Mathieu et l’équipe au <a href='tel:+33565378704'>05 65 37 87 04</a> ou d’écrire à <a href='mailto:contact@lepontdelouysse.com'>contact@lepontdelouysse.com</a>."}},
+en:{hello:"Hello, I’m Ouysse Conseil, the virtual assistant of the Pont de l’Ouysse. How can I help?",chips:["Book a room","Book a table","Menus and prices","Coming with my dog","The pool","What to visit?"],
  a:{room:"We have 12 double rooms and 2 family suites, open from April to early November. Pick your dates <a href='#reserver'>in the booking form</a> to see available rooms and book direct.",
  table:"Lunch is served Thursday to Sunday (12:30 – 1:30 pm), dinner Tuesday to Sunday (7:30 – 8:30 pm). To book: <a href='tel:+33565378704'>+33 5 65 37 87 04</a>.",
- menu:"Menu du Vieux Pont €58 (lunch, except Sundays and holidays), à la carte €85, Menu Belcastel €120, children's menu €18. <a href='#table'>See the menus</a>.",
+ menu:"Menu du Vieux Pont €58 (lunch, except Sundays and holidays), à la carte €85, Menu Belcastel €120, children’s menu €18. <a href='#table'>See the menus</a>.",
  dog:"Yes, pets are welcome, in the hotel and in the restaurant.",
  pool:"The outdoor pool is heated and open from April to October. There is also a jacuzzi.",
  visit:"The Lacave caves are an 8-minute walk, Rocamadour 15 minutes, the Padirac chasm under 30 minutes. <a href='#alentours'>See our travel notebook</a>.",
@@ -754,8 +752,8 @@ en:{hello:"Hello, I'm Ouysse Conseil, the virtual assistant of the Pont de l'Ouy
  gift:"Our gift boxes are available all year: <a href='https://lepontdelouysse.secretbox.fr/' target='_blank' rel='noopener'>see the gift boxes</a>.",
  wed:"For a wedding, the hotel and restaurant can be booked exclusively. Write to us via <a href='#contact'>the form</a> for a quote.",
  open:"The house is open from early April to early November, Tuesday evening to Sunday evening.",
- none:"I don't have the answer to that. The best is to call Mathieu and the team on <a href='tel:+33565378704'>+33 5 65 37 87 04</a> or email <a href='mailto:contact@lepontdelouysse.com'>contact@lepontdelouysse.com</a>."}},
-de:{hello:"Guten Tag, ich bin Ouysse Conseil, der virtuelle Assistent des Pont de l'Ouysse. Wie kann ich helfen?",chips:["Zimmer buchen","Tisch reservieren","Menüs und Preise","Mit meinem Hund","Der Pool","Was besichtigen?"],
+ none:"I don’t have the answer to that. The best is to call Mathieu and the team on <a href='tel:+33565378704'>+33 5 65 37 87 04</a> or email <a href='mailto:contact@lepontdelouysse.com'>contact@lepontdelouysse.com</a>."}},
+de:{hello:"Guten Tag, ich bin Ouysse Conseil, der virtuelle Assistent des Pont de l’Ouysse. Wie kann ich helfen?",chips:["Zimmer buchen","Tisch reservieren","Menüs und Preise","Mit meinem Hund","Der Pool","Was besichtigen?"],
  a:{room:"Wir haben 12 Doppelzimmer und 2 Familiensuiten, geöffnet von April bis Anfang November. Wählen Sie Ihre Daten <a href='#reserver'>im Buchungsformular</a>, um freie Zimmer zu sehen und direkt zu buchen.",
  table:"Mittagessen Donnerstag bis Sonntag (12:30 – 13:30 Uhr), Abendessen Dienstag bis Sonntag (19:30 – 20:30 Uhr). Reservierung: <a href='tel:+33565378704'>+33 5 65 37 87 04</a>.",
  menu:"Menu du Vieux Pont 58 € (mittags, außer sonn- und feiertags), à la carte 85 €, Menu Belcastel 120 €, Kindermenü 18 €. <a href='#table'>Menüs ansehen</a>.",
@@ -769,10 +767,10 @@ de:{hello:"Guten Tag, ich bin Ouysse Conseil, der virtuelle Assistent des Pont d
  wed:"Für eine Hochzeit können Hotel und Restaurant exklusiv gemietet werden. Schreiben Sie uns über <a href='#contact'>das Formular</a>.",
  open:"Das Haus ist von Anfang April bis Anfang November geöffnet, Dienstagabend bis Sonntagabend.",
  none:"Darauf habe ich keine Antwort. Rufen Sie am besten Mathieu und das Team an: <a href='tel:+33565378704'>+33 5 65 37 87 04</a>, oder schreiben Sie an <a href='mailto:contact@lepontdelouysse.com'>contact@lepontdelouysse.com</a>."}},
-nl:{hello:"Goedendag, ik ben Ouysse Conseil, de virtuele assistent van de Pont de l'Ouysse. Waarmee kan ik helpen?",chips:["Kamer boeken","Tafel reserveren","Menu's en prijzen","Met mijn hond","Het zwembad","Wat bezoeken?"],
+nl:{hello:"Goedendag, ik ben Ouysse Conseil, de virtuele assistent van de Pont de l’Ouysse. Waarmee kan ik helpen?",chips:["Kamer boeken","Tafel reserveren","Menu’s en prijzen","Met mijn hond","Het zwembad","Wat bezoeken?"],
  a:{room:"We hebben 12 tweepersoonskamers en 2 familiesuites, open van april tot begin november. Kies uw data <a href='#reserver'>in het boekingsformulier</a> om beschikbare kamers te zien en direct te boeken.",
  table:"Lunch van donderdag tot zondag (12.30 – 13.30 uur), diner van dinsdag tot zondag (19.30 – 20.30 uur). Reserveren: <a href='tel:+33565378704'>+33 5 65 37 87 04</a>.",
- menu:"Menu du Vieux Pont € 58 ('s middags, behalve zon- en feestdagen), à la carte € 85, Menu Belcastel € 120, kindermenu € 18. <a href='#table'>Menu's bekijken</a>.",
+ menu:"Menu du Vieux Pont € 58 ('s middags, behalve zon- en feestdagen), à la carte € 85, Menu Belcastel € 120, kindermenu € 18. <a href='#table'>Menu’s bekijken</a>.",
  dog:"Ja, huisdieren zijn welkom, in het hotel en in het restaurant.",
  pool:"Het buitenzwembad is verwarmd en open van april tot oktober. Er is ook een jacuzzi.",
  visit:"De grotten van Lacave liggen op 8 minuten lopen, Rocamadour op 15 minuten, de Gouffre de Padirac op minder dan 30 minuten. <a href='#alentours'>Ons reisboekje</a>.",
