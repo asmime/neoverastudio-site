@@ -147,11 +147,11 @@ header .btn{padding:.65rem 1rem;font-size:.92rem}
 .months{position:relative;height:1.6rem;margin-bottom:.6rem;border-bottom:1px solid var(--line)}
 .months span{position:absolute;top:0;font:800 .82rem var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-left:.4rem;border-left:1px solid var(--line);height:1.6rem}
 .lanes{position:relative;height:150px}
-.slot{position:absolute;height:64px;border:0;border-radius:10px;cursor:pointer;text-align:left;padding:.5rem .7rem;color:#fff;overflow:hidden;transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .25s;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
+.slot{position:absolute;height:58px;padding:.45rem .55rem!important;border:0;border-radius:10px;cursor:pointer;text-align:left;padding:.5rem .7rem;color:#fff;overflow:hidden;transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .25s;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
 .calendar.go .slot{transform:scaleX(1)}
 .slot.peak{background:linear-gradient(135deg,var(--red),var(--red-d))}
 .slot.calm{background:linear-gradient(135deg,#2b5a7a,#1d3f57)}
-.slot b{display:block;font:800 .95rem var(--head);white-space:nowrap}
+.slot b{display:block;font:800 .8rem var(--head);white-space:nowrap;letter-spacing:-.01em}
 .slot span{display:block;font-size:.8rem;opacity:.9;white-space:nowrap}
 .slot:hover{filter:brightness(1.1)}
 .slot[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink),0 12px 24px -8px rgba(0,0,0,.5)}
@@ -457,8 +457,9 @@ const DSTART=Date.UTC(2026,11,20),DEND=Date.UTC(2027,2,20),SPAN=DEND-DSTART;
 const ISO=[['2026-12-28','2027-01-07'],['2027-01-08','2027-01-18'],['2027-01-21','2027-01-31'],['2027-02-05','2027-02-15'],['2027-02-18','2027-02-28'],['2027-03-04','2027-03-14']];
 const pos=d=>((Date.parse(d+'T00:00:00Z')-DSTART)/SPAN*100);
 let PPL=4;
+const SHORT={fr:['28 déc. → 7 janv.','8 → 18 janv.','21 → 31 janv.','5 → 15 févr.','18 → 28 févr.','4 → 14 mars'],en:['Dec 28 → Jan 7','Jan 8 → 18','Jan 21 → 31','Feb 5 → 15','Feb 18 → 28','Mar 4 → 14']};
 function renderDates(){const M=LANG==='en'?['Dec.','Jan.','Feb.','Mar.']:['Déc.','Janv.','Févr.','Mars'];const ms=document.getElementById('months');ms.innerHTML='';[['2026-12-20',0],['2027-01-01',1],['2027-02-01',2],['2027-03-01',3]].forEach(([d,i])=>{const s=document.createElement('span');s.style.left=Math.max(0,pos(d))+'%';s.textContent=M[i];ms.appendChild(s)});
- const ln=document.getElementById('lanes');ln.innerHTML='';DATES.forEach((d,i)=>{const b=document.createElement('button');b.type='button';const peak=d[4]==='14 395';b.className='slot '+(peak?'peak':'calm');const l=pos(ISO[i][0]),r=pos(ISO[i][1]);b.style.left=l+'%';b.style.width=(r-l)+'%';b.style.top=(i%2?80:6)+'px';b.style.transitionDelay=(i*.12)+'s';b.setAttribute('aria-pressed',i===DATE);b.innerHTML=`<b>${LANG==='en'?d[2]:d[0]}</b><span>${d[4]} $ CA</span>`;b.onclick=()=>{DATE=i;ln.querySelectorAll('.slot').forEach((x,k)=>x.setAttribute('aria-pressed',k===i));renderSum(true)};ln.appendChild(b)});
+ const ln=document.getElementById('lanes');ln.innerHTML='';DATES.forEach((d,i)=>{const b=document.createElement('button');b.type='button';const peak=d[4]==='14 395';b.className='slot '+(peak?'peak':'calm');const l=pos(ISO[i][0]),r=pos(ISO[i][1]);b.style.left=l+'%';b.style.width=(r-l)+'%';b.style.top=(i%2?80:6)+'px';b.style.transitionDelay=(i*.12)+'s';b.setAttribute('aria-pressed',i===DATE);b.title=LANG==='en'?d[2]:d[0];b.innerHTML=`<b>${SHORT[LANG][i]}</b><span>${d[4]} $</span>`;b.onclick=()=>{DATE=i;ln.querySelectorAll('.slot').forEach((x,k)=>x.setAttribute('aria-pressed',k===i));renderSum(true)};ln.appendChild(b)});
  let lg=document.querySelector('.legend');if(!lg){lg=document.createElement('div');lg.className='legend';document.getElementById('calendar').appendChild(lg)}lg.innerHTML=LANG==='en'?'<span><i style="background:var(--red)"></i>Holidays and February</span><span><i style="background:#2b5a7a"></i>Gentlest rate</span>':'<span><i style="background:var(--red)"></i>Fêtes et février</span><span><i style="background:#2b5a7a"></i>Tarif le plus doux</span>';renderSum(false)}
 function renderSum(a){const d=DATES[DATE],el=document.getElementById('sum'),en=LANG==='en';el.innerHTML=`<small>${en?'Your stay':'Votre séjour'} · ${en?d[3]:d[1]}</small><h3>${en?d[2]:d[0]}</h3><div class="big">${d[4]} $ CA<em>${en?'about €'+d[5]:'environ '+d[5]+' €'}</em></div><p class="per">${en?'10 days · whole chalet · up to 6 guests':'10 jours · chalet entier · jusqu’à 6 personnes'}</p>`;if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
 document.getElementById('minus').onclick=()=>{PPL=Math.max(1,PPL-1);document.getElementById('ppl').textContent=PPL};
