@@ -74,7 +74,7 @@ header .btn{padding:.65rem 1.05rem}
 /* Maison en coupe */
 .house-sec{background:var(--spruce);color:#e6ece7}
 .house-sec .lead{color:#b5c3ba}
-.house-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,4vw,3.5rem);margin-top:3rem;align-items:start}
+.house-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,4vw,3.5rem);margin-top:3rem;align-items:start}
 .house svg{width:100%;height:auto;overflow:visible}
 .house .roof{fill:#3c5447}
 .house .wall{fill:#f3efe6}
@@ -83,15 +83,15 @@ header .btn{padding:.65rem 1.05rem}
 .house .zone:hover{fill:#e0d6be}
 .house .zone[aria-pressed="true"]{fill:var(--olive)}
 .house .zone:focus-visible{outline:none;stroke:var(--brick);stroke-width:4}
-.house text{font-family:var(--sans);font-size:15px;font-weight:700;fill:#2a2723;pointer-events:none}
-.house text.sm{font-size:12px;font-weight:600;fill:#5c5852}
-.house .side{font-size:12px;font-weight:800;letter-spacing:.12em;fill:#9fb3a7;text-transform:uppercase}
+.house text{font-family:var(--sans);font-size:19px;font-weight:700;fill:#2a2723;pointer-events:none}
+.house text.sm{font-size:15px;font-weight:600;fill:#5c5852}
+.house .side{font-size:14px;font-weight:800;letter-spacing:.12em;fill:#9fb3a7;text-transform:uppercase}
 .house .win{fill:#9fb7c2;pointer-events:none}
 .house .hint{margin-top:1rem;color:#b5c3ba;font-size:.92rem}
 .panel{background:var(--trim);color:var(--ink);border-radius:10px;overflow:hidden}
 .panel .pics{display:grid;grid-template-columns:2fr 1fr;gap:3px;background:var(--trim)}
 .panel .pics img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.panel .pics img:nth-child(2){aspect-ratio:auto}
+.panel .pics img:nth-child(2){aspect-ratio:auto}.panel .pics.one{grid-template-columns:1fr}.panel .pics.one img{aspect-ratio:16/9}
 .panel .body{padding:1.4rem 1.5rem 1.6rem}
 .panel .where{font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brick)}
 .panel h3{font-size:clamp(1.9rem,3vw,2.5rem);margin:.25rem 0 .6rem}
@@ -277,12 +277,12 @@ footer b{font:400 1.4rem var(--serif);color:#fff}
     <div class="rise" style="max-width:760px"><h2 data-t="hT">Entrez, <em style="color:#e6e195">choisissez votre étage</em></h2><p class="lead" style="margin-top:.8rem" data-t="hP">Touchez une pièce de la maison : en façade, à l’arrière ou sous le toit, chaque chambre a son caractère.</p></div>
     <div class="house-grid">
       <div class="house rise">
-        <svg viewBox="0 0 620 520" role="group" aria-label="Plan de la maison" id="houseSvg">
-          <polygon class="roof" points="40,168 310,20 580,168"/>
+        <svg viewBox="60 10 500 490" role="group" aria-label="Plan de la maison" id="houseSvg">
+          <polygon class="roof" points="62,170 310,22 558,170"/><rect x="430" y="48" width="26" height="60" fill="#3c5447"/>
           <rect class="wall" x="70" y="160" width="480" height="340"/>
-          <rect class="zone" data-r="mb" x="185" y="92" width="250" height="88" rx="2" tabindex="0" role="button"/>
-          <text x="310" y="132" text-anchor="middle" data-st="zSuite">Suite Montague Brown</text>
-          <text class="sm" x="310" y="152" text-anchor="middle" data-st="zSuiteS">3e étage · balcon sur la vallée</text>
+          <rect class="zone" data-r="mb" x="170" y="88" width="280" height="94" rx="2" tabindex="0" role="button"/>
+          <text x="310" y="128" text-anchor="middle" data-st="zSuite">Suite Montague Brown</text>
+          <text class="sm" x="310" y="154" text-anchor="middle" data-st="zSuiteS">3e étage · balcon sur la vallée</text>
           <line class="floorline" x1="70" y1="192" x2="550" y2="192"/>
           <rect class="zone" data-r="mc" x="82" y="204" width="110" height="140" rx="2" tabindex="0" role="button"/>
           <rect class="zone" data-r="jc" x="198" y="204" width="110" height="140" rx="2" tabindex="0" role="button"/>
@@ -447,10 +447,10 @@ footer b{font:400 1.4rem var(--serif);color:#fff}
 const IMG=u=>'https://aubergelatuque.ca/img/'+u;
 const ROOMS={
 mc:{name:'Anne McCormick',p:[150,175],img:['Chambre%20Mccormick.jpg','gallery/large/pic_14.jpg'],fr:{w:'Chambre en façade · à l’étage',d:'De grandes fenêtres sur la rue et une salle d’eau luxueuse.',x:['Grand lit (Queen)','Salle d’eau privée','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Front room · upstairs',d:'Large windows on the street and a luxurious shower room.',x:['Queen bed','Private shower room','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
-jc:{name:'Jean Crête',p:[150,175],img:['Chambre%20JeanCrete.jpg','gallery/large/pic_13.jpg'],fr:{w:'Chambre en façade · à l’étage',d:'De grandes fenêtres sur la rue et une salle d’eau luxueuse.',x:['Grand lit (Queen)','Salle d’eau privée','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Front room · upstairs',d:'Large windows on the street and a luxurious shower room.',x:['Queen bed','Private shower room','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+jc:{name:'Jean Crête',p:[150,175],img:['Chambre%20JeanCrete.jpg'],fr:{w:'Chambre en façade · à l’étage',d:'De grandes fenêtres sur la rue et une salle d’eau luxueuse.',x:['Grand lit (Queen)','Salle d’eau privée','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Front room · upstairs',d:'Large windows on the street and a luxurious shower room.',x:['Queen bed','Private shower room','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
 wp:{name:'Wenceslas Plante',p:[150,175],img:['Chambre%20W%20Plante.jpg','gallery/large/pic_15.jpg'],fr:{w:'Chambre à l’arrière · à l’étage',d:'Vue sur le boisé et un grand secrétaire pour travailler.',x:['Grand lit (Queen)','Salle d’eau privée','Bureau de travail','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Back room · upstairs',d:'A view of the woods and a large writing desk.',x:['Queen bed','Private shower room','Work desk','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
 mx:{name:'Dr Max Comtois',p:[150,175],img:['Chambre%20Dr%20Max%20Comtois.jpg','gallery/large/pic_12.jpg'],fr:{w:'Chambre à l’arrière · à l’étage',d:'Vue sur le boisé et un solarium privé trois saisons.',x:['Grand lit (Queen)','Salle d’eau privée','Solarium privé 3 saisons','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Back room · upstairs',d:'A view of the woods and a private three-season sunroom.',x:['Queen bed','Private shower room','Private 3-season sunroom','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
-mb:{name:'Suite Montague Brown',p:[200,220],img:['gallery/large/pic_16.jpg','gallery/large/pic_3.jpg'],fr:{w:'Suite · 3e étage',d:'La fierté de l’auberge : un balcon avec une vue imprenable sur la vallée. Ici, le cocooning prend tout son sens.',x:['Grand lit (Queen)','Baignoire sur pattes','Foyer et salon privé','Salle à manger privée','Balcon privé','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Suite · third floor',d:'The pride of the inn: a balcony with a breathtaking view of the valley. The perfect place to cocoon.',x:['Queen bed','Clawfoot tub','Fireplace and private lounge','Private dining room','Private balcony','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
+mb:{name:'Suite Montague Brown',p:[200,220],img:['Chambre%20Montague%20brown%201.jpg','gallery/large/pic_2.jpg'],fr:{w:'Suite · 3e étage',d:'La fierté de l’auberge : un balcon avec une vue imprenable sur la vallée. Ici, le cocooning prend tout son sens.',x:['Grand lit (Queen)','Baignoire sur pattes','Foyer et salon privé','Salle à manger privée','Balcon privé','Télé HD par satellite','Climatisation individuelle','Wi-Fi gratuit']},en:{w:'Suite · third floor',d:'The pride of the inn: a balcony with a breathtaking view of the valley. The perfect place to cocoon.',x:['Queen bed','Clawfoot tub','Fireplace and private lounge','Private dining room','Private balcony','HD satellite TV','Individual air conditioning','Free Wi-Fi']}},
 bf:{name:null,img:['gallery/large/pic_5.jpg','Lobby.jpg'],fr:{t:'La salle à manger',w:'Rez-de-chaussée',d:'Chaque matin, un déjeuner santé de trois services, avec deux plats principaux au choix. Inclus dans tous les séjours.',x:['Déjeuner inclus','Deux plats au choix']},en:{t:'The dining room',w:'Ground floor',d:'Every morning, a healthy three-course breakfast with a choice of two main dishes. Included with every stay.',x:['Breakfast included','Choice of two mains']}}};
 const ORDER=['mc','jc','wp','mx','mb'];
 const SEAS={fr:['L’été, l’auberge et sa chapelle au milieu d’une vaste propriété.','L’automne colore le jardin de la chapelle.','L’hiver, la neige et les sentiers de motoneige à deux pas.'],en:['Summer: the inn and its chapel on a large property.','Autumn colours the chapel garden.','Winter: snow, with the snowmobile trails close by.']};
@@ -472,7 +472,7 @@ const money=n=>LANG==='en'?'$'+n.toLocaleString('en-CA'):n.toLocaleString('fr-CA
 function renderPanel(a){const r=ROOMS[CUR],t=r[LANG],el=document.getElementById('panel');
  document.querySelectorAll('#houseSvg .zone').forEach(z=>z.setAttribute('aria-pressed',z.dataset.r===CUR));
  const price=r.p?`<div class="price"><div><small>${LANG==='en'?'one person':'une personne'}</small><b>${money(r.p[0])}</b></div><div><small>${LANG==='en'?'two people':'deux personnes'}</small><b>${money(r.p[1])}</b></div><a class="btn btn-brick" href="#demande" data-room="${CUR}">${LANG==='en'?'Request this room':'Demander cette chambre'}</a></div><p style="font-size:.8rem;color:var(--muted);margin-top:.5rem">${LANG==='en'?'Per night, 2026, before taxes, breakfast included.':'Par nuit, tarifs 2026 avant taxes, déjeuner inclus.'}</p>`:`<div class="price"><a class="btn btn-brick" href="#dejeuner">${LANG==='en'?'About breakfast':'Le déjeuner en détail'}</a></div>`;
- el.innerHTML=`<div class="pics"><img src="${IMG(r.img[0])}" alt="${r.name||t.t}"><img src="${IMG(r.img[1])}" alt=""></div><div class="body"><p class="where">${t.w}</p><h3>${r.name?(CUR==='mb'?(LANG==='en'?'Montague Brown Suite':r.name):(LANG==='en'?'The ':'Chambre ')+r.name+(LANG==='en'?' room':'')):t.t}</h3><p>${t.d}</p><ul>${t.x.map(x=>`<li>${x}</li>`).join('')}</ul>${price}</div>`;
+ el.innerHTML=`<div class="pics${r.img.length<2?' one':''}"><img src="${IMG(r.img[0])}" alt="${r.name||t.t}">${r.img[1]?`<img src="${IMG(r.img[1])}" alt="">`:''}</div><div class="body"><p class="where">${t.w}</p><h3>${r.name?(CUR==='mb'?(LANG==='en'?'Montague Brown Suite':r.name):(LANG==='en'?'The ':'Chambre ')+r.name+(LANG==='en'?' room':'')):t.t}</h3><p>${t.d}</p><ul>${t.x.map(x=>`<li>${x}</li>`).join('')}</ul>${price}</div>`;
  const b=el.querySelector('[data-room]');if(b)b.onclick=()=>{document.getElementById('fRoom').value=b.dataset.room;estimate()};
  if(a){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}}
 document.querySelectorAll('#houseSvg .zone').forEach(z=>{const go=()=>{CUR=z.dataset.r;renderPanel(true)};z.addEventListener('click',go);z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
